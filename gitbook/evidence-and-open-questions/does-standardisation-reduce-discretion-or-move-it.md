@@ -47,3 +47,5 @@ Standard revenue rules, such as a fixed formula for charging for land or for har
 * **Use independent bodies** with clear mandates for technical inputs. See [expert agencies and independent bodies](../governance-systems/expert-agencies-and-independent-bodies.md).
 
 Which revenue decisions remain open is covered in [which revenue decisions remain open](../governing-public-revenue-and-spending/which-revenue-decisions-remain-open.md) and [sharing revenue between communities](../governing-public-revenue-and-spending/sharing-revenue-between-communities.md). The revenue rules themselves are set out in [Tax](https://tax.economy2.org), [Land](https://land.economy2.org) and [Money](https://money.economy2.org).
+
+Inspect who chose [the alternatives and data](../superintelligence-and-public-decisions/challenging-a-forecast.md), who reconciles [overlapping instructions](../superintelligence-and-public-decisions/conflicting-mandates.md) and who edits [minority objections](../superintelligence-and-public-decisions/large-scale-consultation.md). A consistent final calculation can conceal discretion at all three stages.

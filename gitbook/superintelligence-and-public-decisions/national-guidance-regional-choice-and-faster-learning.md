@@ -50,3 +50,5 @@ Where something must be the same everywhere, such as a common safety standard, i
 * **Dependence on one provider.** If one system drafts guidance for every region, its errors spread everywhere. Using more than one system, and publishing the reasoning, reduces this risk.
 
 How regions learn from each other is covered in [experimentation, learning and wider adoption](../local-regional-and-national-decisions/experimentation-learning-and-wider-adoption.md), and why some decisions suit regions in [the case for local and regional decisions](../local-regional-and-national-decisions/the-case-for-local-and-regional-decisions.md).
+
+Offer a district the underlying assumptions, its own records and a tested exit from shared administration. A common legal minimum may still be needed where one region's decisions affect another's water or mobility. Compare [local experiments](challenging-a-forecast.md) with the [Nationalism documentation](https://docs.nationalism.io) on self-government.

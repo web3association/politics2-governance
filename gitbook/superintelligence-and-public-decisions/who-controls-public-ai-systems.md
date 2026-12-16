@@ -1,13 +1,10 @@
 ---
-description: >-
-  Who can change, update, inspect, replace and keep running a public AI system,
-  and the risks of depending on frontier models controlled from abroad rather
-  than public or open systems.
+description: "Who can inspect and replace a public service using superintelligence, and how to test whether it can continue without its supplier."
 ---
 
-# Who controls public AI systems
+# Who controls superintelligence in public services
 
-A public AI system is only as accountable as the people who control it. If a supplier can change how it behaves without notice, or withdraw it altogether, the community that relies on it has given away part of its authority. Control should be decided as carefully as the mandate itself.
+A public service using superintelligence is only as accountable as the people who control it. If a supplier can change how it behaves without notice, or withdraw it altogether, the community that relies on it has given away part of its authority. Control should be decided as carefully as the mandate itself.
 
 <br>
 
@@ -57,3 +54,9 @@ Many communities will combine these, using open or public models for decisions t
 * **Continuity arrangements** for critical systems, such as a copy of the model held by a third party.
 
 How failures are handled is covered in [monitoring, fail-safes and recovery](monitoring-fail-safes-and-recovery.md), and how institutions can be turned away from their purpose in [capture and concentrated influence](../delivery-accountability-and-review/capture-and-concentrated-influence.md).
+
+<br>
+
+## A practical test of replacement
+
+Ask a second bidder to process a sample using exported records. Trace both bidders' suppliers and repeat with the shared provider unavailable. A national service can lower costs for small councils if councils can still reject its defaults. Give residents an independent route to question the records and obtain a correction before a deadline.

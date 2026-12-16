@@ -54,3 +54,5 @@ When a system takes over a task, the people who used to do it may lose their ski
 * **Plan for replacement**, so that another system or supplier could take over. See [who controls public AI systems](who-controls-public-ai-systems.md).
 
 How confirmation and monitoring work together is covered in [keeping human confirmation meaningful](keeping-human-confirmation-meaningful.md), and urgent action in [emergency powers and the return to ordinary authority](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md).
+
+Name the duty officer who can pause the service, restore the last valid rules, contact everyone affected and reopen past cases. Rehearse a day without the provider, including [a conflict between agencies](conflicting-mandates.md). Record what staff cannot recover in time.

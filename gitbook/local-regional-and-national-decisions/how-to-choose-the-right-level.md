@@ -59,3 +59,5 @@ Placing decisions is itself a decision, and an important one: whoever controls i
 * **Never reviewing the placement.** Technology changes what each level can do. AI tools now let a small town carry out analysis that once needed a national agency, which weakens the delivery test as a reason to centralise. See [national guidance, regional choice and faster learning](../superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning.md).
 
 The advantages behind each direction are set out in [the case for local and regional decisions](the-case-for-local-and-regional-decisions.md) and [the case for national decisions](the-case-for-national-decisions.md).
+
+Cheap analysis can let a small district compare its own options. Shared rivers, transport and services used across boundaries still need wider agreement. Before pooling administration, test whether a member can [leave with usable records](../superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning.md).

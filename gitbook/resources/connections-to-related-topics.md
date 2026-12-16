@@ -1,5 +1,7 @@
 # Connections to related topics
 
+[Tax](https://tax.economy2.org) supplies a rate decision for [testing a mandate](../superintelligence-and-public-decisions/conflicting-mandates.md). [Identity](https://identity.politics2.org) separates the right to speak in a [consultation](../superintelligence-and-public-decisions/large-scale-consultation.md) from eligibility to vote.
+
 Governance connects to related topics on three websites. Each connection below points to a shared question where reading the linked pages deepens the picture.
 
 <br>

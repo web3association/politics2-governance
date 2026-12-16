@@ -44,7 +44,7 @@ It can, which is why delegation should expire, stay visible in aggregate and be 
 
 ## Would superintelligence take decisions away from people?
 
-Not under the arrangements proposed here. AI systems would act only under mandates that people set, publish and can withdraw. Value choices stay with people, and every automated decision has a route to a human review. See [which public decisions superintelligence could take on](../superintelligence-and-public-decisions/which-public-decisions-superintelligence-could-take-on.md) and [mandates: objectives, limits and when to return to people](../superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md).
+People choose the objective. They can let a service apply an agreed rule, check [rival forecasts](../superintelligence-and-public-decisions/challenging-a-forecast.md), require review when [mandates conflict](../superintelligence-and-public-decisions/conflicting-mandates.md) and withdraw authority. A [consultation summary](../superintelligence-and-public-decisions/large-scale-consultation.md) can reveal an overlooked option. Only the agreed public process can adopt it.
 
 <br>
 

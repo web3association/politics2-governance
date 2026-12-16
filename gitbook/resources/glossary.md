@@ -4,6 +4,7 @@ The terms below are used throughout. Where a term has other meanings elsewhere, 
 
 | Term                       | Meaning                                                                                                                        |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Agent | A system acting on behalf of a person or organisation within the permissions granted to it. |
 | Approval quorum            | A rule that the yes vote in a referendum must reach a set share of the whole electorate                                        |
 | Approval voting            | A method in which voters mark every option they find acceptable and the option with the most approvals wins                    |
 | Automation bias            | The tendency to accept a machine's recommendation without enough scrutiny                                                      |
@@ -11,6 +12,7 @@ The terms below are used throughout. Where a term has other meanings elsewhere, 
 | Capture                    | When an institution serves a narrow group rather than the public it was set up for                                             |
 | Citizens' assembly         | A group of residents chosen by lot to study a question and make recommendations                                                |
 | Condorcet method           | A ranked method that elects the option that beats every other option head to head                                              |
+| Conflicting mandates | Instructions whose [combined effects](../superintelligence-and-public-decisions/conflicting-mandates.md) cannot satisfy all the protections or objectives people authorised. |
 | Decision catalogue         | A list of the decisions a community makes, grouped under ten codes such as RV for revenue                                      |
 | Decision disapproval       | A ballot option to reject the whole set of options, so that the decision is abandoned or reopened if enough voters choose it   |
 | Delegate                   | A person who casts votes on behalf of others who have chosen them                                                              |
@@ -35,7 +37,7 @@ The terms below are used throughout. Where a term has other meanings elsewhere, 
 | Shape of a choice          | The form a decision takes, such as yes or no, one from several or a costed set of projects                                     |
 | Single transferable vote   | A proportional method in which voters rank candidates in districts that elect several members                                  |
 | Sortition                  | Choosing decision-makers by lot                                                                                                |
-| Superintelligence          | AI that exceeds human ability across most intellectual tasks                                                                   |
+| Superintelligence | Superintelligence is the capacity of advanced AI systems to carry out a wide range of intellectual tasks at a speed and scale beyond unaided human ability. It is already available and often lowers the cost of that work. |
 | Supermajority              | A threshold above a simple majority, such as 60%                                                                               |
 | Temperature check          | An optional stage before a vote in which voters give feedback so that a proposal can be improved before the decision           |
 | Turnout quorum             | A rule that a referendum result counts only if a set share of voters takes part                                                |

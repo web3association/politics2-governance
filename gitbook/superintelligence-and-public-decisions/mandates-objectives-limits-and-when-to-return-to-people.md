@@ -58,3 +58,11 @@ A mandate should require the system to return a decision when:
 Returning a decision should be treated as the system working properly, not as a failure.
 
 How AI earns authority under a mandate is covered in [from advice to authorised action](from-advice-to-authorised-action.md), and who can change a mandate in [who controls public AI systems](who-controls-public-ai-systems.md). The same principles apply to human agencies, as set out in [expert agencies and independent bodies](../governance-systems/expert-agencies-and-independent-bodies.md).
+
+<br>
+
+## A one-year mandate for a rate trial
+
+Members authorise a treasury service to vary a 2% annual charge quarterly within 1% to 3%. Each step is limited to 0.25 percentage points and total absolute movement to 0.5 points. Use settled balances, executable quotes, payment failures and verified maintenance costs. Publish each calculation 30 days before it takes effect.
+
+Review after six months. Members can withdraw authority at any time. A named committee can pause changes on conflicting data and restore the 2% schedule. The mandate expires after twelve months. A funding gap alone gives no permission to raise the charge. The [Tax documentation](https://tax.economy2.org) compares simpler schedules. Check [other mandates](conflicting-mandates.md) before acting.

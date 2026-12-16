@@ -93,13 +93,16 @@
 ## Superintelligence and public decisions
 
 * [Which public decisions superintelligence could take on](superintelligence-and-public-decisions/which-public-decisions-superintelligence-could-take-on.md)
+* [Comparing options and challenging the forecast](superintelligence-and-public-decisions/challenging-a-forecast.md)
 * [Mandates: objectives, limits and when to return to people](superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md)
+* [When delegated decisions collide](superintelligence-and-public-decisions/conflicting-mandates.md)
 * [From advice to authorised action](superintelligence-and-public-decisions/from-advice-to-authorised-action.md)
 * [Keeping human confirmation meaningful](superintelligence-and-public-decisions/keeping-human-confirmation-meaningful.md)
 * [Monitoring, fail-safes and recovery](superintelligence-and-public-decisions/monitoring-fail-safes-and-recovery.md)
 * [National guidance, regional choice and faster learning](superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning.md)
-* [Who controls public AI systems](superintelligence-and-public-decisions/who-controls-public-ai-systems.md)
-* [AI assistance for voters and representatives](superintelligence-and-public-decisions/ai-assistance-for-voters-and-representatives.md)
+* [Who controls superintelligence in public services](superintelligence-and-public-decisions/who-controls-public-ai-systems.md)
+* [Superintelligence for voters and representatives](superintelligence-and-public-decisions/ai-assistance-for-voters-and-representatives.md)
+* [Can everyone be heard in a large consultation?](superintelligence-and-public-decisions/large-scale-consultation.md)
 
 ## Worked examples
 

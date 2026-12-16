@@ -49,3 +49,5 @@ Most assemblies recommend. Binding decisions by a small random group raise quest
 * **Who accepts the invitation.** People who accept may differ from those who decline, even after balancing.
 
 How assemblies fit alongside other systems is covered in [governance systems compared](governance-systems-compared.md) and [combining systems at each level](combining-systems-at-each-level.md).
+
+Ask the assembly to question alternative forecasts, including [a minority proposal](../superintelligence-and-public-decisions/large-scale-consultation.md) that a summary left out. Let the proposer correct the wording before the assembly reports.

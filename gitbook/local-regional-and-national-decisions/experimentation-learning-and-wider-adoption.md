@@ -56,3 +56,5 @@ AI systems can analyse results from many communities continuously, point to the 
 * **People should know.** Residents should be told when a policy is being tested and how the results will be used.
 
 How far the evidence supports local experimentation is assessed in [what the evidence establishes and what remains uncertain](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md).
+
+Compare [the same programme in two districts](../superintelligence-and-public-decisions/challenging-a-forecast.md). Publish how quickly each drafted its rule and how long it took to observe retention and effects on neighbours. A common service can spread an error as quickly as an improvement.
