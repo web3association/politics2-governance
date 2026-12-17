@@ -90,7 +90,7 @@
 * [Capture and concentrated influence](delivery-accountability-and-review/capture-and-concentrated-influence.md)
 * [Emergency powers and the return to ordinary authority](delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md)
 
-## Superintelligence and public decisions
+## Superintelligence <a href="#superintelligence-and-public-decisions" id="superintelligence-and-public-decisions"></a>
 
 * [Which public decisions superintelligence could take on](superintelligence-and-public-decisions/which-public-decisions-superintelligence-could-take-on.md)
 * [Comparing options and challenging the forecast](superintelligence-and-public-decisions/challenging-a-forecast.md)

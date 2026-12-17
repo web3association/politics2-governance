@@ -174,7 +174,7 @@ Argues that industries often shape the regulation meant to control them, and exp
 
 <br>
 
-## Superintelligence and public decisions
+## Superintelligence
 
 <br>
 
