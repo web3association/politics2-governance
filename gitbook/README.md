@@ -10,7 +10,7 @@ Lasting rules can then move many recurring decisions from argument to calculatio
 
 <br>
 
-## Outcomes
+## Desired outcomes
 
 * People decide what affects them, at the level closest to them that can decide well.
 * Every member counts equally, and people can take part without having to study every question.
