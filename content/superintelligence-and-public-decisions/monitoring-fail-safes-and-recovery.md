@@ -28,6 +28,7 @@ Triggers should be set in advance, so that pausing a system does not depend on s
 | A serious error                   | A decision causing significant harm that the system did not flag |
 | A change to the system            | An update to the underlying model                                |
 | Loss of control                   | The responsible body can no longer inspect or change the system  |
+| Disputed authority | The service accepts instructions but the issuing body cannot independently confirm or withdraw them |
 
 Financial markets use a similar approach. Stock exchanges have circuit breakers that halt trading automatically when prices fall sharply, a measure introduced in the United States after the crash of October 1987.
 
@@ -48,3 +49,5 @@ When a system takes over a task, the people who used to do it may lose their ski
 How confirmation and monitoring work together is covered in [keeping human confirmation meaningful](keeping-human-confirmation-meaningful.md), and urgent action in [emergency powers and the return to ordinary authority](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md).
 
 Name the duty officer who can pause the service, restore the last valid rules, contact everyone affected and reopen past cases. Rehearse a day without the provider, including [a conflict between agencies](conflicting-mandates.md). Record what staff cannot recover in time.
+
+Repeat with the provider still online and the usual evidence of authority disputed. Keep information available and accept provisional claims to preserve deadlines. Hold the disputed change, arrange urgent provision and require an independent check before resuming it. Test whether the monitor can [end the temporary arrangement](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md) through a route the operator cannot block.

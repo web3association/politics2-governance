@@ -27,13 +27,15 @@ Who counts as a member is itself a decision. See [constitution, membership and p
 | -------------------------------- | -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
 | Company shareholders             | By shares held                                     | Owners bear financial risk in proportion to their stake, and can sell and leave                                                         |
 | Cooperatives                     | One member, one vote                               | Members are equal users of a shared service                                                                                             |
-| Web3 networks                    | Often by tokens held or by tax paid to the network | Members join and leave freely, and their stake measures their exposure to the network's decisions                                       |
+| Web3 networks                    | Often by tokens held or by tax paid to the network | Funders can influence a voluntary budget where people can settle their claims and leave                                       |
 | Bodies owned by several councils | By each council's share of funding                 | Councils contribute and are exposed in different amounts                                                                                |
 | International bodies             | By population, contribution or one vote per state  | See [decision rules and voting weight between nations](../international-governance/decision-rules-and-voting-weight-between-nations.md) |
 
 ## Why tax-weighted votes do not suit political communities
 
 In some Web3 networks, members who pay more tax to the network have more say over how it is spent. In a political community the same rule would let wealth buy power over rules that bind everyone, including people who cannot leave. Wealth already brings influence through lobbying and campaign funding, and formal weighting would entrench it. History offers a warning: from 1849 to 1918, Prussia divided voters into three classes, each paying a third of the tax and each choosing the same number of electors, so a small wealthy minority had as much say as most of the population.
+
+Test the case for leaving. A member who can take their customers, records and savings elsewhere may reasonably accept a budget set by those who pay. A contractor owed months of pay may depend on the network even after leaving. Give affected people a separate say over access and appeals. Prevent a majority holder choosing who judges their own claim. [Identity](https://identity.politics2.org) explains when a decision requires one vote per eligible person.
 
 ## Where weighted votes remain legitimate in public life
 

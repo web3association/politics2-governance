@@ -24,6 +24,12 @@ When a proposal is put on the agenda, an independent clerk tags it with one or m
 
 A voter can always vote directly on any question. Their own vote then replaces the delegate's use of it for that question only. The delegate's vote counts for everyone else who delegated to them.
 
+## Can a voter take back a vote in time?
+
+A resident withdraws a delegation before the published deadline. The delegate's service still shows it as active. Let an independent election officer record a private challenge, protect the resident's opportunity to vote and reconcile the delegate's weight before counting. Require one effective vote per entitlement and keep the choice separate from the dispute.
+
+Rehearse the case with the resident's account unavailable. If the only way to withdraw is to sign in there, limit delegation to decisions for which a dependable alternative exists. Apply the [published rules for disputed results](secret-ballots-verifiable-counts-and-coercion.md) if the affected votes cannot be reconciled.
+
 ## Expiry and review
 
 Delegations expire after a set period, such as two years, unless renewed. Voters receive reminders and can see each delegate's full voting record at any time.
@@ -51,4 +57,6 @@ A sensible default is to split the vote, let voters choose their own rule, and n
 
 ## Privacy and coercion
 
-Delegates' votes are public, because delegates act for others. Each voter's choice of delegate is private by default, though each delegate's total weight is published. Voters can change a delegation at any time up to the close of voting, so a delegation made under pressure can be quietly undone. See [secret ballots, verifiable counts and coercion](secret-ballots-verifiable-counts-and-coercion.md). How each person is counted once is covered by [Identity](https://identity.politics2.org).
+Publish how delegates vote on behalf of others. Keep each voter's choice private. In small groups, publishing each change in a delegate's weight could reveal who withdrew. Combine or delay those figures and let independent observers check the count.
+
+A voter under pressure needs a private chance to replace an instruction before voting closes. If that remains impossible across [successive budget votes](../superintelligence-and-public-decisions/p-versus-np-and-public-decisions.md), use direct ballots or elected representatives with fixed terms. See [secret ballots, verifiable counts and coercion](secret-ballots-verifiable-counts-and-coercion.md). [Identity](https://identity.politics2.org) covers how to count each person once.

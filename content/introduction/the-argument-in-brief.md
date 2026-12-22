@@ -19,7 +19,7 @@ Governance is how a community settles who makes each decision, at what level and
 7. **No voting method is perfect, and the choice of method can change the result.** Approval-based ballots are promising for shortlisting broadly acceptable proposals at scale, assemblies need proportional methods and costed project lists need counting that takes the budget into account. Published results must keep ballots secret while letting anyone check the count.
 8. **Most people cannot study every question.** Delegating by subject lets people vote on what they care about and trust someone else with the rest.
 9. **A decision matters only if it is carried out, and some will be wrong.** Each needs a body responsible for it, a public record and separate routes to correct facts, challenge how a rule was applied and change the rule itself.
-10. **Superintelligence changes who can do the analysis, not who has the authority to choose.** It can take on much of the evidence-led and rule-based work under explicit mandates, staged adoption and confirmation that stays meaningful. People keep the power to pause it and take the work back, and value choices and the review of mistakes stay with people.
+10. **People can share the work of planning while retaining authority.** Cheaper analysis could let residents [challenge a contractor's timetable](../superintelligence-and-public-decisions/p-versus-np-and-public-decisions.md). Give a system power to commit public money only when people can check its instructions, intervene in time and hold someone to account.
 
 ## Five bands from value choice to calculation
 

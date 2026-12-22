@@ -34,8 +34,16 @@ Emergency powers should be set out before any emergency, while no one knows who 
 * **Proportionality.** Each measure is lifted as soon as the danger it addresses has passed, not only when the whole emergency ends.
 * **Independent review** of every emergency after it ends, published, to learn what worked and to check that powers were not misused.
 
+## Can representatives end the emergency without the emergency office?
+
+Suppose a temporary office recognises replacement credentials for public officials. If only people it recognises may attend the meeting about its renewal, it can influence the decision to keep its powers. Agree an independent way to establish who may sit, a place or alternative channel to meet and a procedure for urgent challenges before the vote.
+
+Keep the powers to suspend an instruction, decide an individual claim and extend the emergency separate. Let exceptional powers lapse unless representatives give fresh reasons and approve a new end date. Continue ordinary duties such as paying for care. Test whether a claimant can obtain a correction the next day without the former office's assent.
+
+If digital checks could remain unreliable through the next election, put the continuing work on a permanent legal footing before the emergency powers expire. Give local offices responsibility for enrolment, an independent body power to hear appeals and observers access to the process. Publish refusals and delays in aggregate, including by area where privacy permits. A [public budget](../superintelligence-and-public-decisions/p-versus-np-and-public-decisions.md) can change substantially according to whose delegations the office recognises. Test a change of government while that office disputes the incoming representatives' authority.
+
 ## Emergencies and AI systems
 
-AI systems can help detect emergencies early and model responses. They can also be given authority to act quickly within narrow limits, such as shutting off a contaminated water supply. That authority should be granted in advance, with clear limits, and every action should be reported to a person straight away. See [monitoring, fail-safes and recovery](../superintelligence-and-public-decisions/monitoring-fail-safes-and-recovery.md).
+AI systems can help detect emergencies early and model responses. They can also be given authority to act quickly within narrow limits, such as shutting off a contaminated water supply. Test the limits in advance, including who can stop further action and how operators can recognise a valid instruction when their usual channels are in doubt. Report each action to the responsible officer immediately. See [monitoring, fail-safes and recovery](../superintelligence-and-public-decisions/monitoring-fail-safes-and-recovery.md).
 
 The decisions involved are listed in [security, emergencies and external relations](../the-decision-catalogue/security-emergencies-and-external-relations.md), and how urgency affects who should decide is explained in [stakes, reversibility and urgency](../understanding-public-decisions/stakes-reversibility-and-urgency.md).

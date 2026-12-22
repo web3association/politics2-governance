@@ -28,11 +28,15 @@ None is best for every job. A yes-or-no question, a shortlist of proposals, an a
 
 ## Won't delegation create new power brokers?
 
-It can, which is why delegation should expire, stay visible in aggregate and be limited when too many votes collect in one place. Any voter can override a delegate by voting directly. See [flexible delegation](../voting-and-participation/flexible-delegation.md) and [capture and concentrated influence](../delivery-accountability-and-review/capture-and-concentrated-influence.md).
+It can, which is why delegation should expire, stay visible in aggregate and be limited when too many votes collect in one place. Only use it where every voter can override a delegate privately and in time. See [flexible delegation](../voting-and-participation/flexible-delegation.md) and [capture and concentrated influence](../delivery-accountability-and-review/capture-and-concentrated-influence.md).
 
 ## Would superintelligence take decisions away from people?
 
 People choose the objective. They can let a service apply an agreed rule, check [rival forecasts](../superintelligence-and-public-decisions/challenging-a-forecast.md), require review when [mandates conflict](../superintelligence-and-public-decisions/conflicting-mandates.md) and withdraw authority. A [consultation summary](../superintelligence-and-public-decisions/large-scale-consultation.md) can reveal an overlooked option. Only the agreed public process can adopt it.
+
+## What if P = NP makes it cheap to find the best plan?
+
+A plan that saves the most money might leave one neighbourhood with all the road closures. People need a say in what counts as best and a way to put forward alternatives. The [£100,000 town budget](../superintelligence-and-public-decisions/p-versus-np-and-public-decisions.md) shows how residents could gain influence over the plan and lose it again if their votes could no longer be verified.
 
 ## What happens when an automated public service goes wrong?
 
@@ -44,4 +48,4 @@ No. The framework for placing, allocating and reviewing decisions applies to any
 
 ## Who decides which level a decision belongs to?
 
-A constitution should set the default allocation of powers and a fair procedure for changing it, with disputes going to an independent body. The tests for placing a decision are set out in [how to choose the right level](../local-regional-and-national-decisions/how-to-choose-the-right-level.md), and the institutional options in [ways of dividing power within a nation](../local-regional-and-national-decisions/ways-of-dividing-power-within-a-nation.md).
+A constitution should set the default allocation of powers and a fair procedure for changing it, with disputes going to an independent body. The tests for placing a decision are set out in [how to choose the right level](../local-regional-and-national-decisions/how-to-choose-the-right-level.md), and the institutional options in [ways of dividing power within a nation](../local-regional-and-national-decisions/ways-of-dividing-power-within-a-nation.md). A [shared administration can deliver different local choices](../local-regional-and-national-decisions/how-to-choose-the-right-level.md#can-a-very-small-community-govern-without-its-own-administration) where each community can require the office to act.

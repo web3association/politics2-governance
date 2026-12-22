@@ -24,7 +24,7 @@ In delegative democracy, sometimes called liquid democracy, each person can vote
 A delegate's authority is legitimate when it rests on choices that each voter can see, change and withdraw. That needs:
 
 * **A free choice** of delegate, made without pressure or payment.
-* **The right to withdraw at any time**, without penalty.
+* **The right to withdraw without penalty.** Apply the withdrawal to future decisions and give voters a [private route to intervene before the deadline](../voting-and-participation/flexible-delegation.md#can-a-voter-take-back-a-vote-in-time) on a current question.
 * **The right to override** by voting directly on a particular question.
 * **Public votes by delegates**, so that those who delegated can see how their votes were used. The voters' own choices of delegate can stay private.
 * **Limits on how far a vote can travel**, so that people know who finally casts it.

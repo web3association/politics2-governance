@@ -26,6 +26,8 @@ The method has been used in practice:
 
 The method can leave some money unspent, so it is usually paired with a rule for completing the budget.
 
+Decide how to handle disputed [delegations](flexible-delegation.md) before voting opens. Dividing the whole budget among the voters left in the count changes every person's share. If 25 southern voters were wrongly dropped in this example, [two projects would switch districts](../superintelligence-and-public-decisions/p-versus-np-and-public-decisions.md).
+
 ## Other counting rules
 
 | Rule                   | How it works                                                                                                  | Idea of fairness                                       |
@@ -42,7 +44,7 @@ The method can leave some money unspent, so it is usually paired with a rule for
 * **A close-knit community** that mainly wants the most popular projects can use approval totals.
 * **A community that wants voters to weigh costs** can use knapsack voting.
 
-Whatever the rule, publish it in advance, publish the anonymised ballot totals and let anyone repeat the count.
+Whatever the rule, publish it in advance and let observers check the count. Publish enough detail to reproduce it where [ballot secrecy](secret-ballots-verifiable-counts-and-coercion.md) permits. Where detailed ballots could identify voters, arrange independent checks under observation.
 
 How these votes fit within wider spending decisions is covered in [how communities allocate public funds](../governing-public-revenue-and-spending/how-communities-allocate-public-funds.md), and the experience of cities that use them in [participatory budgeting, citizens' assemblies and voting reforms](../governance-in-practice/participatory-budgeting-citizens-assemblies-and-voting-reforms.md).
 

@@ -22,12 +22,20 @@ In a two-option referendum, one option is usually the status quo. When there are
 
 | Rule                 | How it works                                                 | Incentive                                                                               | Example                                                                                                         |
 | -------------------- | ------------------------------------------------------------ | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| Simple majority      | More votes for than against                                  | Persuasion only                                                                         | Most referendums                                                                                                |
-| Turnout quorum       | The result counts only if a set share of voters takes part   | Opponents can stay at home rather than vote against, so abstaining works like a no vote | Italy's referendums to repeal laws need 50% turnout. Several held in June 2025 failed with turnout of about 30% |
-| Approval quorum      | The yes vote must reach a set share of the whole electorate  | Staying at home no longer helps defeat a proposal                                       | Citizen-initiated referendums in several German states                                                          |
-| Supermajority        | The yes vote must exceed a set share, such as 60%            | Protects lasting rules but lets a minority block change                                 | British Columbia in 2005: 57.7% voted yes, short of the 60% required                                            |
-| Electorate threshold | The yes vote must reach a set share of all registered voters | Similar to an approval quorum                                                           | Scotland in 1979: 51.6% voted yes, but only 32.9% of the electorate, short of the required 40%                  |
+| Simple majority      | More votes for than against                                  | Persuade people and turn out supporters                                                                         | Most referendums                                                                                                |
+| Turnout quorum       | The result counts only if a set share of voters takes part   | Opponents may gain more by staying home than by voting against | Under [Article 75 of Italy's constitution](https://www.senato.it/sites/default/files/media-documents/Costituzione_INGLESE_2023.pdf#page=39), more than half of those eligible must vote to repeal a law. Several held in June 2025 failed with turnout of about 30% |
+| Approval quorum      | The yes vote must reach a set share of the whole electorate  | An opponent voting against adds no votes towards the required number in favour                                       | Citizen-initiated referendums in several German states                                                          |
+| Supermajority        | The yes vote must reach a higher threshold, such as at least 60% of valid votes            | Protects lasting rules but lets a minority block change                                 | British Columbia in 2005: 57.7% voted yes, short of the 60% required                                            |
+| Electorate threshold | The yes vote must reach a set share of all registered voters | An approval quorum using the register to count the electorate                                                           | Scotland in 1979: 51.6% voted yes, but only 32.9% of the electorate, short of the required 40%                  |
 | Double majority      | A majority of voters and a majority of regions               | Protects smaller regions                                                                | Swiss constitutional amendments                                                                                 |
+
+## What if the register is in dispute?
+
+Imagine a referendum with 390 votes in favour and 300 against. The register lists 1,000 voters. An interrupted identity service can confirm only 950, including all 690 who voted. A rule requiring a majority and approval from at least 40% of the electorate needs 400 votes in favour on the original roll. Using only confirmed entries lowers the requirement to 380. A change in how an office counts people who cast no ballot could reverse the result.
+
+A simple majority would survive even if 50 additional voters all opposed the proposal. That still leaves any wrongful exclusion to remedy. Under the 40% rule, ten more votes in favour could decide the issue if all 1,000 belong on the register. [Check the count and the opportunity to take part separately](secret-ballots-verifiable-counts-and-coercion.md). Give an independent body authority to resolve omissions and duplicates under rules fixed before voting, with a private way to vote in time. Where the outcome remains in doubt, use the agreed procedure to extend or repeat the vote. Never ask excluded voters how they intended to vote.
+
+The strongest argument for an approval quorum is that a small, organised group should need broad support to change a constitution. A second vote on settled terms allows reconsideration but could attract the same small group twice. A quorum tests breadth only if the electorate can be established and people can participate. [The Venice Commission](https://www.venice.coe.int/webforms/documents/?pdf=CDL-PI%282023%29012-e#page=33) generally advises against either quorum and allows an approval requirement for questions of fundamental constitutional significance.
 
 ## Repeat votes
 
@@ -36,7 +44,7 @@ A referendum that can be repeated every year settles nothing, while one that can
 ## Recommendations
 
 1. Have an independent body check the wording.
-2. Avoid turnout quorums. Where some threshold is needed, use an approval quorum.
+2. Avoid turnout quorums. Consider an approval quorum only for a fundamental change where the electorate can be established reliably and broad affirmative support matters enough to risk blocking a majority.
 3. Keep supermajorities and double majorities for founding rules.
 4. Use two stages when there are several ways to change.
 5. Publish what will happen under each result.

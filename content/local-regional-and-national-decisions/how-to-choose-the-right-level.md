@@ -51,3 +51,13 @@ Placing decisions is itself a decision, and an important one: whoever controls i
 The advantages behind each direction are set out in [the case for local and regional decisions](the-case-for-local-and-regional-decisions.md) and [the case for national decisions](the-case-for-national-decisions.md).
 
 Cheap analysis can let a small district compare its own options. Shared rivers, transport and services used across boundaries still need wider agreement. Before pooling administration, test whether a member can [leave with usable records](../superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning.md).
+
+## Can a very small community govern without its own administration?
+
+A village wants its last bus to meet the evening shift. Nine neighbours want earlier services. If the vehicles and drivers are separate and each village pays for its own choice, let the village set its timetable. A common office can process ten different timetables. If the same driver must take two routes, agree the shared constraint first and leave the rest to each village.
+
+Get offers for one common policy, ten policies run through one office and ten separate offices. Give each operator the same planning tools. Show the extra cost per household of local choice and the cost of independence from that operator. The [OECD's review of scale](https://www.oecd.org/en/publications/federalism-of-scale_dfbf2d06-en.html) considers cooperation and the reassignment of responsibilities alongside mergers. The right scale can differ between operating a service and setting a rule.
+
+Ask who can take a decision that costs the common office money. If the contract gives the office a veto over even a fully funded timetable, renegotiate the contract or enable another operator to carry out that part. Where the decision imposes a cost on neighbours, give them a say over that cost.
+
+A village may have just one person able to review a complaint and that person's family may be involved. Arrange an outside reviewer before the first dispute, give residents a private way to reach them and fund the remedy. Share that function while keeping the timetable local. Recheck after an election, the loss of a volunteer and a year in which the village cannot finance the agreed minimum.

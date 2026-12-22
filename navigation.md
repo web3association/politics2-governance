@@ -101,6 +101,7 @@
 * [Monitoring, fail-safes and recovery](content/superintelligence-and-public-decisions/monitoring-fail-safes-and-recovery.md)
 * [National guidance, regional choice and faster learning](content/superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning.md)
 * [Who controls superintelligence in public services](content/superintelligence-and-public-decisions/who-controls-public-ai-systems.md)
+* [Could P = NP make self-government easier?](content/superintelligence-and-public-decisions/p-versus-np-and-public-decisions.md)
 * [Superintelligence for voters and representatives](content/superintelligence-and-public-decisions/ai-assistance-for-voters-and-representatives.md)
 * [Can everyone be heard in a large consultation?](content/superintelligence-and-public-decisions/large-scale-consultation.md)
 

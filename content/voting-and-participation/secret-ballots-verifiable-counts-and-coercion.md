@@ -23,7 +23,7 @@ Detailed ballots carry a particular risk. A ballot ranking 10 candidates can be 
 | Paper at a polling station                        | Observable from start to finish; can be recounted by hand; the booth protects privacy | Slow to count; human error                                       | Most national elections                                                                                                                                                                                |
 | Postal voting                                     | Convenient                                                                            | A vote can be filled in under someone else's eye                 | Widely used                                                                                                                                                                                            |
 | Machines at a polling station with a paper record | Fast; the paper allows an audit                                                       | The software must be trusted unless the paper is checked         | Many US states                                                                                                                                                                                         |
-| Internet voting                                   | Convenient and accessible                                                             | Device security, pressure at home and difficulty of verification | Estonia since 2005, where voters can vote again online or on paper and only the last vote counts. Switzerland halted its trials in 2019 after researchers found flaws, and resumed limited use in 2023 |
+| Internet voting                                   | Convenient and accessible                                                             | Device security, pressure at home and difficulty of verification | [Estonia](https://www.valimised.ee/en/internet-voting/more-about-i-voting/introduction-i-voting) counts the last online vote unless the voter casts a paper ballot at a polling station, which takes precedence. Switzerland halted its trials in 2019 after researchers found flaws, and resumed limited use in 2023 |
 
 ## How anyone can check a count
 
@@ -31,6 +31,23 @@ Detailed ballots carry a particular risk. A ballot ranking 10 candidates can be 
 * **Risk-limiting audits.** A random sample of paper ballots is checked by hand, large enough to confirm the result with high confidence. Colorado has required them statewide since 2017.
 * **End-to-end verifiable systems.** Each voter receives a code that lets them check their ballot was included without revealing how they voted, and anyone can check the total mathematically. Takoma Park, Maryland, used such a system for city elections in 2009.
 * **Totals that can be added up.** Publishing totals at the lowest level that keeps votes secret lets anyone add them up and confirm the overall result.
+
+## What if the voting service stays online but its evidence is disputed?
+
+Ask what is in doubt before choosing the remedy. The [US National Academies](https://www.nationalacademies.org/news/securing-the-vote-new-report) recommend human-readable paper ballots and audits. A record the voter can inspect before casting, kept under independent observation, gives a count something to be checked against. Printing the disputed electronic total afterwards adds no such evidence.
+
+| Dispute | What can still be checked? | What a recount leaves unresolved |
+| --- | --- | --- |
+| Eligible voters were refused | Independent register evidence and complaints received while voting was open | Which people never managed to cast a ballot |
+| A delegate used withdrawn authority | Effective withdrawals, deadlines and the rules for a [personal override](flexible-delegation.md) | Whether a voter had a private way to intervene in time |
+| The count is wrong | Independently preserved ballots compared with the declared result | Whether anyone was pressured to vote a particular way |
+| Choices may have been disclosed | What information was kept, who had access and whom to warn | Secrecy already lost |
+
+Suppose a proposal passes by six votes and eight eligible people were wrongly excluded. Their participation could have changed the result. A perfect recount of the ballots cast leaves that possibility open. Give an independent election body power to hear objections before closing, offer an accessible route to vote once and order a fresh vote where a material uncertainty cannot otherwise be resolved. Set those rules in advance. Even an exclusion too small to change the result calls for a remedy. Test the [threshold for the actual decision](referendums-thresholds-and-quorums.md#what-if-the-register-is-in-dispute). A majority in the ballots cast may be only one condition.
+
+Preserve any evidence of participation separately from choices. Asking voters to reveal how they voted would put the secret ballot itself at risk.
+
+Check who stayed away as well as who was turned away. At the 2024 UK general election the [Electoral Commission](https://www.electoralcommission.org.uk/media-centre/electoral-commission-calls-improvements-voter-id-accessibility) estimated from polling station records that about 16,000 people in Great Britain could not vote because they lacked accepted identification. In a separate survey, around 4% of non-voters linked their decision to the identification requirement. Those figures cover different groups. When moving a vote to staffed stations, ask non-voters about the journey, the documents required and the privacy of any assistance.
 
 ## Defences against coercion and vote buying
 
