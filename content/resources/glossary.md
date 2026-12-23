@@ -11,6 +11,7 @@ The terms below are used throughout. Where a term has other meanings elsewhere, 
 | Band | One of five descriptions of what would settle a question, from preferences to applying an agreed rule. Authority and risk require separate judgements |
 | Capture                    | When an institution serves a narrow group rather than the public it was set up for                                             |
 | Citizens' assembly | A group selected by lot to study a question and usually make recommendations. Its mandate determines what it can decide |
+| Citizenship | Legal membership of a state. A citizen may belong to one, several or none of the historical peoples living there |
 | Completion rule | How to use a remaining budget after the main count cannot select another project |
 | Condorcet method           | A ranked method that elects the option that beats every other option head to head                                              |
 | Conflicting mandates | Instructions whose [combined effects](../superintelligence-and-public-decisions/conflicting-mandates.md) cannot satisfy all the protections or objectives people authorised. |
@@ -20,7 +21,8 @@ The terms below are used throughout. Where a term has other meanings elsewhere, 
 | Decision disapproval       | A ballot option to reject the whole set of options, so that the decision is abandoned or reopened if enough voters choose it   |
 | Delegate                   | A person who casts votes on behalf of others who have chosen them                                                              |
 | Direct democracy           | A system in which voters decide laws and policies themselves, usually through referendums and initiatives                      |
-| Double majority            | A rule requiring both a majority of voters and a majority of regions                                                           |
+| Double majority | Two majority tests for the same proposal, such as a majority overall and a majority of regions or of a people giving up a power |
+| Electorate | The people entitled to vote in a particular election or decision |
 | Expressive approval voting | Approval voting combined with feedback labels and, optionally, confidence levels and a decision disapproval                    |
 | Expressive voting          | Optional feedback that voters can give before a vote or with their ballot, recorded separately from the ballot                 |
 | Feedback label             | One of a standard set of reasons, such as "too expensive" or "not enough information", that voters can attach to an option     |
@@ -32,14 +34,18 @@ The terms below are used throughout. Where a term has other meanings elsewhere, 
 | Median | The middle value in an ordered list. With an even count, specify which middle value to take or how to combine them |
 | Method of equal shares | A family of budget rules starting with equal spending power per ballot. Which projects it selects depends on costs, support, the version used and any completion rule |
 | Mixed-member proportional  | An electoral system that combines local representatives with party seats that make the overall result proportional             |
+| National membership | Belonging to a nation under civic, cultural, ancestral or mixed criteria |
 | Participatory budgeting    | A process in which residents decide how to spend part of a public budget                                                       |
 | Popular initiative         | A proposal put to a public vote by collecting a set number of signatures                                                       |
 | Proportional approval voting | A committee rule giving each voter diminishing additional credit for each further elected candidate they approve |
 | Quadratic voting           | A method in which voters spend an equal budget of credits, and each extra vote for the same option costs more than the last    |
 | Referendum                 | A public vote on a single question, mandatory when the constitution requires it and optional when voters trigger it            |
 | Representative democracy   | A system in which voters elect people to make decisions on their behalf                                                        |
+| Residence | Living in a place. The terms on which someone may remain there can change |
 | Risk-limiting audit | A check of trustworthy ballot records designed to limit the chance of letting an incorrect election outcome stand |
 | Score voting               | A method in which voters give each option a score and the highest total wins                                                   |
+| Separate consent | A requirement that a specified community agree to a particular change before it can take effect |
+| Settlement | Permission to make a lasting home in a territory |
 | Shape of a choice          | The form a decision takes, such as yes or no, one from several or a costed set of projects                                     |
 | Single transferable vote   | A proportional method in which voters rank candidates in districts that elect several members                                  |
 | Single-peaked preferences | Preferences on an ordered scale where each person has an ideal point and prefers closer options on either side to ones further away on that same side |
@@ -49,5 +55,6 @@ The terms below are used throughout. Where a term has other meanings elsewhere, 
 | Temperature check          | An optional stage before a vote in which voters give feedback so that a proposal can be improved before the decision           |
 | Turnout quorum             | A rule that a referendum result counts only if a set share of voters takes part                                                |
 | Value choice               | A decision about what matters most, which evidence can inform but cannot settle                                                |
+| Vote weight | How much each ballot counts within a given tally |
 
 See [what a decision does](../understanding-public-decisions/what-a-decision-does.md), [the shape of the choice](../understanding-public-decisions/the-shape-of-a-choice.md) and [the five bands](../understanding-public-decisions/from-value-choice-to-calculation.md) before using the [catalogue](../the-decision-catalogue/the-decision-catalogue-at-a-glance.md). The [voting examples](../voting-and-participation/voting-methods-compared.md) and [budget calculation](../voting-and-participation/voting-on-budgets-and-project-lists.md) show how small changes in a rule affect the outcome.

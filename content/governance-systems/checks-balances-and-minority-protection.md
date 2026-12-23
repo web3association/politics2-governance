@@ -27,8 +27,8 @@ A proposal can spread a small gain widely and put most of the loss on one group.
 Consider how much protection would address the harm and which additional powers could be abused.
 
 * **Compensation** for people who bear concentrated costs for a wider benefit, as with land taken for infrastructure.
-* **A higher threshold** for decisions that fall heavily on an identifiable group.
-* **Separate consent** where autonomy is at stake and alternatives leave a group exposed to lasting loss. Test [the Northern Ireland example and the costs of a veto](../participation/when-should-a-minority-have-a-separate-say.md).
+* **A higher threshold** where a lasting decision needs broader support. Even two thirds overall could leave everyone in the group bearing the loss opposed.
+* **Separate consent** before a people surrenders a protected power. Compare [a transfer of authority with a veto over ordinary services](../participation/when-should-a-minority-have-a-separate-say.md).
 * **Universal protections** that no majority at any level can remove. Which protections could apply everywhere is covered by [Law](https://law.politics2.org).
 
 ## The cost of too many checks

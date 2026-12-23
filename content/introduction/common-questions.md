@@ -12,6 +12,14 @@ Describe what happened, even if you have no solution. A workable arrangement giv
 
 Ask which part of the decision affects you. Anyone relying on the service needs a way to raise a problem and challenge a mistake. Sharing a cost, losing a connection or being subject to a lasting rule can strengthen the case for [a formal share in the decision](../voting-and-participation/who-votes-and-with-what-weight.md).
 
+## If I live here, can I vote?
+
+A town may include habitual residents in a budget vote even if national elections are reserved for citizens. Where a [work invitation keeps being renewed](../voting-and-participation/who-votes-and-with-what-weight.md#what-changes-when-a-worker-stays), ask who can be held to account for the terms of residence. A council vote gives no control over a national minister. An independent appeal can protect a worker today while the case for changing the electorate is heard.
+
+## Can a people govern itself if its members are outnumbered?
+
+It can elect its own assembly with the power and funding to run its schools. A district majority might otherwise take that authority away, even with every vote counted equally. [Northvale's school vote](../participation/when-should-a-minority-have-a-separate-say.md#who-can-transfer-control-of-the-schools) shows how separate consent can protect that power while all citizens keep equal rights in ordinary elections. Control of [future settlement](../participation/when-should-a-minority-have-a-separate-say.md#who-controls-settlement) needs its own agreement.
+
 ## Why should every vote count equally when some people pay more tax?
 
 Those subject to the same political power need a way to protect their interests even when their incomes differ. Weighting votes by tax gives the people who can contribute most a larger say over everyone else's obligations. Compare [membership and exposure to the decision](../voting-and-participation/who-votes-and-with-what-weight.md) and [specific protection against serious harm](../participation/when-should-a-minority-have-a-separate-say.md).

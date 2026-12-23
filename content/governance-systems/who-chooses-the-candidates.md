@@ -14,6 +14,12 @@ A party can assemble a programme that pays for its promises, recruit candidates,
 
 That discipline can also suppress objections. If leaders control a candidate's position on a list, an elected member may fear losing their place more than losing constituents' support. A local selection process can move the same problem to a small group of regular members.
 
+## Who may stand for election?
+
+Give adult citizens, including naturalised citizens, an equal opportunity to stand for ordinary public office. Test extra conditions against the duties of the post. If a candidate holds a contract the council supervises, compare disclosure, withdrawal from the contract and exclusion from office. Apply the same test to every candidate. See the UN Human Rights Committee's [General Comment 25, paragraphs 3–4 and 15–16](https://hrlibrary.law.umn.edu/gencomm/hrcom25.htm) on reasonable and objective qualifications.
+
+A people choosing [its own representatives](../participation/when-should-a-minority-have-a-separate-say.md#who-speaks-for-a-group) has a different claim from parties allocating public offices between recognised groups. If every post is reserved, what happens to citizens who belong to none of those groups? In [Sejdić and Finci v Bosnia and Herzegovina, paragraphs 47–50 and 56](https://hudoc.echr.coe.int/eng?i=001-96491), the European Court of Human Rights found discrimination in the continued exclusion of the Roma and Jewish applicants from standing for the House of Peoples and the Presidency.
+
 ## Who should nominate?
 
 | Route | What it protects | Who may be left out? |

@@ -29,6 +29,12 @@ Many nations combine several of these, for example a federal system with autonom
 * **Regional autonomy** fits communities with a distinct identity but can cause resentment elsewhere, for example when members elected in an autonomous region vote on laws that apply only to other regions.
 * **Special jurisdictions** allow new approaches to be tried but risk becoming enclaves with weaker protections. Universal protections should still apply inside them.
 
+## What if two peoples share a territory?
+
+Where historical communities live in different valleys, regional autonomy can give each control over its schools. Where their families live next door to one another, a boundary could put one people in the minority on both sides. Consider [assemblies elected by each people](../participation/when-should-a-minority-have-a-separate-say.md#who-speaks-for-a-group) to govern their own teaching, with one council for the site, access and transport. People belonging to both or neither need a say in common services and a way to challenge exclusion.
+
+A council may already have power to share a building. A lease cannot stop a legislature abolishing the assembly. That needs a constitutional guarantee binding the legislature. [Authority over future settlement](../participation/when-should-a-minority-have-a-separate-say.md#who-controls-settlement) has to be negotiated separately.
+
 ## Keeping the division secure
 
 Five arrangements can help protect a community's powers. Each also makes some future changes harder.

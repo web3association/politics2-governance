@@ -4,9 +4,9 @@ The evening bus, a disputed payment and a decision about who belongs each raise 
 
 ## Politics2
 
-* [**Nationalism**](https://docs.nationalism.io) compares claims to membership and self-government. Use it to test a proposed boundary, then ask [which affected people still need a say](../voting-and-participation/who-votes-and-with-what-weight.md).
+* [**Nationalism**](https://docs.nationalism.io) examines who belongs to a nation and the claims of historical peoples to self-government. For each power, ask [who may authorise its transfer](../the-decision-catalogue/constitution-membership-and-political-authority.md), [whose consent is needed](../participation/when-should-a-minority-have-a-separate-say.md) and [who can vote or stand](../voting-and-participation/who-votes-and-with-what-weight.md).
 * [**Law**](https://law.politics2.org) examines the protections that should limit public power. A council can already give reasons and reconsider a policy. Enforcing a new right against an unwilling council requires authority for a reviewer or court.
-* [**Identity**](https://identity.politics2.org) examines how someone can demonstrate eligibility. Compare it with a staffed register, independent corrections and a private ballot in a [disputed referendum](../voting-and-participation/referendums-thresholds-and-quorums.md). Allowing someone to submit evidence need not require proof of voting entitlement.
+* [**Identity**](https://identity.politics2.org) examines how to prove eligibility and correct a record in time. A staffed register and private appeal can protect a vote when a credential fails. Even perfect records leave open [whether the rule excludes people unfairly](../voting-and-participation/referendums-thresholds-and-quorums.md#who-votes-on-a-change-to-the-electorate).
 
 ## Economy2
 
