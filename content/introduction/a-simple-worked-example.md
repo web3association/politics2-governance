@@ -1,60 +1,58 @@
 ---
-description: >-
-  A town and its region decide on evening buses, from a resident raising the
-  problem to an AI-built timetable, and who answers when the service falls
-  short.
+description: "A hospital cleaner asks for a later bus. Follow her proposal through a vote, the first journey, a failed promise and next year's budget."
 ---
 
 # A simple worked example
 
-A market town of 40,000 people sits in a region of about a million. The last bus from the town centre leaves at 7pm. Hospital cleaners, care workers and restaurant staff who finish later walk home or pay for taxis. One of them raises the problem at a town meeting.
+A market town of 40,000 people sits in a region of about a million. The last bus on the hospital route leaves at 7pm. A cleaner finishes at 9pm. She lives over the town boundary and the transport committee meets during her shift.
 
-The example follows that complaint through every stage of a public decision. The same steps apply to almost any decision a community makes.
+The following figures and rules are illustrative. The test for the town is whether she can get home, what it costs and what happens to everyone else.
+
+## Raising the problem
+
+The cleaner leaves a message with the council. A neighbourhood officer calls before her next shift, gives her a reference and explains when the shortlist closes. The hospital could adjust some shifts. A staff shuttle would miss restaurant workers. The officer asks the transport team to cost a public journey too.
+
+The team initially rejects it because it would need another driver. The cleaner asks whether an existing run could start later. A reviewer [checks the roster before the deadline](../participation/what-if-nobody-will-consider-my-proposal.md). A revised option makes the shortlist. The person who proposed park repairs can challenge the new price on the same terms.
 
 ## Splitting the question
 
-The complaint looks like one decision but contains several:
+The region runs the network and sets a minimum service. It already funds accessible daytime buses. The town can buy additional hours under the regional contract. It must check the choice with the next village before promising a shared driver. Suppose both agree and the town alone pays for the additional service.
 
-* **Whether the town should pay for evening buses at all**, rather than a new park or longer library hours. This is a preference informed by evidence about cost and use.
-* **What counts as an adequate evening service**: how late, how often and to which neighbourhoods. The region already sets minimum standards for its network, so this is partly a regional question.
-* **How to design the timetable** that meets the agreed standard at the lowest cost. Once the standard and budget are fixed, this is evidence-led work.
-* **How much to pay the operator** each month. Once the contract is signed, this is a calculation.
-
-Each part has a different answer to who should decide and how a mistake can be corrected.
-
-## Deciding at the right level
-
-The region runs the bus network and sets a minimum service for every town. The town may pay for more than the minimum from its own budget. National rules require accessible vehicles and stops. Nobody needs a national vote on bus times in one town, and the town cannot lower the accessibility floor that protects disabled passengers everywhere.
+Give the worker a right to propose, challenge the estimate and report a failure. The town uses equal votes for adult residents for its discretionary budget, so she has no vote in this round. That boundary becomes harder to justify if her community also pays or loses a service. Then [decide the shared part together](../voting-and-participation/who-votes-and-with-what-weight.md).
 
 ## Choosing between projects
 
-The town puts £600,000 a year into a participatory budget. Residents can approve any of the costed proposals: evening buses at £250,000, park repairs at £200,000, longer library hours at £150,000 and street lighting at £180,000. The count uses the method of equal shares, so a large group cannot fund every project it likes while smaller groups get nothing. Evening buses, the library and street lighting are funded.
+The council authorises £600,000 for one year. Each of 600 voters can approve any of four costed projects. Of these voters, 250 support only evening buses. The other 350 support extra library hours, lighting and park repairs.
 
-Some residents delegated their transport votes to a neighbour who drives buses for a living. One of them disagrees with her and votes directly, which overrides the delegation for that decision only.
+| Project | Price | Most approvals first | Equal shares |
+| --- | --- | --- | --- |
+| Library | £150,000 | Funded | Funded |
+| Lighting | £180,000 | Funded | Funded |
+| Park | £200,000 | Funded | Left out |
+| Bus | £250,000 | Left out | Funded |
+| Unspent | | £70,000 | £20,000 |
+
+The town had chosen equal shares to give groups a chance to fund a priority within their share. Each ballot starts with £1,000 of spending power. The 350 can cover the library and lighting. The 250 can just cover the bus. A quote of £251,000 could change the result. [Check the count and how the balance is spent](../voting-and-participation/voting-on-budgets-and-project-lists.md).
+
+The town uses direct votes for this ballot. Even if people had delegated transport matters to a bus driver, this single choice also spends the library and parks money. It would take a [separate budget instruction](../voting-and-participation/flexible-delegation.md) to give someone that power.
 
 ## Designing the timetable
 
-The region gives its timetabling system a mandate: at least one bus an hour until 11pm on the three routes serving the hospital and the eastern estates, accessible stops, a cost within £250,000 a year, and no loss of existing daytime service. The system must flag any trade-off it cannot resolve within those limits, such as a route it cannot serve without exceeding the budget.
-
-For the first month the AI-built timetable runs alongside one drawn up by the region's planners, and both are published. Representatives confirm the switch only after comparing them.
+The council authorises a last departure at or after 9pm within the £250,000 price. Regional planners compare their timetable with an alternative prepared using superintelligence. They check the stops, drivers, hours and onward connections before asking the operator to run the service. The council retains the power to alter what it buys.
 
 ## When the service falls short
 
-Three months later, buses to the eastern estate stop running after 9pm. The public record lets residents see which of three things went wrong:
+The bus leaves at 9pm exactly. The cleaner needs ten minutes to walk from the ward. It has gone by the time she gets there.
 
-1. **The region withheld funding.** Residents complain to their regional representatives, who can restore it.
-2. **The operator missed the standard.** The region enforces the contract, with penalties set in advance.
-3. **The timetable was badly designed.** The system had been given out-of-date stop locations. Residents ask for a correction, the data is fixed and the timetable is rerun.
+* If the bus had failed to run, the contract manager could require a replacement.
+* If the stop had been recorded in the wrong place, the planner could correct it and review other affected journeys.
+* If the operator had ignored an agreed connection, the cleaner could challenge the way the promise was applied.
+* Here the operator kept the promise. The cleaner needs the council to [change the promise](../delivery-accountability-and-review/what-if-the-rule-worked-exactly-as-written.md).
 
-If residents think the standard itself is too low, that is a fourth route: asking the town to change the rule, not appealing against how it was applied.
+The officer carries her original request forward. The council compares moving the departure to 9.15pm with a connecting shuttle. It hears from passengers who would miss a train if the bus moved. Suppose a roster change protects that connection and costs another £8,000 this year. The council authorises the change in public, leaving £12,000. It asks workers whether the new time works, including on nights when a handover runs late.
 
-## The decision in summary
+## After the election
 
-| Part of the decision                 | Band | Level                         | Who decides                                             | How it is challenged                       |
-| ------------------------------------ | ---- | ----------------------------- | ------------------------------------------------------- | ------------------------------------------ |
-| Fund evening buses or something else | 2    | Town                          | Residents through the participatory budget              | Next budget round                          |
-| Minimum evening service              | 2–3  | Region, topped up by the town | Regional representatives                                | Ask representatives to change the standard |
-| Timetable within the standard        | 4    | Region                        | AI system under a mandate, confirmed by representatives | Request a correction                       |
-| Monthly payment to the operator      | 5    | Region                        | Contract formula                                        | Audit and contract enforcement             |
+New councillors want the park repaired. The contract still runs to the end of the year. The [new administration](../governance-systems/how-can-a-government-be-replaced.md) needs the signed terms, the revised timetable and unresolved complaints. Renewing the bus and library at their original prices and maintaining the lights would take £412,000 next year. The revised service needs a fresh quote.
 
-After a year the region publishes ridership figures. Evening trips have grown enough that two other towns ask to copy the arrangement, which is how local choice spreads what works. See [experimentation, learning and wider adoption](../local-regional-and-national-decisions/experimentation-learning-and-wider-adoption.md).
+[Follow the money into the next budget](../governing-public-revenue-and-spending/one-year-in-the-town-budget.md). A one-year vote secured one year of funding. A lasting commitment needs an answer about who will pay and who can question a withdrawal before the service ends.

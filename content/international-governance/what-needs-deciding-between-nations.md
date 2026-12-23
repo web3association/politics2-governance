@@ -1,23 +1,23 @@
 ---
 description: >-
   Which questions need international answers, from shared resources and
-  cross-border harms to common standards and the risks of advanced AI, and which
+  cross-border harms to common standards and dependence on superintelligence, and which
   do not.
 ---
 
 # What needs deciding between nations
 
-Most public decisions can be taken within a nation. A smaller set cannot, because their effects cross borders or because they only work if nations agree. Identifying that set matters in both directions: leaving these questions to each nation fails the people affected, while moving other questions to the international level takes decisions away from the people best placed to make them.
+A national government can set the terms for its own factory. It cannot on its own protect people drinking water downstream from another country's factory. Start with the consequence that crosses a boundary and ask what each side could do alone.
 
 ## Questions that need international answers
 
-* **Shared resources.** Rivers that cross borders, fisheries, the atmosphere and the oceans. The Indus Waters Treaty of 1960 divides the rivers of the Indus basin between India and Pakistan. India announced in 2025 that it was holding the treaty in abeyance, which shows how hard such agreements are to enforce.
+* **Shared resources.** A river, fishery or aquifer can sustain several countries. The [World Bank's account of the 1960 Indus Waters Treaty](https://www.worldbank.org/en/brief/2018/07/11/fact-sheet-the-indus-waters-treaty-1960-and-the-world-bank) distinguishes the standing commission, technical differences and disputes requiring a separate procedure.
 * **Harms that cross borders.** Pollution, pandemics and financial crises spread regardless of where they start.
-* **Common standards.** Aviation, shipping, telecommunications and post depend on shared rules. The International Telecommunication Union was founded in 1865 and the Universal Postal Union in 1874.
+* **Common standards.** Radio use near a border can interfere with a neighbour's signals. Countries can agree frequencies without adopting a common broadcasting policy.
 * **Movement of people and goods.** Trade rules, visas and the recognition of qualifications all involve at least two countries.
-* **Mobile tax bases.** Companies can move profits between countries more easily than land or people. In 2021 over 130 countries agreed a global minimum tax rate of 15% for the largest multinational companies.
+* **Mobile tax bases.** If two countries claim the same profit, compare shared definitions, allocation rules and a procedure for disputing double taxation.
 * **Security.** Arms control, alliances and the prevention of war.
-* **Risks of advanced AI.** The development of the most capable AI systems, where one nation's choices can affect everyone. Early steps include the Bletchley Declaration of 2023 and the Council of Europe's convention on AI, opened for signature in 2024.
+* **Shared dependence on superintelligence.** A supplier serving many countries can transmit a mistake to several administrations. Agree when to report failures and who can check them.
 
 ## Questions that usually do not
 
@@ -27,16 +27,18 @@ Most choices about schools, culture, language, local land use, service levels an
 
 | Kind              | What it looks like                                                                 | Examples                                                                                       | What it needs                                                             |
 | ----------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| Coordination      | Everyone gains from a common answer, and no one gains from breaking it once agreed | Aviation rules, radio frequencies, telecommunications standards                                | A common standard or mutual recognition, which largely enforce themselves |
-| Collective action | Each nation gains by breaking the agreement while the others keep it               | Emissions, overfishing, competition to cut taxes on profits, a race to deploy risky AI systems | Binding commitments, monitoring and enforcement                           |
+| Coordination | Once everyone adopts the same convention it pays to keep using it | Compatible alerts about a polluted river | A common format, tests and a way to change versions |
+| Collective action | Someone gains by leaving the cost to others | Upstream discharges, overfishing or shared inspection costs | Monitoring and consequences for breaking the agreement |
 
 Telling these apart decides which [form of international cooperation](forms-of-international-cooperation.md) is needed. Coordination problems need little more than agreement on the answer. Collective action problems need agreements that are hard to break.
 
 ## Recognise where rules can coexist, agree where they cannot
 
-Where different national rules can sit side by side, nations can simply recognise each other's rules. In its Cassis de Dijon ruling of 1979, the European Court of Justice held that a drink lawfully sold in one member state could in principle be sold in the others. Recognition leaves each nation free to set its own rules while letting goods and people move.
+The [European Commission's account of mutual recognition](https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/mutual-recognition-goods_en) explains how the Cassis de Dijon case informed the treatment of goods lawfully marketed in another member state. A shared aim can sometimes be met under different national rules. Recognition still needs a procedure for justified restrictions, including the evidence required and the right to challenge them.
 
-Where rules cannot coexist, nations need a binding agreement. A dam on a shared river reduces the water reaching the countries downstream, and no amount of recognition solves that.
+Recognition alone cannot prevent an upstream withdrawal leaving too little water downstream. Compare a payment for reducing consumption, an agreed limit enforced nationally and a regulator able to restrict use across the river basin. Each requires a way to measure use, deal with a drought and respond to refusal.
+
+A problem can change character. Both sides want a warning in the same format. The factory that must issue it may fear liability. Independent monitoring and protection for people reporting an incident can matter more than a more precise standard.
 
 ## Three questions for every agreement
 

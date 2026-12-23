@@ -1,40 +1,33 @@
 ---
-description: >-
-  What benefit and debt-recovery failures in the Netherlands and Australia, and
-  pre-filled tax returns elsewhere, show about notice, appeals and
-  accountability in automated decisions.
+description: "What went wrong in two public programmes, how a pre-completed return differs and which safeguards to test before expanding a service."
 ---
 
 # Automated decisions in government
 
-Governments already use automated systems to decide who owes tax, who receives benefits and who should be investigated. Some of these systems have caused great harm, and others work well. The cases below involved simple rules and statistical models, not advanced AI, so their lessons concern how decisions are made and checked rather than how capable a system is.
+An office can use information it already holds to draft a form, flag a discrepancy or demand repayment. The same data error has different consequences at each stage. Ask who has to establish the facts, who loses money while they are disputed and who can correct a mistake across many cases.
 
-## The Dutch childcare benefits scandal
+## Dutch childcare benefits
 
-From around 2013, the Dutch tax authority treated tens of thousands of parents who claimed childcare benefits as suspected fraudsters, often over minor errors in their paperwork. Many were ordered to repay everything they had received, sometimes tens of thousands of euros, and some lost their homes. A risk model used to select claims for checks took account of whether claimants had dual nationality. A parliamentary inquiry in 2020 described the treatment as an unprecedented injustice, the government resigned in January 2021, and later that year the Dutch data protection authority fined the tax authority for processing nationality data in a discriminatory way.
+The [Dutch parliamentary inquiry](https://www.tweedekamer.nl/nieuws/persberichten/grondbeginselen-rechtstaat-geschonden) described failures of fundamental protections across several institutions. The [Dutch data protection authority](https://autoriteitpersoonsgegevens.nl/en/current/methods-used-by-dutch-tax-administration-unlawful-and-discriminatory) found that the tax administration's use of nationality data in handling childcare benefit applications was unlawful and discriminatory. A risk indicator could direct attention to a group on an unjustified basis.
+
+A more accurate prediction of who had been investigated in the past could reproduce earlier targeting. Inspect the choice of information, the basis for suspicion, the evidence needed before a sanction and the power to remedy an excessive response. Review a sample of people never flagged as well as those challenged. Responsibility extends to the officials setting rules, supervising enforcement and hearing objections.
 
 ## Robodebt in Australia
 
-From 2016, Australia's welfare agency compared the annual income people had reported to the tax office with the fortnightly income they had declared for benefits. Where the figures differed, the system spread the annual income evenly across the year and raised a debt, leaving people to prove that they had not been overpaid, often years later. The method was unreliable for anyone whose income varied. In 2019 a federal court declared such a debt unlawful, the government later agreed to repay or cancel the debts raised this way, and a royal commission reported on the scheme in 2023.
+[Services Australia](https://www.servicesaustralia.gov.au/information-about-robodebt?context=60271) identifies debts raised from July 2015 to November 2019 using averaged tax office income information. The [Royal Commission's report](https://robodebt.royalcommission.gov.au/publications/report) examined how the scheme was designed, administered and allowed to continue. Recommendations 17.1 and 17.2 concern a framework for automated decision-making and an oversight body. A recommendation records what the inquiry proposed. Check implementation separately.
 
-## Pre-filled tax returns
+To see the problem, suppose someone earned A$26,000 over a year. Spread across 26 fortnights, the average is A$1,000. They might instead have earned A$2,000 in each of 13 fortnights and nothing in the other 13. If eligibility depends on actual earnings in a particular fortnight, the annual total cannot establish an overpayment for that period.
 
-Denmark began pre-filling tax returns in 1988, using information reported by employers, banks and others, and many countries have since followed. The tax authority fills in what it knows, and the taxpayer checks it and corrects any errors. If the taxpayer makes no changes by the deadline, the return is accepted as it stands. For most people, filing takes minutes.
+Use a mismatch to ask a question. Require the office to establish the debt on relevant evidence and show how the person can contest it. If one inference fails, stop relying on it for everyone affected. Search past cases, correct records, return sums due and check which households still need help.
 
-## Lessons
+## Pre-completed tax returns
 
-| Lesson          | Dutch benefits                                        | Robodebt                                                    | Pre-filled returns                                               |
-| --------------- | ----------------------------------------------------- | ----------------------------------------------------------- | ---------------------------------------------------------------- |
-| Notice          | Parents were not told clearly why they were suspected | People received debt notices with little explanation        | Taxpayers see all the data used                                  |
-| Burden of proof | On parents                                            | On benefit recipients                                       | Shared: the authority supplies data and the taxpayer corrects it |
-| Appeals         | Slow and hard to use                                  | Slow, and many people paid rather than challenge            | Simple corrections before the return is final                    |
-| Accountability  | Officials and ministers were slow to act on warnings  | Doubts about lawfulness were not acted on for years         | The authority answers for errors in the data it supplies         |
-| Fairness        | Nationality was used in risk scoring                  | The method was unreliable for people with irregular incomes | The same rules apply to everyone                                 |
+[Finland's tax administration](https://vero.fi/en/individuals/tax-cards-and-tax-returns/your_tax_return_and_tax_assessment_deci/faq/the-pre-completed-tax-return-in-mytax--how-can-i-make-corrections-to-it/) shows taxpayers how to inspect and correct pre-completed information. An office can save someone retyping a figure and show them what to check. This is a useful alternative where the office can prepare a draft but the person knows something the office does not.
 
-## What these cases show and what they do not
+The opportunity to correct helps only if the person notices the mistake, understands the record and has time and evidence to act. Test a missing letter, an inaccessible account and a worker unable to obtain old payslips. Record cases corrected by the office itself and whether an unresolved error still turns into a demand.
 
-* **They show** that automation at scale multiplies the effects of both good and bad rules, that the burden of proof matters more than the technology, and that clear notice and accessible appeals are essential.
-* **They do not show** whether far more capable AI systems would make better or worse decisions. That is a separate question, covered in [which public decisions superintelligence could take on](../superintelligence-and-public-decisions/which-public-decisions-superintelligence-could-take-on.md).
-* **They do suggest** that, whatever the system, safeguards must be in place before it is used at scale, not added after harm appears. See [from advice to authorised action](../superintelligence-and-public-decisions/from-advice-to-authorised-action.md).
+## What these cases establish
 
-How people can challenge such decisions is covered in [challenging a decision or changing a rule](../delivery-accountability-and-review/challenging-a-decision-or-changing-a-rule.md), and how to keep human review real in [keeping human confirmation meaningful](../superintelligence-and-public-decisions/keeping-human-confirmation-meaningful.md).
+Ordinary data processing and enforcement rules can cause widespread harm. These cases cannot establish the frequency of harmful decisions across government, the safety of a different service or the performance of superintelligence. A successful drafting service can coexist with a seriously defective recovery scheme.
+
+Compare staff following a published rule, staff receiving advice and [bounded authority to act](../superintelligence-and-public-decisions/from-advice-to-authorised-action.md). Count wrongful refusals, missing awards, delays and unresolved cases, including people who never appeal. Require a demonstration that [reviewers can intervene](../superintelligence-and-public-decisions/keeping-human-confirmation-meaningful.md) and the office can [withdraw the power](../superintelligence-and-public-decisions/can-people-take-back-control-in-time.md) before the next payment.

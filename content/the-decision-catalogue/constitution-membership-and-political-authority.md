@@ -6,7 +6,7 @@ description: >-
 
 # Constitution, membership and political authority
 
-These decisions create the framework within which every other decision is made. They are rare, hard to reverse and binding on people who did not vote for them, so they need the widest consent of any decisions in the catalogue.
+Agreeing the conditions for membership and admitting one applicant are different decisions. A community may seek broad consent for the first and owe the applicant a prompt answer under the resulting rule.
 
 ## Decisions
 
@@ -23,7 +23,7 @@ These decisions create the framework within which every other decision is made. 
 
 ## Where the bands could move
 
-* Once membership criteria are adopted, most individual decisions on membership move to band 5. The criteria themselves stay in band 1.
+* CO4 is a calculation only when the criteria and evidence settle the claim. If an office disputes a person's residence, let the person challenge the evidence. If a long-term resident is excluded by design, reopen [who should have a say](../voting-and-participation/who-votes-and-with-what-weight.md).
 * The division of powers moves towards band 3 when there is good evidence about which level can deliver a service, but it never becomes a pure calculation, because autonomy is valued for its own sake.
 * Procedures for creating, merging or leaving a community are best agreed before any particular case arises, when no one knows which side of the question they will be on.
 

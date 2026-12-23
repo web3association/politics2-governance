@@ -30,7 +30,9 @@ Triggers should be set in advance, so that pausing a system does not depend on s
 | Loss of control                   | The responsible body can no longer inspect or change the system  |
 | Disputed authority | The service accepts instructions but the issuing body cannot independently confirm or withdraw them |
 
-Financial markets use a similar approach. Stock exchanges have circuit breakers that halt trading automatically when prices fall sharply, a measure introduced in the United States after the crash of October 1987.
+Specify which action to pause and which services must continue. A rise in appeals after opening a free telephone line warrants investigation. It need not halt every payment. A single unexplained reduction that could leave many households without rent may justify stopping the whole affected batch.
+
+Suppose failures fall from 200 of 1,000 applications to 153 of 900. The failure rate has improved from 20% to 17%, yet successful applications fell from 800 to 747. Find out what happened to the missing 100 before expanding. Include people who tried and never completed the form.
 
 ## Reaching a human review
 
@@ -38,16 +40,16 @@ Anyone affected by a decision should be able to ask for it to be reviewed by a p
 
 ## Keeping the ability to recover
 
-When a system takes over a task, the people who used to do it may lose their skills, and the old process may be dismantled. If the system then has to be paused, there may be nothing to fall back on. Aviation has faced this problem: in 2013 the US Federal Aviation Administration encouraged airlines to give pilots more chances to fly manually, because reliance on automation was eroding their skills. To keep the ability to recover:
+If staff seldom decide cases themselves, they may lose the ability to operate without the system. In aviation the [US Federal Aviation Administration's 2013 safety notice](https://www.faa.gov/sites/faa.gov/files/other_visit/aviation_industry/airline_operators/airline_safety/SAFO13002.pdf#page=1) encouraged opportunities to practise manual flight when appropriate. That example suggests a question for a public office. When did a member of staff last complete a payment from the source evidence without the usual recommendation?
 
 * **Keep the previous process documented** and able to restart.
 * **Keep trained people**, with regular practice on real or simulated cases.
-* **Keep records** in forms that people and other systems can use, not only the system that created them.
+* **Keep records** in forms that people and other systems can use independently of the original supplier.
 * **Test recovery** regularly, by pausing the system and running the fallback.
-* **Plan for replacement**, so that another system or supplier could take over. See [who controls public AI systems](who-controls-public-ai-systems.md).
+* **Plan for replacement.** Test a second supplier and a service run without either one. See [control of public systems](who-controls-public-ai-systems.md).
 
 How confirmation and monitoring work together is covered in [keeping human confirmation meaningful](keeping-human-confirmation-meaningful.md), and urgent action in [emergency powers and the return to ordinary authority](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md).
 
-Name the duty officer who can pause the service, restore the last valid rules, contact everyone affected and reopen past cases. Rehearse a day without the provider, including [a conflict between agencies](conflicting-mandates.md). Record what staff cannot recover in time.
+Name the duty officer who can pause the service, restore the last valid rules, contact everyone affected and reopen past cases. Rehearse a day without the provider, including [a conflict between agencies](conflicting-mandates.md). Record what staff cannot recover in time. Measure [capacity against the actual deadline](can-people-take-back-control-in-time.md).
 
 Repeat with the provider still online and the usual evidence of authority disputed. Keep information available and accept provisional claims to preserve deadlines. Hold the disputed change, arrange urgent provision and require an independent check before resuming it. Test whether the monitor can [end the temporary arrangement](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md) through a route the operator cannot block.

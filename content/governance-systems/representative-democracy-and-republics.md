@@ -6,35 +6,35 @@ description: >-
 
 # Representative democracy and republics
 
-In representative democracy, voters choose people to make decisions on their behalf for a fixed term. It is the main form of government in most democracies today, because it lets a large population take part without every person deciding every question.
+Voters authorise people to negotiate, decide and scrutinise on their behalf. Representatives can follow constituents' instructions on a particular issue or exercise judgement when new information changes the choice. Publish which commitments they regard as binding and when they will come back to voters.
 
-## Democracy and republic are different ideas
+## Democracy and republic
 
-* **A democracy** is a system in which power comes from the people, through free and fair elections or direct votes.
-* **A republic** is a system with no hereditary ruler, in which government is treated as a public matter, bound by law and answerable to citizens.
+* **Democracy** concerns people's power to choose, challenge and replace those who govern and to participate directly where they retain the decision. A contested election needs genuine alternatives and a meaningful opportunity to organise against the incumbent.
+* **Republic** here means a state without a monarch, in which public offices are constituted as public responsibilities. Calling a country a republic tells us little about who can actually challenge its rulers.
 
-A country can be both, as France and the United States are. It can be a democracy without being a republic: the United Kingdom, Japan and Sweden are democracies with hereditary monarchs who hold little or no political power. And a country can call itself a republic without being a democracy, if it holds no free elections.
+A constitutional monarchy can leave the government answerable to elected representatives. A republic can concentrate effective power in a party that cannot lose office. Ask [who can overrule whom](who-can-overrule-whom.md).
 
 ## Parliamentary and presidential systems
 
-| System            | How the executive is chosen                                                              | How it can be removed                              | Examples                           |
-| ----------------- | ---------------------------------------------------------------------------------------- | -------------------------------------------------- | ---------------------------------- |
-| Parliamentary     | The government is formed from, and depends on the confidence of, the elected legislature | By a vote of no confidence                         | The United Kingdom, Germany, Japan |
-| Presidential      | A separately elected president leads the government for a fixed term                     | Usually only by impeachment for serious wrongdoing | The United States, Brazil, Mexico  |
-| Semi-presidential | An elected president shares power with a prime minister answerable to the legislature    | The prime minister by a vote of no confidence      | France, Portugal                   |
+| System | How the executive is chosen | How it can be removed |
+| ----------------- | ---------------------------------------------------------------------------------------- | -------------------------------------------------- |
+| Parliamentary | The government is formed from, and depends on the confidence of, the elected legislature | By a vote of no confidence |
+| Presidential | A separately elected president leads the executive for a fixed term | At term end or through a specified removal procedure, for example impeachment followed by conviction |
+| Semi-presidential | An elected president shares power with a prime minister answerable to the legislature | The prime minister by a vote of no confidence |
 
-Parliamentary systems join the executive and the legislature, which makes government decisive but can concentrate power. Presidential systems separate them, which strengthens checks but can lead to deadlock.
+[International IDEA's constitution-building guide](https://www.idea.int/sites/default/files/2023-08/a-practical-guide-to-constitution-building.pdf) considers how these powers can be divided. A parliamentary majority can coordinate legislation and spending but may resist scrutiny of its own ministers. A separately elected leader can challenge the legislature yet claim an equally strong mandate during a budget impasse. A divided executive needs clear authority to act when the president and prime minister disagree.
 
 ## What representatives are for
 
-Representatives can act in two ways. As delegates, they follow the views of those who elected them. As trustees, they use their own judgement for the public good, as Edmund Burke argued to the voters of Bristol in 1774. Most act as a mix of both.
+Consider an election fought on a promise to keep two routes. After the election a driver leaves. A representative might insist on both routes, negotiate fewer journeys on each or seek a new mandate to drop one. Publish the changed constraint, whose interests were traded and when residents can [replace the government](how-can-a-government-be-replaced.md).
 
-Representatives do things that are hard to do any other way:
+A representative body can devote sustained time to several tasks.
 
 * **Weighing many priorities together**, as a budget requires.
 * **Bargaining and compromise** between groups with different interests.
 * **Scrutiny** of the executive and of agencies, through questions, committees and hearings.
-* **Clear responsibility.** Voters know whom to blame and can remove them.
+* **Responsibility.** A recorded vote can show who supported a choice. Coalition bargains can still obscure who insisted on it.
 
 ## Weaknesses
 
@@ -45,11 +45,11 @@ Representatives do things that are hard to do any other way:
 
 ## The changing role of representatives
 
-As more decisions move to standard rules, expert agencies and AI systems working within mandates, the work of representatives shifts. Less of it is deciding individual questions and more of it is:
+Rules, agencies and superintelligence can take over some recurring work. Representatives still have responsibilities that include the following.
 
 * making the value choices that remain,
-* setting and reviewing the mandates of agencies and AI systems,
+* setting and reviewing the mandates of agencies and systems acting for them,
 * hearing the case for changing a rule that has turned out to be unfair, and
 * holding to account everyone who acts on the public's behalf.
 
-How representatives are elected is covered in [electing representatives](../voting-and-participation/electing-representatives.md), and how mandates for AI systems work in [mandates: objectives, limits and when to return to people](../superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md).
+Follow the choice through [candidate selection](who-chooses-the-candidates.md), [allocating seats](../voting-and-participation/electing-representatives.md) and [the handover of power](how-can-a-government-be-replaced.md).

@@ -7,49 +7,49 @@ description: >-
 
 # Decision rules and voting weight between nations
 
-Once nations agree to decide together, they must also agree how. Two questions arise: how large a majority a decision needs, and how much weight each nation's vote carries. The answers reflect different views of whom international decisions represent: nations as equals, or the people within them.
+A voting rule between states determines how many governments must agree, how much each counts and which coalitions can block change. Those choices reflect different claims to represent citizens, member communities and contributors.
 
 ## How large a majority
 
-| Rule                  | How it works                                                                          | Strength                                          | Weakness                                                  | Example                                                                                             |
-| --------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------- | --------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| Unanimity             | Every member must agree                                                               | No member is bound against its will               | Any member can block, and holdouts can demand concessions | European Union decisions on tax and most foreign policy                                             |
-| Consensus             | A decision passes if no member formally objects                                       | Encourages compromise                             | Any member can still block, and decisions are slow        | The World Trade Organization                                                                        |
-| Qualified majority    | A set share above half must agree                                                     | Decisions can be taken despite objections         | Binds members who voted against                           | Important questions in the UN General Assembly, which need two thirds of members voting             |
-| Double majority       | A majority of members and a majority of the population they represent must both agree | Protects small members and large ones             | More complex to explain and to calculate                  | The Council of the European Union: 55% of member states representing at least 65% of the population |
-| Veto for some members | Named members can block any decision alone                                            | Keeps the most powerful members inside the system | Entrenches inequality and can paralyse decisions          | The five permanent members of the UN Security Council                                               |
+| Rule | How it works | Strength | Weakness |
+| --------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------- | --------------------------------------------------------- |
+| Unanimity | Every member must agree | No member is bound against its will | Any member can block, and holdouts can demand concessions |
+| Consensus | A decision passes if no member formally objects | Encourages compromise | Any member can still block, and decisions are slow |
+| Qualified majority | A set share above half must agree | Decisions can be taken despite objections | Binds members who voted against |
+| Double majority | A majority of members and a majority of the population they represent must both agree | Protects small members and large ones | More complex to explain and to calculate |
+| Veto for some members | Named members can block specified decisions | May keep a reluctant party involved | Can entrench unequal power |
 
-In the European Union's double majority, a blocking minority must include at least four member states, so that the few largest cannot block a decision on population alone. Switzerland uses a double majority within a nation: constitutional amendments need a majority of voters and a majority of cantons.
+Under the [Council of the EU's usual qualified majority rule](https://www.consilium.europa.eu/en/council-eu/how-does-the-council-vote/qualified-majority/), where all members take part on a Commission or High Representative proposal, at least 55% of member states representing at least 65% of the population must support it, subject to a minimum of four states for a blocking minority. Other cases have different rules. Compare [Swiss constitutional votes](../governance-in-practice/direct-democracy-in-switzerland.md), where people vote directly.
 
 ## How much weight each nation carries
 
-There are three basic answers:
+Start with three different claims to influence.
 
-* **One state, one vote.** Every nation counts equally, as in the UN General Assembly, where Tuvalu, with about 11,000 people, has the same vote as India, with about 1.4 billion.
-* **Weight by population.** Every person counts equally, but large nations can outvote small ones on everything.
-* **Weight by contribution.** Nations count in proportion to what they pay in. At the International Monetary Fund, votes follow each country's quota. The United States holds about 16.5% of votes, and major decisions need 85%, so it can block them alone.
+* **One state, one vote.** Each government has the same formal weight. A small state's position can count for much more per resident.
+* **Population weights.** Larger states carry more votes. A government casting its full weight on one side can conceal an almost evenly divided electorate.
+* **Financial contributions.** A larger payment can buy more say over a voluntary common fund. A country bearing the largest environmental harm may contribute little money.
 
-Several arrangements sit between these:
+Other designs combine these claims or try to equalise influence across two rounds of voting.
 
-* **Degressive proportionality.** Larger nations get more seats but fewer per person. In the European Parliament, Malta has 6 seats and Germany 96.
-* **Square-root weighting.** In 1946 the mathematician Lionel Penrose showed that when representatives vote on behalf of nations, giving each nation weight in proportion to the square root of its population gives every citizen roughly equal influence over the result. A version was proposed for the European Union in 2004.
-* **Two chambers.** One chamber represents nations or states equally and the other represents people, as in the US Congress and the Swiss Federal Assembly.
+* **Degressive proportionality.** Larger members receive more seats but fewer per person.
+* **Square-root weighting.** In a simplified two-stage vote, each citizen is less likely to be decisive inside a larger electorate. With independent, equally likely yes and no votes, that chance falls roughly with the inverse square root of population. [Analysis of two-tier voting](https://www.lse.ac.uk/cpnss/assets/documents/voting-power-and-procedures/workshops/2005/napel.pdf#page=2) examines how the case changes with the model. Voting weights need not translate into the same shares of decisive power.
+* **Two chambers.** Require agreement from one chamber representing governments and another elected by residents. A deadlock rule then matters as much as the weights.
 
 ## Why these answer different questions
 
-Each weighting answers a different question:
+Consider three states with 60, 25 and 15 residents. Under a rule requiring at least two states and over half the population they represent, the largest can pass a proposal with either partner. The two small states together cannot pass it. Every winning coalition needs the largest. Giving that state 60% of the weight has given it a veto.
 
-* **Equal citizenship** asks whether each person counts equally. Weighting by population answers yes.
-* **Equal representation of states** asks whether each self-governing community counts equally. One state, one vote answers yes.
-* **Contribution** asks whether those who bear the cost have a matching say. Weighting by contribution answers yes.
+* **Equal citizenship** asks how each person participates. With an internal majority in each state, a 31 to 29 vote in the largest state and 8 to 7 in the smallest could bind all 100, even if all 25 in the middle state oppose. Only 39 residents support the winning side.
+* **Equal representation of states** asks whether each self-governing community has the same formal vote. One state, one vote meets that test. Differences in bargaining power remain.
+* **Contribution** asks who risks the money. A payment share measures part of that burden. It ignores people who bear the consequences of a failed project.
 
-No single rule satisfies all three, which is why double majorities and two chambers are common. A useful guide is to match the weighting to what the decision does. Rules that bind individuals directly lean towards weighting by population. Agreements among nations over a shared resource lean towards equal states. Decisions about spending pooled money lean towards contribution, limited so that no single member can block everything.
+Where law binds individuals directly, give them representation across borders. For a limited agreement among communities, defend the consent of the members accepting the obligation. For voluntary spending, consider a capped financial vote alongside a membership vote. Publish the coalitions that can pass or block each decision before settling on a threshold.
 
 ## Protecting members who are outvoted
 
 * **Limited scope.** Majority voting applies only to subjects all members have agreed to share.
-* **Emergency brakes.** A member that believes a decision threatens a fundamental part of its own system can refer it to the heads of government, as the European Union allows in some areas of criminal law and social security.
-* **Opt-outs.** Members can stay outside particular policies. Denmark stays outside the euro, and its voters ended its opt-out from EU defence cooperation in 2022.
+* **A referral before adoption.** Permit a member to ask for higher-level talks when a proposal threatens a fundamental interest. Compare the [EU procedure in parts of criminal law](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52011DC0573). Fix a deadline and specify what happens after it.
+* **Opt-outs.** Allow a member to stay outside a project where the others can proceed without imposing costs on it. An opt-out from pollution controls can defeat the shared purpose.
 * **The right to leave**, on the terms set out in [forms of international cooperation](forms-of-international-cooperation.md).
 
-With only a few dozen voters, bargaining and deliberation matter more between nations than the counting rule. The methods in [voting methods compared](../voting-and-participation/voting-methods-compared.md) still apply, and so do the protections in [checks, balances and minority protection](../governance-systems/checks-balances-and-minority-protection.md).
+Test who can put alternatives on the agenda, require evidence of harm and reopen the agreement. A favourable voting weight has little value if another member alone chooses which proposals can be heard.

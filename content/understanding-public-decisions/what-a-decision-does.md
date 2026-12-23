@@ -1,15 +1,12 @@
 ---
-description: >-
-  Founding rules, standing rules, parameters, allocations, appointments,
-  individual cases and delivery, and why one question can be decided in more
-  than one of these forms.
+description: "How to distinguish a lasting rule, a one-off choice, an agreement and a report on what happened."
 ---
 
 # What a decision does
 
-Every public decision does one of a small number of things. Knowing which it is tells you how long the decision lasts, whom it binds and what kind of process suits it.
+A council agrees a minimum service, chooses a departure time and inspects the result. Each step gives somebody a different responsibility. Start with what the decision changes.
 
-## Seven things a decision can do
+## Forms of public action
 
 | Form            | What it does                                                         | Example                                                       | How long it lasts                    |
 | --------------- | -------------------------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------ |
@@ -20,18 +17,20 @@ Every public decision does one of a small number of things. Knowing which it is 
 | Appointment     | Chooses who holds an office                                          | Electing a mayor or appointing an auditor                     | One term                             |
 | Individual case | Applies the rules to one person, site or organisation                | A benefit claim, a planning application or a valuation appeal | That case only                       |
 | Delivery        | Decides how an authorised decision is carried out                    | Choosing a contractor or designing a timetable                | Until the task is done               |
+| Agreement | Binds two or more parties on terms they accept | Sharing a river or a bus fleet | Until expiry, variation or permitted withdrawal |
+| Monitoring | Assesses what happened against a standard | Audit of invoices or a service report | The period examined |
 
-Most of what people call politics happens in the first four forms. Most of what public bodies do every day happens in the last two.
+An individual case can also concern a particular event, such as an emergency declaration. A monitoring report records findings. Deciding to recover money, dismiss an officer or change the standard requires a further power. A report may trigger a pre-agreed response, in which case check who adopted that trigger and who can question the finding.
 
 ## One question, several forms
 
-The same question can often be decided in more than one form, and the choice of form matters as much as the answer. Take the rate of a charge on land values:
+Consider three ways a town can settle a charge on land values.
 
 * **As a parameter**, representatives set a new rate every year. Each year brings a new argument and a new chance for lobbying.
-* **As a yes-or-no approval**, a proposed rate goes to a vote. Whoever drafts the proposal controls the options voters see.
+* **As an allocation**, the council chooses a sum for a service. If an existing rule assigns the full sum to the charge, that spending decision also changes what taxpayers owe.
 * **As a standing rule**, the community adopts a formula once, such as a revenue target divided by the assessed value of land. The rate each year then becomes a calculation, and the argument moves to the target and the formula itself.
 
-Each calls for a different process. A formula deserves careful debate and a review date, because it will run for years. An annual rate needs a fast, predictable process with clear limits. A single approval needs fair rules about who drafts the question.
+Each calls for a different process. A formula deserves careful debate and a review date because it may run for years. An annual rate needs predictable limits. A budget vote needs to show the effect on bills. Any of these proposals could take the [shape of a yes-or-no question](the-shape-of-a-choice.md).
 
 Forms also change over time. An allocation can become a standing rule when a community agrees a funding formula, such as a fixed sum per pupil. A run of individual cases can harden into a rule when officials follow precedent.
 
@@ -44,8 +43,8 @@ Forms also change over time. An allocation can become a standing rule when a com
 
 ## Layers within one decision
 
-A large reform usually contains several forms at once: a framework to adopt, parameters to set within it and cases to administer under it. Each layer can sit at a different level of government and a different point between value choice and calculation. [How agreed rules narrow future decisions](how-agreed-rules-narrow-future-decisions.md) follows the layers through a single reform.
+A large reform may require adopting a framework, setting parameters and deciding individual cases. Each layer can sit at a different level of government and a different point between value choice and calculation. [How agreed rules narrow future decisions](how-agreed-rules-narrow-future-decisions.md) follows the layers through a single reform.
 
 ## Recording the form
 
-The form is one of three things recorded for every entry in [the decision catalogue at a glance](../the-decision-catalogue/the-decision-catalogue-at-a-glance.md). The others are [the shape of a choice](the-shape-of-a-choice.md), which describes what is chosen between, and the band, which describes what would settle it.
+Use the [decision catalogue](../the-decision-catalogue/the-decision-catalogue-at-a-glance.md) to locate a similar choice. A single entry can cover several forms. Name the one being challenged. A complaint about a journey missed yesterday should reach the operator even while representatives negotiate next year's agreement.

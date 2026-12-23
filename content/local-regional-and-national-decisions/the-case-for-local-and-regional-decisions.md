@@ -6,40 +6,42 @@ description: >-
 
 # The case for local and regional decisions
 
-Decisions taken close to the people they affect have three main advantages: self-determination, a better match to local knowledge and preferences, and the diversity of outcome that separate communities allow. They also tend to be easier to hold to account. Each advantage has limits, set out at the end of this page and in [the case for national decisions](the-case-for-national-decisions.md).
+Deciding locally can give people greater control over their lives, make use of knowledge held nearby and allow communities to choose differently. The strongest [case for wider authority](the-case-for-national-decisions.md) arises when other people bear the consequences.
 
 ## Self-determination
 
-People who share a place have a strong claim to govern what affects only them. A community that makes its own choices and lives with the results takes responsibility for them in a way that is hard to achieve when every rule comes from far away. In a smaller electorate each vote carries more weight, and representatives are easier to reach and to know.
+People who bear most of the consequences have a strong claim to govern their shared affairs. The value of choosing together can persist even if a national office would have picked the same service. Ask whether everyone subject to the local majority has a practical route to question it.
 
 The same idea applies between nations. Which communities can claim self-government as nations is covered by [Nationalism](https://docs.nationalism.io).
 
 ## Matching decisions to knowledge and preferences
 
-Local decision-makers know which roads flood, which schools are full and what a neighbourhood lacks. Preferences also differ from place to place: some towns want more services and are willing to pay for them, while others prefer fewer services and lower charges. A single national answer suits the average and leaves many people further from what they want.
+A driver knows which stops flood. A transport office can learn this from the driver. The stronger case for local authority arises when the office understands what the village wants but repeatedly gives another area's interests priority.
 
-The economist Wallace Oates set out this argument formally in 1972. Where a service has no effects outside an area and providing it centrally brings no savings, letting each area choose its own level of provision is at least as efficient as one level for everyone.
+In [the argument developed by Wallace Oates](https://pubs.aeaweb.org/doi/10.1257/jel.37.3.1120), local choices can match differing preferences at least as well as a uniform service when costs are the same, spillovers are absent and local decisions serve residents. A town can always copy the uniform option. What the comparison leaves open is whether a central provider could offer different local services just as cheaply. [Ostrom's work](https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf) examines how multiple centres of decision-making can coexist.
+
+Suppose ten villages can use a common office for £100,000. Allowing ten timetables costs another £10,000. Separate offices cost £180,000 altogether. If residents value tailored timetables at £30,000 and separate control over staffing at £15,000, variation earns its cost but the further £70,000 does not. If a common operator can veto the timetable, count how often the promised variation survives. Ask who pays the extra amount and whose estimate of the value is missing.
 
 ## Diversity of outcome
 
-When communities choose differently:
+Different services can change the options open to residents and what one community can learn from another.
 
-* **People can choose.** Someone who wants a quieter town or a different school system can move to one. See [choosing where to live and the right to leave](choosing-where-to-live-and-the-right-to-leave.md).
+* **A choice of places.** Someone who can afford to move might find a town or school that suits them better. Check [who can realistically leave](choosing-where-to-live-and-the-right-to-leave.md).
 * **Everyone can learn.** Different choices produce evidence of what works. See [experimentation, learning and wider adoption](experimentation-learning-and-wider-adoption.md).
-* **Mistakes stay small.** A bad rule in one region harms one region rather than the whole nation.
+* **Limiting exposure.** An isolated failure may be easier to contain, unless other areas use the same supplier or depend on the service.
 
 ## Accountability
 
-The chain from voter to decision is shorter at local level, and the results are easier to see and to attribute. This advantage depends on the level that decides also raising most of its own money. When local bodies spend money raised nationally, they can blame the centre for shortfalls, and the centre can blame them for poor delivery. See [sharing revenue between communities](../governing-public-revenue-and-spending/sharing-revenue-between-communities.md).
+Residents may recognise a councillor and know whether a promised journey ran. They may also depend on the same councillor for work. Compare access to the office, freedom to complain privately and the time an outside appeal takes.
 
 ## Limits
 
 * **Spillovers.** Where a decision affects people outside the community, local choice lets one community impose costs on another.
-* **Capacity.** Small bodies may lack specialist skills. AI tools are narrowing this gap, but it has not closed.
+* **Capacity.** Small bodies may lack specialist skills. Compare pooled staff, contracted support and [shared analysis](../superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning.md) before moving authority.
 * **Capture.** A small body can be dominated by a few large landowners or employers, and local scrutiny is often weaker. See [capture and concentrated influence](../delivery-accountability-and-review/capture-and-concentrated-influence.md).
 * **Local minorities.** A local majority can impose harm on a local minority, which is why some protections must apply everywhere. Which laws could apply everywhere is covered by [Law](https://law.politics2.org).
 * **Unequal resources.** Richer areas can afford more, so local choice can widen inequality unless regions agree to share some revenue.
 
 ## Where the case is strongest
 
-The case is strongest for value choices whose effects stay local: land-use plans, the level of local services, policing priorities, local spending and most decisions about [education, culture and language](../the-decision-catalogue/education-culture-and-language.md). It is weakest where effects spill over, where one answer is needed or where a universal protection is at stake. [How to choose the right level](how-to-choose-the-right-level.md) sets out the tests for telling these apart.
+Local choice is most persuasive where needs differ, losses stay largely local and residents can challenge the decision. A region can join towns that share a labour market, watershed or hospital. Recheck the boundary for each task. A regional majority can neglect a village just as a national majority can neglect a region.

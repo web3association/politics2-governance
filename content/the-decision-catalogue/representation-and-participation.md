@@ -7,7 +7,7 @@ description: >-
 
 # Representation and participation
 
-These decisions settle who is heard before any question reaches a ballot: how representatives are chosen, who can put a question on the agenda and what duties decision-makers have to consult. Because they shape every later decision, the people who benefit from the current rules should not have the final say on changing them.
+Who can propose an alternative, stand for office or require a consultation? These decisions affect the choices voters see. Let people outside the current majority question the rules before an election or petition depends on them.
 
 ## Decisions
 
@@ -26,7 +26,11 @@ These decisions settle who is heard before any question reaches a ballot: how re
 ## Where the bands could move
 
 * Boundary drawing is band 4 only while the criteria are agreed. If a commission must trade equal population against community ties with no rule for doing so, part of the choice returns to band 3.
-* Electoral systems are a value choice about what representation means, but evidence on how each system performs can narrow the options. British Columbia's Citizens' Assembly on Electoral Reform recommended the single transferable vote in 2004, and the proposal won 57.7% of the vote in the 2005 referendum, short of the 60% threshold that had been set.
+* RP1 asks what representation should achieve. [British Columbia's 2005 vote](../governance-in-practice/participatory-budgeting-citizens-assemblies-and-voting-reforms.md) also shows why the threshold for replacing an electoral system needs a separate justification.
+
+## Who can get a refusal reviewed?
+
+A boundary commission may be applying an agreed population limit under RP2 or choosing which communities to split. Publish alternative maps with the same population tolerance. Allow residents to challenge the evidence and require representatives to defend any new priority. For RP4 and RP5, check whether [a proposal can be heard](../participation/what-if-nobody-will-consider-my-proposal.md) by people who cannot collect signatures during working hours. For RP8 follow the money back to [candidate selection](../governance-systems/who-chooses-the-candidates.md).
 
 ## Related pages
 

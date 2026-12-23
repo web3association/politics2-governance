@@ -16,9 +16,9 @@ A public service using superintelligence is only as accountable as the people wh
 | Replace      | Who can switch to a different system?                  | The operating body, without needing the supplier's permission          |
 | Keep running | Who can keep the system running if the supplier stops? | The operating body, with the model and data held where it can use them |
 
-## Risks of depending on frontier models controlled from abroad
+## Dependence on an outside supplier
 
-The most capable models are developed by a small number of companies in a few countries. Using them brings real benefits, but also risks:
+Suppose several towns rely on the same hosted service. A supplier with different legal obligations, priorities or funding can affect what residents receive. Ask which risks arise from the contract, which from geography and which from a lack of practical alternatives.
 
 * **Unannounced changes.** An update can change how a system behaves in ways the community did not choose.
 * **Withdrawal.** A supplier may stop providing a service, or be prevented from doing so by its own government's export rules or sanctions.
@@ -30,10 +30,10 @@ The most capable models are developed by a small number of companies in a few co
 
 | Option                                          | Strengths                                   | Weaknesses                                                         |
 | ----------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------ |
-| Frontier models from foreign suppliers          | The most capable                            | The least control                                                  |
-| Frontier models from domestic suppliers         | Capable, and subject to domestic law        | Still controlled by a private company; few countries have them     |
-| Open-weight models run on public infrastructure | Can be inspected, modified and kept running | Usually less capable than the frontier, and need skills to operate |
-| Publicly developed models                       | Public bodies can set priorities directly   | Costly to build and keep up to date                                |
+| A hosted model abroad | Access to specialist capacity without building it locally | Continuity, data rules and enforcement across jurisdictions need checking |
+| A domestic supplier | Local support and potentially easier enforcement | It may depend on exactly the same upstream provider |
+| A model with downloadable weights run publicly | A licence permitting local use can allow continued operation | Weights alone reveal little about training records. Running and updating it requires skills and equipment |
+| A publicly developed model | A public body can choose priorities directly | Staff, equipment, independent scrutiny and continued maintenance have to be funded |
 
 Many communities will combine these, using open or public models for decisions that need full control and frontier models for advice where a failure would be less serious.
 
@@ -52,3 +52,5 @@ How failures are handled is covered in [monitoring, fail-safes and recovery](mon
 Ask a second bidder to process a sample using exported records. Trace both bidders' suppliers and repeat with the shared provider unavailable. A national service can lower costs for small councils if councils can still reject its defaults. Give residents an independent route to question the records and obtain a correction before a deadline.
 
 Repeat with both bidders able to produce a plan but unable to tell which changes to the register were authorised. Have the council establish who can approve a contract independently of either bidder. Give residents enough information to [challenge the plan](p-versus-np-and-public-decisions.md) without releasing private records. Public ownership of the model leaves both tasks open.
+
+Compare three years of fees, transition work, retained staff and a tested [emergency service](can-people-take-back-control-in-time.md) with the cost of a smaller in-house system or keeping the work with an ordinary public office. If a rival needs six months to take over a service the town can run manually for only a week, the right to cancel the contract is inadequate.

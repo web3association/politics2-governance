@@ -14,26 +14,28 @@ Every system of decision-making can be abused by those who hold power within it.
 | Tool                                 | What it does                                                                   | Example                                                                                                                      |
 | ------------------------------------ | ------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
 | Separation of powers                 | Keeps law-making, carrying out the law and judging disputes in different hands | Separate legislatures, executives and courts                                                                                 |
-| Term limits                          | Stops one person holding an office indefinitely                                | The US limit of two presidential terms, added to the constitution in 1951                                                    |
+| Term limits | Limit time in office while making experienced members leave | A maximum of two consecutive terms |
 | Independent review                   | Lets courts, auditors and ombudsmen check decisions against the law            | Judicial review of government decisions                                                                                      |
-| Supermajorities                      | Require more than a simple majority for the most lasting decisions             | Two-thirds of a legislature for constitutional change in many countries                                                      |
-| Consent from more than one community | Requires agreement from each of several groups, not just a combined majority   | Swiss constitutional amendments, which need a majority of voters and of cantons; cross-community consent in Northern Ireland |
+| Supermajorities | Require wider support for a lasting decision | A two-thirds vote to amend a charter |
+| Consent across communities | Requires support measured separately as well as overall | [Swiss constitutional votes](../governance-in-practice/direct-democracy-in-switzerland.md) count both people and cantons |
 | Protected rights                     | Place some matters beyond the reach of ordinary majorities                     | A bill of rights enforced by courts                                                                                          |
 
 ## When a majority could impose concentrated harm
 
-Most decisions spread their costs and benefits widely. Some fall heavily on a few: a road built through one neighbourhood, a rule that bans one group's practice, a charge that falls mainly on one region. A simple majority can impose these harms on a minority that bears all the cost and gets none of the benefit.
+A proposal can spread a small gain widely and put most of the loss on one group. A louder campaign is no reliable measure of either. Ask who loses access, how long the harm lasts and whether another design avoids it.
 
-Protections can scale with the harm:
+Consider how much protection would address the harm and which additional powers could be abused.
 
 * **Compensation** for people who bear concentrated costs for a wider benefit, as with land taken for infrastructure.
 * **A higher threshold** for decisions that fall heavily on an identifiable group.
-* **Consent from the group affected**, where the harm would be serious and lasting. Northern Ireland's 1998 agreement requires key decisions in its assembly to have support from both unionist and nationalist members. Belgium lets three-quarters of either language group's members of parliament suspend a bill they believe would seriously harm relations between the communities.
+* **Separate consent** where autonomy is at stake and alternatives leave a group exposed to lasting loss. Test [the Northern Ireland example and the costs of a veto](../participation/when-should-a-minority-have-a-separate-say.md).
 * **Universal protections** that no majority at any level can remove. Which protections could apply everywhere is covered by [Law](https://law.politics2.org).
 
 ## The cost of too many checks
 
-Every check is also a way to block. If every group can veto every decision, nothing changes, and the status quo, which may itself be unfair, wins by default. Good design limits vetoes to decisions where the harm is serious, lasting and concentrated, and leaves ordinary decisions to ordinary majorities.
+If every group can veto every decision, an earlier majority can bind its successors indefinitely. Try a short delay with published reasons, then mediation, before granting a permanent veto. Where a group would lose basic protection, keep an independent route to enforce it even during deadlock.
+
+A powerful court can defend a right and also become a route for well-funded parties to postpone a lawful decision. Give the court a defined remit and require reasons for interim orders. [The Venice Commission's Rule of Law Checklist](https://www.venice.coe.int/images/SITE%20IMAGES/Publications/Rule_of_Law_Check_List.pdf) offers practical questions about legality, access to justice and abuse of power.
 
 ## Checks that do not depend on law alone
 

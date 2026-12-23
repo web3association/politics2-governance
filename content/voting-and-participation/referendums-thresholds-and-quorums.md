@@ -10,24 +10,25 @@ A referendum puts one question to every voter. How the question is worded, what 
 
 ## Question wording
 
-* **Neutral, short and clear.** An independent body should test the wording with voters. Before the UK's 2016 referendum on EU membership, the Electoral Commission recommended replacing a yes or no question with a choice between remaining and leaving, so that neither side gained from the word "yes".
-* **One subject per question.**
+* **Neutral, short and clear.** Have an independent body test both versions of the question with supporters, opponents and undecided voters. "Protect the hospital bus" and "raise fares" could describe the same package. State both effects.
+* **One separable choice per question.** If the bus depends on the fare rise, specify how an inconsistent pair of answers would be resolved.
 * **Clear consequences.** Voters should know what will happen under each result before they vote.
 
 ## The status quo and multi-option choices
 
-In a two-option referendum, one option is usually the status quo. When there are several ways to change, a single vote between the status quo and one alternative can mislead. New Zealand used two stages instead. In 1992 voters were asked whether to change the voting system and which alternative they preferred. In 1993 the favoured alternative, mixed-member proportional representation, was put against the existing system and won with 53.9%.
+Compare a single final vote with a first round to select a challenger and a second to compare it with the status quo. [New Zealand's electoral reform votes](https://nzhistory.govt.nz/politics/fpp-to-mmp/putting-it-to-the-vote) gave people a choice among alternatives in 1992 and put mixed-member proportional representation against the existing system in 1993. Two stages give time to examine the challenger. They also let opponents support the challenger they think easiest to defeat. A ranked ballot can compare several options in one sitting.
 
 ## Thresholds and the incentives they create
 
-| Rule                 | How it works                                                 | Incentive                                                                               | Example                                                                                                         |
-| -------------------- | ------------------------------------------------------------ | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| Simple majority      | More votes for than against                                  | Persuade people and turn out supporters                                                                         | Most referendums                                                                                                |
-| Turnout quorum       | The result counts only if a set share of voters takes part   | Opponents may gain more by staying home than by voting against | Under [Article 75 of Italy's constitution](https://www.senato.it/sites/default/files/media-documents/Costituzione_INGLESE_2023.pdf#page=39), more than half of those eligible must vote to repeal a law. Several held in June 2025 failed with turnout of about 30% |
-| Approval quorum      | The yes vote must reach a set share of the whole electorate  | An opponent voting against adds no votes towards the required number in favour                                       | Citizen-initiated referendums in several German states                                                          |
-| Supermajority        | The yes vote must reach a higher threshold, such as at least 60% of valid votes            | Protects lasting rules but lets a minority block change                                 | British Columbia in 2005: 57.7% voted yes, short of the 60% required                                            |
-| Electorate threshold | The yes vote must reach a set share of all registered voters | An approval quorum using the register to count the electorate                                                           | Scotland in 1979: 51.6% voted yes, but only 32.9% of the electorate, short of the required 40%                  |
-| Double majority      | A majority of voters and a majority of regions               | Protects smaller regions                                                                | Swiss constitutional amendments                                                                                 |
+| Rule | How it works | What to watch |
+| --- | --- | --- |
+| Simple majority | More valid votes for than against | A low turnout may leave a small group in control |
+| Turnout quorum | A minimum share must take part, as for [Italy's abrogative referendums, Article 75](https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-i/sezione-ii/articolo-75) | Opponents can sometimes block change by staying away |
+| Approval quorum | Supporters must reach a share of the entire electorate | An opponent can vote against without contributing to the required yes votes. Missing names change the target |
+| Supermajority | Require, for example, 60% of valid votes in favour | A 41% minority can protect an earlier settlement |
+| Double majority | Require both an overall majority and support across territories | Protects dispersed authority and gives small units extra influence |
+
+Suppose 480 support a change, 10 oppose and 510 intend to stay home. A 50% turnout quorum on 1,000 electors invalidates the result. Ten more opponents turning up make the proposal pass 480 to 20. Define how blank and invalid ballots affect each denominator. Compare a [real threshold in British Columbia](../governance-in-practice/participatory-budgeting-citizens-assemblies-and-voting-reforms.md).
 
 ## What if the register is in dispute?
 
@@ -39,14 +40,14 @@ The strongest argument for an approval quorum is that a small, organised group s
 
 ## Repeat votes
 
-A referendum that can be repeated every year settles nothing, while one that can never be revisited binds future generations. A waiting period before the same question can be asked again balances the two. For decisions that are hard to reverse, a second, confirming vote on the final terms can also help.
+An annual rerun can prevent anyone planning around the outcome. A permanent ban can bind future residents to a decision they had no say in. Agree a waiting period with an exception for a material change of circumstances. Where the first vote authorises negotiation, a confirming vote on final terms gives voters control over the bargain actually offered.
 
 ## Recommendations
 
 1. Have an independent body check the wording.
 2. Avoid turnout quorums. Consider an approval quorum only for a fundamental change where the electorate can be established reliably and broad affirmative support matters enough to risk blocking a majority.
-3. Keep supermajorities and double majorities for founding rules.
-4. Use two stages when there are several ways to change.
+3. Use higher thresholds where the case for stability or [separate consent](../participation/when-should-a-minority-have-a-separate-say.md) outweighs the cost of obstructing a change.
+4. Compare two stages with a ranked vote where there are several ways to change.
 5. Publish what will happen under each result.
 6. Set all the rules before the campaign begins.
 

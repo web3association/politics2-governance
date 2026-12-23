@@ -1,13 +1,10 @@
 ---
-description: >-
-  Tests for placing any public decision: who bears its effects, who holds the
-  knowledge, whether one answer is needed, whether the base can move and who can
-  carry it out.
+description: "Five tests for keeping decisions local, sharing a task with neighbours or giving a wider body authority."
 ---
 
 # How to choose the right level
 
-Every decision in [the catalogue](../the-decision-catalogue/the-decision-catalogue-at-a-glance.md) has a usual level, but the reasons behind each placement come from the same five tests. A good default is to start at the lowest level that could take the decision and move it up only when one of the tests fails. This default is known as subsidiarity.
+Start with those most directly affected. Give them the decision where they can act, pay for it and protect others. Move the part they cannot resolve together to a wider body. Compare the [European Charter of Local Self-Government, Article 4](https://rm.coe.int/european-charter-for-local-self-government-english-version-pdf-a6-59-p/16807198a3#page=14), which weighs proximity alongside the task, efficiency and economy.
 
 ## Five tests
 
@@ -19,13 +16,13 @@ Every decision in [the catalogue](../the-decision-catalogue/the-decision-catalog
 | Mobility   | Can what is taxed or regulated move away?   | It can move easily to avoid the rule, as with profits, capital and high earners                                                     | It cannot move, as with land                                                              |
 | Delivery   | Who can carry the decision out?             | Delivery needs scale or rare skills, as with air traffic control or specialist hospitals                                            | Delivery is simple and benefits from being close to the people it serves                  |
 
-The first test matters most. When the people who decide, the people who pay and the people affected are the same, decisions tend to be both fair and careful. Economists call this match fiscal equivalence.
+When decision-makers gain from a service but send the bill to others, they have less reason to question its price. The same problem arises if an area bears the cost and others enjoy most of the benefit. A payment or joint agreement can bring the interests closer. It cannot by itself protect a minority inside the area.
 
 ## When the tests disagree
 
-The tests often point in different directions. Then the answer is usually not one level but a division of the decision between levels: one level sets a floor or a framework and another fills in the rest. A charge on land values shows how this works:
+Different parts of one decision can pass different tests. Consider where to set and administer a charge on land values if the community adopts one.
 
-* The base cannot move, so a local or regional rate works well.
+* A site cannot move. A town can consider a local rate, though a change may still affect development and neighbouring prices.
 * Valuations need to be comparable, so that neighbouring areas cannot be played off against each other, which points to a national valuation method.
 * Valuing individual sites needs local knowledge, which points to a regional valuation office.
 
@@ -35,18 +32,18 @@ The tests often point in different directions. Then the answer is usually not on
 
 * **Household waste collection.** The effects are local, the knowledge is local, no single answer is needed, nothing can move away and delivery is simple. It belongs with the town.
 * **Rules for building on floodplains.** Flood risk crosses town boundaries and the maps need specialist skills, but the acceptable level of risk is partly a local choice. A region suits it, using expert maps.
-* **Rules for the most capable AI systems.** The effects cross borders, the knowledge is specialised and a single answer is needed to stop a race to the bottom. These rules belong at national level and, increasingly, at international level. See [what needs deciding between nations](../international-governance/what-needs-deciding-between-nations.md).
+* **Superintelligence in public services.** Local users can identify missed cases. A fault in a system used nationwide calls for shared testing and the power to warn every affected office. International agreement may be needed where one supplier's actions affect people across borders.
 
 ## Who decides the level?
 
-Placing decisions is itself a decision, and an important one: whoever controls it can take powers from other levels one at a time. For this reason the division of powers belongs in a constitution, with changes needing the consent of the levels affected and an independent court to settle disputes. See [ways of dividing power within a nation](ways-of-dividing-power-within-a-nation.md).
+Settle the basic powers and the procedure for changing them before a particular dispute arises. Publish which part needs a wider decision, what a joint arrangement would cost and who can contest the transfer. Consider constitutional protection when a majority at one level could otherwise take another's powers unilaterally. See [ways of dividing power within a nation](ways-of-dividing-power-within-a-nation.md).
 
 ## Common mistakes
 
 * **Treating one level as always better.** Neither local nor national decisions are better in general. Each test has to be applied to the decision in hand.
-* **Centralising after one local failure.** A failure in one town is often better fixed in that town than by removing the power from every town.
+* **Centralising after one local failure.** Check whether a lack of staff or an unchallenged conflict of interest can be addressed without removing the power from every town.
 * **Leaving a decision local when its costs fall on neighbours.** A town that approves a polluting plant upstream of another town should not decide alone.
-* **Never reviewing the placement.** Technology changes what each level can do. AI tools now let a small town carry out analysis that once needed a national agency, which weakens the delivery test as a reason to centralise. See [national guidance, regional choice and faster learning](../superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning.md).
+* **Never reviewing the placement.** [Shared analysis](../superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning.md) may put a local choice within reach. A district still needs power to act, money and an independent way to check advice.
 
 The advantages behind each direction are set out in [the case for local and regional decisions](the-case-for-local-and-regional-decisions.md) and [the case for national decisions](the-case-for-national-decisions.md).
 
@@ -61,3 +58,5 @@ Get offers for one common policy, ten policies run through one office and ten se
 Ask who can take a decision that costs the common office money. If the contract gives the office a veto over even a fully funded timetable, renegotiate the contract or enable another operator to carry out that part. Where the decision imposes a cost on neighbours, give them a say over that cost.
 
 A village may have just one person able to review a complaint and that person's family may be involved. Arrange an outside reviewer before the first dispute, give residents a private way to reach them and fund the remedy. Share that function while keeping the timetable local. Recheck after an election, the loss of a volunteer and a year in which the village cannot finance the agreed minimum.
+
+If the villages cannot agree on the driver, try a common timetable for that run, a competitive bid for an extra shift and a transfer from the village gaining most. Set a fallback before either village relies on the service. If the only driver leaves, the right to choose a timetable is worth little without a [funded minimum and a replacement plan](../governing-public-revenue-and-spending/sharing-revenue-between-communities.md).

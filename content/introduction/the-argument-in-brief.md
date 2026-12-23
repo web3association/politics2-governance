@@ -1,38 +1,38 @@
 ---
-description: >-
-  The argument in ten steps, from listing the decisions a community makes to
-  handing some of them to superintelligence under a mandate people can withdraw.
+description: "How a missed bus leads to questions about whose needs count, who can decide and what happens if the decision fails."
 ---
 
 # The argument in brief
 
-Governance is how a community settles who makes each decision, at what level and by what method. The argument starts from the decisions themselves rather than from any one institution, and asks what each decision needs in order to be made well.
+A hospital cleaner finishes work after the last bus. She can see a problem that never appears in the operator's figures. The timetable is reliable and nobody is waiting for a service that does not exist. Who has a reason to find out about her journey and the power to change it?
 
-## The argument in ten steps
+## From a problem to a decision
 
-1. **Communities make the same kinds of decision.** Every political community settles its founding rules, its services and its individual cases. Each decision can be described by what it does, the shape of the choice and its subject, so they can be gathered in one catalogue.
-2. **What would settle a choice varies.** A specific choice sits somewhere between a pure value choice and a calculation. That position guides who should decide, but stakes, reversibility and urgency matter too. Evidence informs value choices, and a calculation that seriously affects someone still needs an appeal. Fewer decisions therefore need a public vote than cheap voting technology would allow, as [when should a decision go to a vote?](../voting-and-participation/when-should-a-decision-go-to-a-vote.md) explains.
-3. **Lasting rules turn repeated arguments into calculations.** Under recurring charges on land, money and network coins, most revenue administration becomes valuation and arithmetic. Adopting the framework and setting its parameters remain real choices, allocation is the main preference question left, and the discretion that moves into valuation and rate-setting needs its own checks.
-4. **The people who live with a decision have the strongest claim to make it.** Local and regional choice protects self-determination, lets people find communities that suit them and speeds up learning. Wider levels are needed for floors, shared standards and agreements where one answer is needed.
-5. **No single institution suits every decision.** Direct votes, representatives, delegation, citizens' assemblies and expert agencies each suit different kinds of decision, so most communities need a mix.
-6. **Political membership is different from other kinds.** Leaving a political community is costly and membership is rarely chosen, so each member's vote should carry the same weight.
-7. **No voting method is perfect, and the choice of method can change the result.** Approval-based ballots are promising for shortlisting broadly acceptable proposals at scale, assemblies need proportional methods and costed project lists need counting that takes the budget into account. Published results must keep ballots secret while letting anyone check the count.
-8. **Most people cannot study every question.** Delegating by subject lets people vote on what they care about and trust someone else with the rest.
-9. **A decision matters only if it is carried out, and some will be wrong.** Each needs a body responsible for it, a public record and separate routes to correct facts, challenge how a rule was applied and change the rule itself.
-10. **People can share the work of planning while retaining authority.** Cheaper analysis could let residents [challenge a contractor's timetable](../superintelligence-and-public-decisions/p-versus-np-and-public-decisions.md). Give a system power to commit public money only when people can check its instructions, intervene in time and hold someone to account.
+1. **Ask what needs a common decision.** Changing a shift might cost less than running a bus. A hospital shuttle might leave carers and restaurant workers stranded. Compare [what each option leaves undone](../understanding-public-decisions/when-do-we-need-a-collective-decision.md) before committing public money.
+2. **Find the people affected.** The worker may live outside the town, the driver may serve another village and a library may lose funding. A right to give evidence, a right to vote and a right to protection answer [different claims](../voting-and-participation/who-votes-and-with-what-weight.md).
+3. **Make room for a missing option.** An invitation to a meeting during the shift is of little use. Someone must hear the problem, consider another timetable, explain a rejection and allow [a challenge before the shortlist closes](../participation/what-if-nobody-will-consider-my-proposal.md).
+4. **Split the choice.** A shared driver calls for a joint schedule. Villages with separate vehicles can still choose different hours and [use the same planning office](../local-regional-and-national-decisions/how-to-choose-the-right-level.md). Transfer only the powers needed to resolve the shared problem.
+5. **Ask what information would settle it.** A forecast can estimate use. Even perfect knowledge of passenger numbers cannot decide how much access to a late journey matters compared with library hours. State the [trade-off](../understanding-public-decisions/separating-the-value-choice-from-the-evidence.md) and let people dispute the evidence.
+6. **Choose who can act.** Give an elected council the chance to bargain over the whole budget. Where it repeatedly overlooks a group, compare a guaranteed hearing, a panel chosen by lot and a [direct decision on a costed alternative](../governance-systems/governance-systems-compared.md).
+7. **Count time as a cost.** Someone who wants a say on the bus need not study every tender. Advice, representation and a [revocable delegation](../voting-and-participation/flexible-delegation.md) save different kinds of work. Find out which lets the worker express her preference in the time she has.
+8. **Agree how a choice becomes a result.** The same ballots can fund a bus or repair a park. Publish [which rule selects the projects](../voting-and-participation/voting-on-budgets-and-project-lists.md), whose estimate decides what fits and how to question it before voting.
+9. **Limit the authority that follows.** A power to draw up a timetable need not include power to cancel a service. A contractor, an agency or superintelligence should act only within [limits people can enforce](../superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md). Name someone who can intervene before the last useful moment.
+10. **Check who gets home.** A punctual bus could still leave before the worker reaches the stop. Someone must answer for the result, correct mistakes across similar cases and [reconsider the promise itself](../delivery-accountability-and-review/what-if-the-rule-worked-exactly-as-written.md). Test that responsibility again after [a change of government](../governance-systems/how-can-a-government-be-replaced.md).
 
 ## Five bands from value choice to calculation
 
-| Band                               | What would settle it                         | Example                            |
-| ---------------------------------- | -------------------------------------------- | ---------------------------------- |
-| 1. Value choice                    | Collective preference                        | Which language public services use |
-| 2. Preference informed by evidence | Preference, once costs and effects are known | Evening buses or a new park        |
-| 3. Mixed judgement                 | Values and uncertain evidence together       | How fast to phase in a new tax     |
-| 4. Evidence-led under agreed goals | Expert analysis within a mandate             | A site valuation                   |
-| 5. Rule application or calculation | Applying a published rule to accepted inputs | Rate × assessed value              |
+The same proposal contains several questions. The bands describe what would settle each one.
 
-The band describes what would settle a question. It does not by itself decide who must authorise the answer: stakes, reversibility and urgency matter too. The bands are explained in [from value choice to calculation](../understanding-public-decisions/from-value-choice-to-calculation.md).
+| Band | In the bus decision |
+| --- | --- |
+| 1. Value choice | How much should we value access for people with few alternatives? |
+| 2. Preference informed by evidence | Given the prices and likely benefits, do we prefer the bus or the park? |
+| 3. Mixed judgement | How much reliability can we promise when costs and demand are uncertain? |
+| 4. Evidence under agreed goals | Which timetable meets the standard at least cost? |
+| 5. Applying a rule | What does the contract pay for the journeys verified this month? |
+
+A decision can move between bands when an assumption changes. An invoice calculation becomes a dispute about facts if the operator and passengers disagree over a cancellation. The [decision catalogue](../the-decision-catalogue/the-decision-catalogue-at-a-glance.md) explains these judgements for 84 tasks. It leaves authority, stakes and the right of appeal to be justified separately.
 
 ## Where reasonable disagreement remains
 
-People can accept the framework and still disagree about where a particular choice sits, how much local variation a nation can sustain and how quickly decisions should be handed to AI systems. Those questions are treated as open. [Does standardisation reduce discretion or move it?](../evidence-and-open-questions/does-standardisation-reduce-discretion-or-move-it.md) tests the central claim about revenue, and [what the evidence establishes and what remains uncertain](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md) sets out what is known and what is not.
+Some people value the final say even if the project chosen stays the same. Others want someone they can replace to do the work and answer for the result. Compare both with the same budget, evidence, opportunity to challenge and deadline. [The evidence](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md) is stronger for some steps than for the whole combination. Start with [the smallest change](../worked-examples/moving-to-new-arrangements-in-stages.md) that gives people the power they lack.

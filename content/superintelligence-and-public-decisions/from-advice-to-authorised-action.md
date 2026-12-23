@@ -7,15 +7,15 @@ description: >-
 
 # From advice to authorised action
 
-An AI system should earn authority in stages, much as new medicines do. Each stage tests the system under more realistic conditions, and each step forward is confirmed by representatives or by the communities affected. A system that performs poorly at any stage goes back a step or stops.
+What would be gained by letting a system act without waiting for a person? Compare the present service, staff using an improved rule, staff receiving advice and a system authorised to act. Give them the same data, service guarantees, staffing budget and access to better records. Include the cost of checking, correcting and switching.
 
 ## The stages
 
 | Stage              | What happens                                                                                     | What it shows                                                        | Who confirms the next step                       |
 | ------------------ | ------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------- | ------------------------------------------------ |
-| Historical testing | The system decides past cases, and its decisions are compared with what happened                 | Whether it would have done better or worse than the existing process | An independent reviewer                          |
-| Parallel running   | The system decides live cases, but people still make the real decisions and the two are compared | How it performs on current cases, without affecting anyone           | Representatives                                  |
-| Limited pilot      | The system decides for a small area or group, and people can reverse its decisions               | How it performs in practice and how people respond                   | Representatives and the communities in the pilot |
+| Historical testing | Replay earlier cases using only information then available | Disagreements with the recorded decision and errors against independently checked facts | An independent reviewer |
+| Parallel running | Record advice separately while staff make live decisions without seeing it | Differences on current cases, before people adapt to the advice | The body responsible for the trial |
+| Limited pilot | Compare staff with and without advice, then test bounded action where a mistake can be stopped in time | Actual delay, corrections and changes in behaviour in the settings tried | Representatives and affected communities |
 | Wider use          | The system decides more widely, within a mandate                                                 | Whether results hold at scale                                        | Representatives, with regular review             |
 
 ## What each stage should publish
@@ -26,9 +26,15 @@ An AI system should earn authority in stages, much as new medicines do. Each sta
 * **Errors**, with how they were found and corrected.
 * **The decision** to move forward, hold or stop, with reasons.
 
+## What would have happened without the decision?
+
+A system recommends refusing support to 20 households that staff paid. All 20 remained housed. That observation cannot show that refusal would have been safe. Payment itself may have kept them housed. An independent review can check entitlement under the rule. Estimating the effect on homelessness requires a credible comparison with what would have happened without support.
+
+Where both choices are acceptable, use a staged trial with comparable offices or random assignment and record the starting population. Never withhold an entitlement to test its effect. Where the alternative outcome cannot be estimated reliably, publish that uncertainty and keep the risk with the public body.
+
 ## Moving back
 
-A system can be moved back a stage, or stopped, if:
+Give a named officer power to reduce or suspend authority immediately when any of the following occurs.
 
 * **Results fall below the measures** set in advance.
 * **A serious error** occurs that the system did not flag.
@@ -39,8 +45,8 @@ After an update, testing should restart at a stage that matches the size of the 
 
 ## Why stages matter
 
-Systems that perform well in testing can fail in practice, because real cases differ from past ones or because people change their behaviour in response. In Australia, an automated debt recovery scheme known as Robodebt was used nationally from 2016 and later found to be unlawful, after it had raised debts against hundreds of thousands of people. See [automated decisions in government](../governance-in-practice/automated-decisions-in-government.md).
+A review of old records can reproduce an error shared by the whole office. [Robodebt and the Dutch childcare benefits case](../governance-in-practice/automated-decisions-in-government.md) show why the legal basis, the evidence required and responsibility for correcting earlier cases need separate checks.
 
 Which decisions to consider at all is covered in [which public decisions superintelligence could take on](which-public-decisions-superintelligence-could-take-on.md), and how regions can try systems and share results in [national guidance, regional choice and faster learning](national-guidance-regional-choice-and-faster-learning.md).
 
-Compare the trial with staff using current practice and ordinary software applying a published rule. Advance only if the service improves time or cost per correct result without worsening serious errors or appeals. Return to advice on an unexplained discrepancy. End the trial if the simpler rule performs as well.
+Advance only for a demonstrated gain worth the additional power. Track time and cost per correct result, serious mistakes, missed entitlements, delays by group and the outcome of independent reviews. A rise in appeals may mean access improved. Investigate both complaints and a sample of unchallenged cases. If a simpler rule performs as well, use it. If [withdrawal cannot protect people in time](can-people-take-back-control-in-time.md), limit the system to advice.

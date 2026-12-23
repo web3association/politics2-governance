@@ -7,7 +7,7 @@ description: >-
 
 # The case for national decisions
 
-Some decisions are better taken once for the whole nation. The case rests on several advantages: simplicity, a single answer where one is needed, economies of scale, universal protections, pooling of risk and protection against races to the bottom. Each is weighed against the autonomy it takes from local and regional communities.
+A common rule, service or guarantee can solve problems that cooperation between individual towns leaves open. Weigh the gain against the autonomy each town loses.
 
 ## Simplicity
 
@@ -15,15 +15,15 @@ One rule is easier to understand and follow than many. A business that operates 
 
 ## A single answer where one is needed
 
-Some decisions only work if there is one answer for the whole nation: the currency, defence, citizenship and the basic rules for national elections. Others need one answer for a shared market, such as product safety standards, so that goods made in one region can be sold in all of them.
+A common unit for national accounts or a rule for recognising a qualification can prevent costly disputes. Ask whether the common part needs one authority. Regions could adopt compatible standards, accept each other's certificates or commission the same service under different policies.
 
 ## Economies of scale
 
-Specialist hospitals, air traffic control, research, national statistics and the purchase of expensive systems all cost less per person when provided once for many people. So does preparing guidance. A national body can analyse evidence and draft model rules that every region can adopt or adapt, without each region repeating the work. See [national guidance, regional choice and faster learning](../superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning.md).
+A specialist service with high fixed costs can cost less per person when many towns use it. Count travel, waiting and the consequences of losing the only provider. A national office might prepare [shared evidence and model rules](../superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning.md) while regions choose whether to use them.
 
 ## Universal protections
 
-Some rights should not depend on where someone lives. Without them, a local majority can deny others rights that everyone else in the nation enjoys. In Switzerland, women gained the vote in federal elections in 1971, but the men of Appenzell Innerrhoden voted at their open-air assembly as late as April 1990 to keep women out of cantonal votes. Later that year the Federal Supreme Court ruled that the equal rights guaranteed by the federal constitution applied in every canton, and women took part in the assembly for the first time in 1991. Which laws could apply everywhere is covered by [Law](https://law.politics2.org).
+In [Switzerland](https://www.eda.admin.ch/dam/de/sd-web/r5Y1EXF56NeZ/passport-layout-20250704.pdf#page=7), federal voting rights for women were approved in 1971. In Appenzell Innerrhoden the federal court intervened in 1990 over exclusion at cantonal level. Local choice can protect a community against outsiders and preserve a serious inequality inside it. A national guarantee needs a forum able to hear those excluded. The reverse risk matters too. A national majority can be the source of exclusion, making local autonomy, entrenched rights and independent review valuable.
 
 ## Pooling risk and resources
 
@@ -35,10 +35,10 @@ Regions competing for investment may cut standards, or taxes on mobile businesse
 
 ## What centralisation costs
 
-* **Poor fit.** A uniform answer suits few places well.
+* **Poor fit.** A uniform service can fail people in remote or unusual circumstances.
 * **Distance.** Decision-makers far away lack local knowledge and are harder to hold to account.
 * **Shared mistakes.** An error affects the whole nation at once.
-* **Less learning.** With one policy there is nothing to compare it against.
+* **Less comparison.** With one policy everywhere it is harder to separate its effects from a common shock.
 * **Concentrated power.** Fewer decision-makers raise the stakes and the rewards of capture.
 
-For these reasons a national decision often works best as a floor or a framework that leaves the rest to regions, rather than as a complete rule. See [sharing a decision between levels](sharing-a-decision-between-levels.md). [How to choose the right level](how-to-choose-the-right-level.md) sets out how to weigh these advantages against [the case for local and regional decisions](the-case-for-local-and-regional-decisions.md).
+For these reasons a national decision often works best as a floor or a framework that leaves the rest to regions. See [sharing a decision between levels](sharing-a-decision-between-levels.md). [How to choose the right level](how-to-choose-the-right-level.md) sets out how to weigh these advantages against [the case for local and regional decisions](the-case-for-local-and-regional-decisions.md).

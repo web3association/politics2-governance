@@ -1,57 +1,39 @@
 ---
-description: >-
-  Under recurring charges on land, money and network coins, which choices belong
-  to adopting the framework, setting its parameters and administering it, and
-  which remain choices for people.
+description: "How to separate a decision about services from the choice of who contributes, what a charge is for and who can challenge a bill."
 ---
 
 # Which revenue decisions remain open
 
-[Tax](https://tax.economy2.org), [Land](https://land.economy2.org) and [Money](https://money.economy2.org) set out a standard framework of recurring charges: a charge on land values, a holding charge on the national currency and charges on network coins, with corrective taxes on measured harms. Under a framework like this, much of the argument that fills a typical budget debate turns into calculation. Some choices remain, and they are among the most important a community makes.
+Suppose the town keeps its existing property tax, receives a fixed grant and wants another £250,000 for an evening bus. It could cut other spending, charge passengers, raise the tax where permitted or ask the hospital and neighbouring town to contribute. Each can put the same bus on the road. They ask different people to pay.
 
-## Three stages, and spending
+## A target, a rate and a bill
 
-| Stage                  | What is decided                                                 | Examples                                                                                                                                        | Typical band | How often                                     |
-| ---------------------- | --------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------------------------------------- |
-| Adopting the framework | Which bases to charge and which level levies each               | Charging land values; a holding charge on the national currency; which harms carry corrective taxes                                             | 1–3          | Rarely, with wide consent                     |
-| Setting parameters     | The targets, formulas and limits within the framework           | The revenue target and rate formula for a land charge; the mandate of the agency that sets the currency charge; the method for measuring a harm | 2–4          | Every few years, or when a trigger is reached |
-| Administering          | Applying the rules to each case                                 | Valuing a site; applying the rate to a balance; issuing bills; hearing appeals                                                                  | 4–5          | Continuously                                  |
-| Spending               | How much to spend, on what, and how much to return as dividends | Service priorities; a local project list; a dividend paid to every resident                                                                     | 1–2          | Every budget                                  |
+Imagine the town can add a uniform charge on £100 million of taxable value. If that base stays fixed and every pound is collected, £250,000 ÷ £100 million gives 0.25%. An assessment of £200,000 attracts £500. The calculation requires no judgement once those instructions and inputs are settled.
 
-Charges on network coins are set by each network's own governance rather than by public bodies, so they sit outside these stages.
+Suppose relief leaves £90 million chargeable. The same rate brings in £225,000. Keeping the target would need a rate of about 0.278%. Who may change it? If representatives fixed a ceiling of 0.25%, the office must return the £25,000 shortfall to them. A model can estimate the likely receipts. It cannot authorise a breach of the ceiling.
 
-## What a standard framework settles
+Ask who ultimately pays through prices, rents, wages or lower asset values. Those effects can differ from the name on the bill. Compare bus fares under the same assumptions about demand. A fare high enough to balance a forecast could deter the people the service was meant to reach.
 
-* **Routine bills.** Once the framework and its parameters are agreed, each bill is the product of a published rate and an assessed base. Nothing is left to negotiate case by case.
-* **The yearly fight over who pays.** Because the bases are chosen once, budget debates no longer reopen which groups should carry the load.
-* **Openings for lobbying.** Special exemptions are harder to win when every bill follows from the same published rules.
-* **Room for automation.** Bills that follow from published rules and accepted data can be issued by automated systems, with a human route of appeal.
+## Who decides each stage?
 
-## What remains open
+| Choice | Starting allocation of power | What can be challenged? |
+| --- | --- | --- |
+| Adopt a tax base and assign it to a level of government | Representatives under the community's rules for granting powers | Whether the authority exists and which groups bear the transition |
+| Set a target, relief and limits | Budget decision after comparing services, other charges and borrowing | Excluded alternatives and who gains from an exemption |
+| Estimate the base and behavioural response | A valuation or forecasting office under published methods | Assumptions, evidence and conflicts of interest |
+| Calculate and collect | Staff or ordinary software under the rule in force | Facts, arithmetic, treatment of similar cases and hardship |
+| Spend or return receipts | The body entrusted with the funds | Unauthorised use, unfair distribution and unmet duties |
 
-1. **How much to raise.** The total depends on how much public provision people want, which is a preference choice. Once the target is set, the rate that meets it can be calculated.
-2. **Who bears the change.** People who bought land at prices that assumed low charges, or who hold large balances when a holding charge begins, face real losses. How much relief to offer, and for how long, is a value choice.
-3. **The limits on the currency charge.** A holding charge falls on everyone who holds the currency. Representatives set its goals and the protections for small balances, even when an agency sets the rate.
-4. **Which harms count.** Deciding that a harm deserves a corrective tax is partly a value choice. Measuring it is then evidence-led.
-5. **How the revenue is used.** Spending on services, paying dividends or both is a choice for people. See [how communities allocate public funds](how-communities-allocate-public-funds.md).
-6. **Sharing between communities.** Areas with high land values raise far more than others from the same rate. See [sharing revenue between communities](sharing-revenue-between-communities.md).
+Give taxpayers access to their own assessment, comparable evidence with private details removed and an independent route to correct it. Publish totals and grounds for exceptions. Return recurring disputes to the people who chose the method.
 
-## Where discretion can hide
+## What if services are already paid for?
 
-Choices that leave rate-setting can reappear elsewhere: in valuation methods, in how a harm is measured, in the formula that turns a target into a rate and in the formula for sharing revenue. Four safeguards keep them visible:
+The purpose of a charge matters. A congestion charge could still serve a purpose when the transport budget is full. Ending it then might bring traffic back. If traffic falls far enough to reduce receipts, raising the charge just to maintain revenue could also defeat its purpose.
 
-* Publish every method and the data it uses.
-* Let anyone affected appeal an assessment to an independent body.
-* Have an independent body review each method on a set schedule.
-* Record and publish every exception granted.
+[Tax](https://tax.economy2.org) asks whether a community should retain part of the value of a location or charge for an enduring advantage from holding money. These proposals require separate tests of valuation, incidence, transition, alternatives and the limits on collection. A decision to continue collecting for that reason also requires a decision about any surplus. Compare reducing other taxes, reserves, services and a dividend. Review whether the original reason still holds.
 
-[Does standardisation reduce discretion or move it?](../evidence-and-open-questions/does-standardisation-reduce-discretion-or-move-it.md) looks at the evidence on how far this happens.
+A network may decide what to charge on its own balances and what to spend on maintenance. A government deciding whether to tax a person who owns such a balance is exercising a different power. Establish the authority and avoid counting the same expected receipt in both budgets.
 
-## Who decides each stage
+## Does the formula settle the politics?
 
-* **Adopting the framework:** representatives with broad consent, often confirmed by referendum.
-* **Setting parameters:** representatives, advised by an independent body, or a published formula.
-* **Administering:** agencies and automated systems, with appeal to a tribunal.
-* **Spending:** representatives, participatory budgets, citizens' assemblies or a mix.
-
-The individual decisions are listed in [revenue, money and borrowing](../the-decision-catalogue/revenue-money-and-borrowing.md), and the general pattern is described in [how agreed rules narrow future decisions](../understanding-public-decisions/how-agreed-rules-narrow-future-decisions.md).
+A formula can remove the annual negotiation over an individual bill. Influence can move to the choice of base, exemptions, a valuation date or control of the forecast. Compare [two ways to fund the same schools](../evidence-and-open-questions/does-standardisation-reduce-discretion-or-move-it.md) before crediting the tax base with the benefits of an agreed rule. See [RV1 to RV10](../the-decision-catalogue/revenue-money-and-borrowing.md) for the separate decisions.

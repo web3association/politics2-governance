@@ -6,7 +6,7 @@ description: >-
 
 # Public administration and oversight
 
-Administrative decisions are the machinery behind every other subject. Most of them are evidence-led or rule-based, but they are where capture most often happens unseen: in appointments, in contracts and in the targets a body is judged by.
+An audit, an appointment and a contract award can change who controls public work. Distinguish the evidence needed to assess a bid from the choice of which qualities to reward and who may review a disputed award.
 
 ## Decisions
 
@@ -24,7 +24,8 @@ Administrative decisions are the machinery behind every other subject. Most of t
 
 ## Where the bands could move
 
-* Contract awards move to band 5 when criteria and weights are published before bids arrive. Criteria added or changed afterwards are a warning sign.
+* PA6 reaches band 5 only when published weights, a precise scoring rule and agreed inputs determine the result. Judging the reliability of a supplier may still need expert evidence. Let a bidder dispute a new criterion before award.
+* PA7 records a finding. Recovering a payment or removing an official needs separate authority. An auditor who designed the tender may need to [stand aside](../delivery-accountability-and-review/who-checks-the-watchdogs.md).
 * Performance targets can distort what bodies do when they measure the wrong thing. Choosing them is a value choice that should be revisited when results look good on paper but bad in practice.
 
 ## Related pages

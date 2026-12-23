@@ -12,9 +12,11 @@ Suppose a council promises that an eligible household's annual site bill after s
 
 The household now faces £5,600 after support, £600 above the guarantee. Repeating the valuation will find no arithmetic error. If earnings also fell last month, an annual income record could hide a second unmet need.
 
+Support of £1,200 would bring the new bill back to £5,000. The extra £600 has to come from somewhere. If 100 households have the same shortfall, a £30,000 reserve covers only half the £60,000 needed. A rule that reimburses the first 50 complainants would reward speed of access. Pause the disputed collections consistently, publish the remaining financing need and require a budget decision before the next due date.
+
 ## Who can put it right?
 
-The elected council can require its finance officer to reconcile current assessments with support before collection. Where the figures conflict, pause the disputed £600 and issue interim credit from an identified reserve. Give the household a statement and a route to an independent reviewer. Check every household under the same version of the rule.
+The elected council can require its finance officer to reconcile current assessments with support before collection. Where the figures conflict, pause the disputed £600 and use interim credit only within an authorised reserve. Give the household a statement and a route to an independent reviewer. Check every household under the same version of the rule.
 
 If the council controls both schemes, it can align effective dates or change the budget after public review. If national rules fix the support date, the council can provide relief within its authority and refer the funding conflict to the national body. Neither service has authority to rewrite the guarantee.
 

@@ -6,7 +6,7 @@ description: >-
 
 # Matching the voting method to the decision and its scale
 
-Three facts about a decision point to a suitable voting method: the shape of the choice, its band on the scale from value choice to calculation, and the number of people voting.
+First establish [who may decide](who-votes-and-with-what-weight.md) and [whether a vote is warranted](when-should-a-decision-go-to-a-vote.md). Then match the ballot to the choice. Consider what voters must learn, what counters must retain and what can be explained and independently checked.
 
 ## The shape of the choice
 
@@ -15,35 +15,41 @@ Three facts about a decision point to a suitable voting method: the shape of the
 | Yes or no                         | A majority vote, with a higher threshold for founding rules                                             |
 | One from several                  | Approval, a Condorcet method or a two-round runoff                                                      |
 | Several from many, as a shortlist | Approval or expressive approval                                                                         |
-| A number                          | Each voter proposes a figure and the median is chosen, which stops anyone gaining by exaggerating       |
-| A costed set of projects          | The method of equal shares or another proportional rule                                                 |
+| A number | A median for one agreed dimension with suitable preferences, or representatives weighing a package |
+| A costed set of projects | Approval order, equal shares or comparison of complete packages, depending on the aim |
 | Members of an assembly            | A proportional method: the single transferable vote, mixed-member proportional or proportional approval |
 
 See [the shape of a choice](../understanding-public-decisions/the-shape-of-a-choice.md) for how to tell the shapes apart.
 
+## Choosing a number
+
+Suppose each person has an ideal closing hour. On either side of that ideal, moving further away makes things worse for them. These preferences are called single-peaked. They allow a person to dislike closing an hour early more than an hour late.
+
+Order everyone's proposed hours and choose the middle one. With an even count choose the lower middle throughout, or the upper middle throughout. Why can nobody gain by exaggerating? Hold everyone else's reports fixed. As one person moves their report upward, the chosen position can follow it only between the neighbouring reports that bound that position. Outside those bounds the answer stops moving. Reporting the ideal therefore gives the ideal if available, or the best attainable boundary on the same side. At an end of the list one bound can be the end of the permitted range.
+
+Averaging the two middle figures changes this result. For a charge with ideal amounts 10 and 30, the average is 20. Reporting 50 instead of 30 gets the second person exactly 30. A fixed lower or upper median avoids that particular incentive but systematically favours one end when the middle figures differ.
+
+If a resident wants either no evening service or a full shift connection, a short extension could be their worst outcome. A charge linked to different service packages also changes more than one dimension. Compare the actual packages by [ranking or approval](voting-methods-compared.md) instead.
+
 ## The band
 
-* **Value choices (band 1)** need the widest electorate, simple ballots and, for founding rules, higher thresholds.
-* **Preferences informed by evidence (band 2)** suit votes with good, balanced information.
-* **Mixed judgements (band 3)** often work best when a citizens' assembly prepares the options and voters decide.
-* **Evidence-led decisions and rule application (bands 4 and 5)** are usually not put to a vote at all. See [when should a decision go to a vote?](when-should-a-decision-go-to-a-vote.md)
+The [five bands](../understanding-public-decisions/from-value-choice-to-calculation.md) describe what would settle the question. They cannot supply authority, consent or adequate protection. A low-stakes choice of festival date could go to a committee even if it is entirely a preference. Applying an agreed eligibility rule could require independent review before anyone loses support.
 
 ## The number of voters
 
 * **A few hundred or fewer.** Discussion and consensus are possible. Privacy is harder to protect, so keep ballots simple.
-* **A town or region.** Approval and the method of equal shares work well, and results can be counted locally.
+* **A town or region.** A shared shortlist can help compare proposals. For equal shares, separate local approval totals lose the information about overlapping supporters. Agree how observers can verify the full calculation.
 * **A nation.** Simple ballots, totals that can be added up across polling places and strong audits matter most.
 
 ## Recommendations by level
 
-| Decision                                          | Town                                                                  | Region                                                 | Nation                                                   |
-| ------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------ | -------------------------------------------------------- |
-| Choosing one office holder                        | Approval, with a runoff between the top two as in St. Louis           | Approval or two-round runoff                           | Two-round runoff or approval                             |
-| Electing an assembly                              | Proportional approval or the single transferable vote                 | Single transferable vote or open list                  | Mixed-member proportional or single transferable vote    |
-| Shortlisting proposals                            | Expressive approval                                                   | Expressive approval                                    | Approval                                                 |
-| A participatory budget                            | Method of equal shares                                                | Method of equal shares                                 | Rarely suitable                                          |
-| Changing founding rules                           | Referendum by simple majority, with a waiting period before repeating | Referendum, with a majority of towns as well as voters | Referendum, with a majority of regions as well as voters |
-| Setting a number, such as a cap on a local charge | Median of proposed figures, or representatives                        | Representatives                                        | Representatives                                          |
+| Decision | Start with | What changes at a larger scale? |
+| --- | --- | --- |
+| One office holder | Approval for acceptability, pairwise comparison for a majority against every rival or a runoff for a final choice | Test whether local counts can be reconciled and a second round is accessible |
+| Assembly | Compare local members, transferable votes and a compensating party list | Examine boundaries, party thresholds and representation of dispersed groups |
+| Project budget | Choose the [purpose of the count](voting-on-budgets-and-project-lists.md) first | Consider local funds with a shared decision on cross-boundary projects |
+| Founding rules | A considered vote with a clear fallback and time to reconsider | Ask which communities have a justified claim to separate consent |
+| A charge | A fixed median where one dimension suffices | Representatives can negotiate how tax and services change together |
 
 ## Principles
 

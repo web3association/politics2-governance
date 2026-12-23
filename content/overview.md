@@ -2,31 +2,30 @@
 
 ![](../assets/images/governance-header.png)
 
-Every political community has to make decisions together: its founding rules, who represents whom, how public money is raised and spent, which services it provides and how mistakes are put right. Governance is the set of arrangements that settles who makes each of those decisions, at what level and by what method.
+The last bus leaves at 9pm. A hospital cleaner finishes at 9pm and needs ten minutes to reach the stop. The operator has kept its promise. Who can get the town to change what it asked for?
 
-The starting point is the decisions rather than the institutions. Some choices turn on values, such as which language public services use. Others turn on evidence or on applying an agreed rule, such as valuing a site or calculating a charge. Where a choice sits between those ends helps show who should make it, how it should be made and how it can be challenged.
-
-Lasting rules can then move many recurring decisions from argument to calculation, and superintelligence could take on much of the evidence-led and rule-based work, while value choices and the review of mistakes stay with people.
+Governance determines who can put a problem on the agenda, who decides and what happens when the decision fails. Follow [one evening bus](introduction/a-simple-worked-example.md) from the first request to the next budget, or look up a particular decision in the [catalogue](the-decision-catalogue/the-decision-catalogue-at-a-glance.md).
 
 ## Desired outcomes
 
-* People decide what affects them, at the level closest to them that can decide well.
-* Every member counts equally, and people can take part without having to study every question.
-* Communities that want different things can live differently and learn from one another.
-* Questions of value are settled by people's preferences, and questions of fact by evidence.
-* Anyone can see who made a decision, why it was made and whether it was carried out.
-* Mistakes are found and put right, and no person or group holds power that others cannot check.
-* Superintelligence improves public decisions while people keep the authority to choose.
+* People decide as close as practicable to those affected, with room for communities to choose differently and to decide together where consequences cross boundaries.
+* Anyone affected can raise an overlooked problem, propose an alternative and have it fairly considered.
+* Communities can justify who takes part and how much influence each person has.
+* People can express their preferences without having to study every issue.
+* People choose the goals and trade-offs and can use evidence to judge costs and likely results.
+* People can limit, check and withdraw authority entrusted to others or to superintelligence.
+* Everyone can find out who decided, why, who must act, what changed and how to get a mistake corrected or a decision reconsidered.
 
 ## Recommendations
 
-* **Sort decisions before choosing who decides:** Place each decision on [the scale from value choice to calculation](understanding-public-decisions/from-value-choice-to-calculation.md), then weigh its [stakes, reversibility and urgency](understanding-public-decisions/stakes-reversibility-and-urgency.md).
-* **Let agreed rules do recurring work:** Adopt [lasting rules](understanding-public-decisions/how-agreed-rules-narrow-future-decisions.md) for decisions that keep coming back, with checks on [the discretion that moves](evidence-and-open-questions/does-standardisation-reduce-discretion-or-move-it.md) into applying them.
-* **Decide at the lowest level that can decide well:** Leave choices to [local and regional communities](local-regional-and-national-decisions/how-to-choose-the-right-level.md) where they can, use national and international levels for guarantees, shared standards and questions that need one answer and [share staff without surrendering local choices](local-regional-and-national-decisions/how-to-choose-the-right-level.md#can-a-very-small-community-govern-without-its-own-administration) where one office can carry out different rules.
-* **Combine institutions:** Use direct votes, representatives, delegation, citizens' assemblies and expert agencies [for the decisions each suits](governance-systems/combining-systems-at-each-level.md).
-* **Give every member an equal vote:** Weigh each member's vote [the same](voting-and-participation/who-votes-and-with-what-weight.md) in political communities, where leaving is costly and membership is rarely chosen.
-* **Match the voting method to the decision:** Choose [a method that fits the task](voting-and-participation/matching-the-voting-method-to-the-decision-and-its-scale.md), protect [secrecy and independent checks on the count](voting-and-participation/secret-ballots-verifiable-counts-and-coercion.md) and reserve [approval thresholds based on the register](voting-and-participation/referendums-thresholds-and-quorums.md#what-if-the-register-is-in-dispute) for fundamental decisions with a dependable roll.
-* **Let people delegate by subject** in [trials with caps and expiry dates](voting-and-participation/flexible-delegation.md), proceeding to binding decisions only where people can override a delegate privately and in time.
-* **Name who delivers and how to object:** Give each decision [a body responsible for carrying it out](delivery-accountability-and-review/carrying-out-a-public-decision.md), a public record and [separate routes](delivery-accountability-and-review/challenging-a-decision-or-changing-a-rule.md) to correct facts, challenge how a rule was applied and change the rule itself.
-* **Give residents the means to compare plans** if [P = NP makes planning cheaper](superintelligence-and-public-decisions/p-versus-np-and-public-decisions.md), while keeping a dependable way to authorise spending and replace representatives if digital voting becomes unreliable.
-* **Expand the role of superintelligence** [in stages](superintelligence-and-public-decisions/from-advice-to-authorised-action.md) under [mandates](superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md) people can withdraw, with [meaningful confirmation](superintelligence-and-public-decisions/keeping-human-confirmation-meaningful.md) and ways to [challenge forecasts](superintelligence-and-public-decisions/challenging-a-forecast.md) and [stop conflicting instructions](superintelligence-and-public-decisions/conflicting-mandates.md).
+* **Give [everyone affected](participation/which-powers-do-affected-people-need.md) a fair hearing** with [a reply date and a way to challenge a refusal](participation/what-if-nobody-will-consider-my-proposal.md), a missing option or a disputed cost before the choice closes.
+* **Keep power close to those affected** where they can act and protect others, [sharing only what requires agreement](local-regional-and-national-decisions/how-to-choose-the-right-level.md) and funding any [common guarantee](governing-public-revenue-and-spending/sharing-revenue-between-communities.md).
+* **Justify who votes** for each decision, starting with [equal votes among those subject to common political power](voting-and-participation/who-votes-and-with-what-weight.md) and testing whether lasting harm or loss of autonomy warrants [separate consent](participation/when-should-a-minority-have-a-separate-say.md).
+* **Separate goals from forecasts** so people can [question the evidence and compare alternatives](understanding-public-decisions/separating-the-value-choice-from-the-evidence.md) before deciding which costs and risks to accept.
+* **Use representatives for continuing negotiations** and add [a panel, public vote or specialist body](governance-systems/governance-systems-compared.md) where it solves a problem that scrutiny and a right to an answer leave open.
+* **Protect the ability to replace a government** through [open competition for office](governance-systems/who-chooses-the-candidates.md), independent scrutiny and [a handover the outgoing office cannot block](governance-systems/how-can-a-government-be-replaced.md).
+* **Choose the voting rule for the task** by checking [how different counts change the result](voting-and-participation/voting-methods-compared.md), [who benefits from the whole budget](voting-and-participation/voting-on-budgets-and-project-lists.md) and [whether people can vote privately and verify the count](voting-and-participation/secret-ballots-verifiable-counts-and-coercion.md).
+* **Trial delegation by subject** and make it binding only where [people can express more of their preferences with less effort](voting-and-participation/flexible-delegation.md), influence stays sufficiently dispersed and private withdrawal works in time.
+* **Use agreed rules for repeated decisions** where [the rule improves on a reasoned hearing](evidence-and-open-questions/does-standardisation-reduce-discretion-or-move-it.md) and people can challenge the inputs and seek exceptions.
+* **Limit delegated action** by officials, contractors and superintelligence to [explicit powers](superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md) that improve on [simpler arrangements](superintelligence-and-public-decisions/from-advice-to-authorised-action.md) and that people can [withdraw before harm occurs](superintelligence-and-public-decisions/can-people-take-back-control-in-time.md).
+* **Follow decisions through delivery** with [a named office and a public record](delivery-accountability-and-review/giving-reasons-and-keeping-a-public-record.md), [independent correction for everyone affected](delivery-accountability-and-review/challenging-a-decision-or-changing-a-rule.md) and a way to [reopen a rule that failed despite being followed](delivery-accountability-and-review/what-if-the-rule-worked-exactly-as-written.md).

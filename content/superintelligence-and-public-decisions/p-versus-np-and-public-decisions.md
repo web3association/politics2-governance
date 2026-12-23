@@ -8,7 +8,7 @@ A town's residents have chosen ten projects. Two would close the only roads to a
 
 The unresolved [P versus NP question](https://www.claymath.org/millennium/p-vs-np/) concerns problems for which a short proposed solution can be checked efficiently. A timetable specifying shifts, road closures and costs is one example. P = NP would mean that deciding whether such a solution exists also takes polynomial time. That counts as efficient in mathematics but could still take far too long for a council meeting.
 
-[A practical breakthrough](https://www.claymath.org/wp-content/uploads/2022/02/MPPc.pdf#page=91) could make finding timetables cheap. It could also undermine the cryptography used to verify instructions and keep votes private. A proof alone would settle neither practical question.
+Consider two separate assumptions. Searching for a workable schedule becomes cheap. Separately, officials cannot establish that instructions are genuine or that votes stayed private. Neither practical outcome follows from a mathematical result alone. A town can face either situation today, for instance when a new planning tool arrives or a register fails.
 
 ## Who decides which plans reach a vote?
 
@@ -18,7 +18,7 @@ This could shift power towards residents even if the council never automates a d
 
 ## What if the town cannot establish who voted?
 
-Now suppose residents dispute which ten projects won. In the [town's budget vote](../voting-and-participation/voting-on-budgets-and-project-lists.md), assume £100,000 is divided equally among participating voters to fund projects costing £10,000 each. Each district has ten projects on the ballot. Each voter supports every project in their own district and none elsewhere.
+Now suppose residents dispute which ten projects won. In a separate [budget example](../voting-and-participation/voting-on-budgets-and-project-lists.md), assume £100,000 is divided equally among participating voters to fund projects costing £10,000 each. Each district has ten projects on the ballot. Each voter supports every project in their own district and none elsewhere.
 
 | Whose votes count | North | South | Projects funded |
 | --- | --- | --- | --- |

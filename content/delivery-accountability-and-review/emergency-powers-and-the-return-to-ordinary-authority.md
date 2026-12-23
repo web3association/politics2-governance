@@ -6,11 +6,11 @@ description: >-
 
 # Emergency powers and the return to ordinary authority
 
-Some decisions cannot wait for a vote: a flood, an epidemic or an attack. Emergency powers let a small number of people act quickly. The danger is that powers granted for an emergency outlast it. The Roman Republic limited its emergency dictators to six months. In Germany, emergency decrees under Article 48 of the Weimar constitution were used to suspend civil liberties in 1933 and helped to dismantle the republic.
+A flood, an epidemic or an attack can demand a decision before representatives can meet. Use ordinary statutory and operational powers where they suffice. Identify the precise gap that calls for extra authority, including the harm caused by waiting and by acting in error.
 
 ## Agreeing the rules in advance
 
-Emergency powers should be set out before any emergency, while no one knows who will hold them:
+Test the rules before an emergency, imagining that a political opponent holds every power proposed.
 
 * **Who may declare an emergency**, and what counts as one.
 * **Who may act**, and which powers they gain.
@@ -21,7 +21,7 @@ Emergency powers should be set out before any emergency, while no one knows who 
 
 | Protection      | How it continues                                                                                                                                                                                                                                                                            |
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Core rights     | Some rights are never suspended. The European Convention on Human Rights lets states depart from some obligations in an emergency, but never from the right to life (except for deaths from lawful acts of war), the bans on torture and slavery or the rule against punishment without law |
+| Core rights | Specify the protections that continue. [Article 15 of the European Convention on Human Rights](https://ks.echr.coe.int/documents/d/echr-ks/guide_art_15_eng-pdf) sets strict conditions on departures during an emergency and excludes some rights, including the prohibition of torture |
 | Courts          | Courts can still hear challenges to emergency measures                                                                                                                                                                                                                                      |
 | Elections       | Elections can be delayed only for a short, fixed time, decided by a body other than those whose term would be extended                                                                                                                                                                      |
 | Public record   | Every emergency decision and its reasons are recorded and published, if not at once then soon after                                                                                                                                                                                         |
@@ -29,9 +29,9 @@ Emergency powers should be set out before any emergency, while no one knows who 
 
 ## Ending an emergency mandate
 
-* **Automatic expiry.** Powers lapse unless renewed by a vote, so that inaction ends them rather than extends them. The UK's Coronavirus Act 2020 had a two-year limit on its temporary powers, and the House of Commons had to vote every six months on whether they should continue.
+* **Automatic expiry.** Specify an end date and a separate decision on renewal. A review alone need not end a power. Compare [section 98 of the UK Coronavirus Act 2020 as enacted](https://www.legislation.gov.uk/ukpga/2020/7/section/98/enacted), which provided for six-monthly parliamentary consideration of specified temporary provisions.
 * **Higher thresholds for renewal**, such as a supermajority for each extension.
-* **Proportionality.** Each measure is lifted as soon as the danger it addresses has passed, not only when the whole emergency ends.
+* **Proportionality.** Each measure is lifted as soon as the danger it addresses has passed, even if the wider emergency continues.
 * **Independent review** of every emergency after it ends, published, to learn what worked and to check that powers were not misused.
 
 ## Can representatives end the emergency without the emergency office?
@@ -42,8 +42,8 @@ Keep the powers to suspend an instruction, decide an individual claim and extend
 
 If digital checks could remain unreliable through the next election, put the continuing work on a permanent legal footing before the emergency powers expire. Give local offices responsibility for enrolment, an independent body power to hear appeals and observers access to the process. Publish refusals and delays in aggregate, including by area where privacy permits. A [public budget](../superintelligence-and-public-decisions/p-versus-np-and-public-decisions.md) can change substantially according to whose delegations the office recognises. Test a change of government while that office disputes the incoming representatives' authority.
 
-## Emergencies and AI systems
+## Acting on an alert
 
-AI systems can help detect emergencies early and model responses. They can also be given authority to act quickly within narrow limits, such as shutting off a contaminated water supply. Test the limits in advance, including who can stop further action and how operators can recognise a valid instruction when their usual channels are in doubt. Report each action to the responsible officer immediately. See [monitoring, fail-safes and recovery](../superintelligence-and-public-decisions/monitoring-fail-safes-and-recovery.md).
+Superintelligence might flag a contaminated water supply. Compare immediate action under an existing safety rule with requiring confirmation from an officer. If minutes matter, specify what can be isolated automatically, the independent evidence needed, access to replacement water and who can restore supply. Log each instruction and test [recovery](../superintelligence-and-public-decisions/monitoring-fail-safes-and-recovery.md) when the usual channels are in doubt. Include an ordinary [change of government](../governance-systems/how-can-a-government-be-replaced.md) in the rehearsal.
 
 The decisions involved are listed in [security, emergencies and external relations](../the-decision-catalogue/security-emergencies-and-external-relations.md), and how urgency affects who should decide is explained in [stakes, reversibility and urgency](../understanding-public-decisions/stakes-reversibility-and-urgency.md).
