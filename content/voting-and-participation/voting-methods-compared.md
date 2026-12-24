@@ -34,13 +34,33 @@ A town needs one location for a clinic. A is near the station, B near the market
 * **Pairwise comparison** finds that B beats A by 64 to 36 and C by 65 to 35. B is the Condorcet winner. With different rankings there may be [a cycle](../governance-systems/agendas-proposals-and-amendments.md). Set a fallback before voting, for instance choosing the option with the smallest worst margin of defeat and drawing lots on an exact tie.
 * **Approval** cannot be read off these rankings. Marking only first choices gives A 36. Marking the top two gives B all 100 approvals, C 64 and A 36. A resident may rank B second yet find it inaccessible.
 
-Prefer a pairwise test if a candidate who beats every rival head to head should always win. Use approval for a simple test of acceptability, especially on a long shortlist. Prefer a runoff when people should have time to examine two finalists, allowing for those who cannot return. Check access constraints before any of them.
-
 ## What if voters anticipate the result?
 
 An A supporter may also like B. Approving B can help avoid C but can defeat A. Under instant runoff a supporter of C who fears A may want B to survive the first round. If eight of the 35 put B first, A has 36, B 37 and C 27. B wins after C drops out. With the original rankings this makes those eight worse off. Acting tactically requires a view about the other votes and can backfire.
 
 Scores can distinguish mild from intense preferences. Someone expecting a close contest can also give a tolerable rival the lowest score. In a [quadratic vote](https://pubs.aeaweb.org/doi/10.1257/pandp.20181002), spending nine credits on three votes makes a fourth cost another seven. An equal credit allowance forces choices across issues. With only one question and no use for unspent credits, the incentive to economise largely disappears. Test complex expressions of intensity in advisory decisions before giving them binding force.
+
+## How they compare
+
+| Method | Suits | Voter effort | Room for tactical voting | Can local totals be added? |
+| --- | --- | --- | --- | --- |
+| Plurality | One from two | Very low | High with three or more options, because a vote for a weak favourite can help elect the option a voter likes least | Yes |
+| Two-round runoff | One from several, with time to examine two finalists | Low, on two occasions | Moderate. A broadly acceptable option can still go out in the first round | Yes, in each round |
+| Instant runoff | One from several in a single visit | Moderate | Moderate, for the same reason | First choices only. Each elimination needs a further local count |
+| Condorcet methods | One from several, where a majority against each rival should win | Moderate | Some. A voter can rank a strong rival last to weaken it | Yes, for each pair of options |
+| Approval | One or several from many | Low | Some. The main judgement is whether approving a second choice will defeat the first | Yes |
+| Score | Strength of feeling in an advisory vote | Moderate | High in a close contest, because top and bottom scores carry most weight | Yes |
+| Quadratic | Priorities across several questions | High | Some. People who pool credits or hold several identities gain influence | Yes, once each person's credit limit has been checked |
+
+## Which to use
+
+* **One winner:** A pairwise test if a candidate who beats every rival head to head should always win. A runoff if people should have time to examine two finalists, allowing for those who cannot return. Approval for a simple test of acceptability.
+* **A shortlist of proposals:** Approval or [expressive approval](expressive-voting-for-public-decisions.md#expressive-approval-voting), with room reserved for a distinct minority alternative.
+* **Projects within a budget:** A count that [considers the whole package](voting-on-budgets-and-project-lists.md).
+* **An assembly:** A [proportional or mixed system](electing-representatives.md) in most cases.
+* **Strength of feeling:** Scores or quadratic votes, in advisory decisions until tests support more.
+
+Whether each person can reach a polling place, use the ballot and understand the count comes before any of these.
 
 ## What the impossibility results say
 

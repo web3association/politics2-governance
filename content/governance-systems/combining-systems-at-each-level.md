@@ -30,8 +30,8 @@ Choose a way to govern each task, then check whether the institutions can do all
 
 1. **List the decisions** the level takes, using [the decision catalogue](../the-decision-catalogue/the-decision-catalogue-at-a-glance.md).
 2. **Find each decision's band**, from value choice to calculation.
-3. **Match the band to a system**, as set out in [governance systems compared](governance-systems-compared.md).
-3. **Compare routes to authority** using [the same tests](governance-systems-compared.md). Include public protection, reversibility, effects on neighbours and the costs of waiting.
+3. **Take the usual starting point for that band** from [governance systems compared](governance-systems-compared.md#matching-systems-to-decisions).
+4. **Compare it with the alternatives** on [the same tests](governance-systems-compared.md#six-tests). Include public protection, reversibility, effects on neighbours and the costs of waiting.
 5. **Add the checks** each decision needs, as set out in [checks, balances and minority protection](checks-balances-and-minority-protection.md).
 6. **Start from what exists.** Change one part at a time, trying it first in a few places.
 7. **Review the mix** at set intervals.

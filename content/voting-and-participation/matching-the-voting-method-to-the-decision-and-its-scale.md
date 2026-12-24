@@ -1,7 +1,7 @@
 ---
 description: >-
   How the shape of a choice, its band and the number of voters together point to
-  a method, with recommendations for a town, a region and a nation.
+  a method, and what changes as the electorate grows.
 ---
 
 # Matching the voting method to the decision and its scale
@@ -41,14 +41,14 @@ The [five bands](../understanding-public-decisions/from-value-choice-to-calculat
 * **A town or region.** A shared shortlist can help compare proposals. For equal shares, separate local approval totals lose the information about overlapping supporters. Agree how observers can verify the full calculation.
 * **A nation.** Simple ballots, totals that can be added up across polling places and strong audits matter most.
 
-## Recommendations by level
+## Recommendations
 
 | Decision | Start with | What changes at a larger scale? |
 | --- | --- | --- |
-| One office holder | Approval for acceptability, pairwise comparison for a majority against every rival or a runoff for a final choice | Test whether local counts can be reconciled and a second round is accessible |
-| Assembly | Compare local members, transferable votes and a compensating party list | Examine boundaries, party thresholds and representation of dispersed groups |
-| Project budget | Choose the [purpose of the count](voting-on-budgets-and-project-lists.md) first | Consider local funds with a shared decision on cross-boundary projects |
-| Founding rules | A considered vote with a clear fallback and time to reconsider | Ask which communities have a justified claim to separate consent |
+| One office holder | Approval for acceptability, pairwise comparison for a majority against every rival or a runoff for a final choice | Local counts have to be reconciled and a second round has to be accessible |
+| Assembly | A [compensating mixed system](electing-representatives.md#choosing-a-system) where people want a local member and a fair overall balance, or transferable votes where they want to choose individuals across party lines | Boundaries, party thresholds and the representation of dispersed groups matter more |
+| Project budget | Choose the [purpose of the count](voting-on-budgets-and-project-lists.md) first | Local funds, with a shared decision on projects that cross boundaries, keep the list small enough to judge |
+| Founding rules | A considered vote with a clear fallback and time to reconsider | More communities may have a justified claim to [separate consent](../participation/when-should-a-minority-have-a-separate-say.md) |
 | A charge | A fixed median where one dimension suffices | Representatives can negotiate how tax and services change together |
 
 ## Principles
