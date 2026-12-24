@@ -31,7 +31,24 @@ The [OECD survey on trust](https://www.oecd.org/en/publications/oecd-survey-on-d
 * **Scrutiny.** [More intensive audits of roads](https://www.povertyactionlab.org/evaluation/combating-corruption-community-development-indonesia) reduced estimated missing expenditure. Compare the cost of inspection with the loss prevented. Investigate whether spending moves to activities outside the audit.
 * **Public budgets.** [Brazilian municipal data](https://www.sciencedirect.com/science/article/abs/pii/S0305750X13000156) link participatory budgeting with changes in services and infant mortality. [Porto Alegre's later difficulties](https://www.wri.org/research/porto-alegre-participatory-budgeting-and-challenge-sustaining-transformative-change?page=1) make implementation and political support important conditions to test. Both differ from a one-off project ballot.
 * **Referendums.** [Swiss evidence](../governance-in-practice/direct-democracy-in-switzerland.md) raises a selection problem. Places that choose spending referendums may already prefer restraint. A short-run scheduling effect and long-term changes in [turnout](../voting-and-participation/how-much-attention-can-people-give.md) answer different questions.
+* **Assemblies.** [Deliberative polls](https://deliberation.stanford.edu/publications/when-people-speak) and [completed assemblies](../governance-in-practice/participatory-budgeting-citizens-assemblies-and-voting-reforms.md) show that randomly selected people can examine a complex question together and revise their views. They leave open how much depends on who chose the question and the briefing. Compare an assembly with a committee given the same time and staff.
+* **Checking a machine's work.** [Research on automation](https://journals.sagepub.com/doi/10.1518/001872097778543886) describes people accepting recommendations they should have questioned, and ignoring some they should have used. Whether a public office shares the problem depends on workload, training and the consequences of disagreeing. [Known mistakes in a rehearsal](../superintelligence-and-public-decisions/keeping-human-confirmation-meaningful.md) can measure it.
 * **Delegation.** [Voting records and experiments](../governance-systems/delegative-democracy.md) reveal concentration and the risk of too few independent judgements. They leave the effect on expression of personal values open. Compare busy participants with people who never appoint anyone.
+
+## What remains untested
+
+These proposals rest on reasoning and partial evidence. None of the sources cited here tests one of them in full.
+
+| Proposal | Closest evidence | What would test it |
+| --- | --- | --- |
+| Binding delegation by subject across a town or nation | [Party records and laboratory experiments](../governance-systems/delegative-democracy.md) | A binding trial on separable questions, with limits on concentration, expiry dates and published results |
+| Standard feedback labels alongside a public vote | Consultations and surveys that collect reasons | [Temperature checks](../voting-and-participation/expressive-voting-for-public-decisions.md) that measure whether proposals improve between stages and whether feedback stays private |
+| Confidence levels and a way to reject every option | [The logic of the count](../voting-and-participation/expressive-voting-for-public-decisions.md#expressive-approval-voting) | Advisory votes counted with and without each addition, including how voters say they used it |
+| Superintelligence acting within a public mandate | [Automated services](../governance-in-practice/automated-decisions-in-government.md) following narrower rules, some of which caused serious harm | [Staged trials](../superintelligence-and-public-decisions/from-advice-to-authorised-action.md) judged by measures published in advance |
+| Assistants that help voters express their own preferences | [Mapping opinion in Taiwan](../superintelligence-and-public-decisions/ai-assistance-for-voters-and-representatives.md#mapping-views-across-a-community) | Voters assigned with and without an assistant, compared on knowledge, privacy and whether the ballot matched their stated preference |
+| Withdrawing a system's authority during a real dispute | Rehearsals and [recovery plans](../superintelligence-and-public-decisions/monitoring-fail-safes-and-recovery.md) | [A timed exercise](../superintelligence-and-public-decisions/can-people-take-back-control-in-time.md) in which the operator contests the withdrawal |
+
+An untested proposal can still have the strongest case. It calls for a smaller first step, an easy way back and a result that could change the advice.
 
 ## What would change the recommendations?
 

@@ -1,5 +1,5 @@
 ---
-description: "What optional feedback adds to a ballot, when it can change an option and what separate totals cannot tell us."
+description: "How optional feedback, confidence levels and a way to reject every option can add to a ballot, and what the totals cannot tell us."
 ---
 
 # Expressive voting for public decisions
@@ -8,7 +8,7 @@ A town approves a proposal by 60 votes to 40. On a separate form, 30 people say 
 
 All 30 could have voted against it. All 30 could have voted for it while wishing it cost less. Both groups might have preferred a cheaper version, or opposed the cuts needed to make it cheaper. The totals are compatible with each account.
 
-Use the objection to develop an alternative. Show what the lower price would remove, then ask people to compare the two versions.
+Expressive voting gives voters an optional way to say more than the ballot allows: why they supported or opposed an option, what would change their mind and whether the options were good enough. It can accompany a referendum, a runoff or any other method. Its value lies in improving the next version of a proposal. Here the objection suggests an alternative. Show what the lower price would remove, then ask people to compare the two versions.
 
 ## Optional and kept apart from the ballot
 
@@ -18,7 +18,9 @@ Use the objection to develop an alternative. Show what the lower price would rem
 
 ## Standard feedback labels
 
-A short list makes recurring concerns easier to compare. Treat each label as a possible interpretation. Leave a separate route for a reason the list omits.
+A short, standard set of labels takes seconds to use and lets people compare one vote with the next. Because many voters choose the same labels, a label is also harder to trace to one person than a written comment. Using the same core set each time means voters learn it once. A particular decision can add a few of its own, and the set should be reviewed as the reasons that matter change.
+
+Treat each label as a possible interpretation. Leave a separate route for a reason the list omits.
 
 | Label | What to investigate |
 | ----------------------- | ---------------------------------------------------------------- |
@@ -43,13 +45,29 @@ Collect early views while changes are still possible. Give the same information 
 
 ## Expressive approval voting
 
-Approval asks which options people accept. It can narrow a long list, especially if the shortlist also reserves room for a distinct minority alternative. Two optional additions change what voters can express.
+Approval asks which options people accept, and the option with the most approvals wins. It can narrow a long list, especially if the shortlist also reserves room for a distinct minority alternative. Expressive approval voting combines it with feedback labels and two optional additions. Unlike the labels, these sit on the ballot itself.
 
-* **Strength or confidence.** Someone can be confident an option will work and still dislike it. Ask about these separately. If marks break ties or change scores, they are part of the count. Explain the incentive to use the extremes and test whether the extra information changes a real decision.
-* **Rejecting the whole list.** A blank ballot could mean indifference, confusion or rejection. An explicit rejection gives a clearer instruction. Specify whether it reopens nominations, triggers a new proposal or keeps the present arrangement. Set a threshold, a limit on repeated rounds and a fallback for an unavoidable decision.
+| Addition | What the voter can do | Effect on the result | Cost |
+| --- | --- | --- | --- |
+| Confidence levels | Mark an approval as "strongly approve", "approve" or "somewhat approve" | None, except to break a tie | More effort and more distinctive ballots |
+| Decision disapproval | Reject the whole set of options | If enough voters choose it, the decision is abandoned or reopened | A threshold, a limit on repeated rounds and a fallback have to be agreed in advance |
 
-For a budget, ranking individual projects by approvals serves a particular goal. Compare the [packages it buys](voting-on-budgets-and-project-lists.md) with alternatives that give a smaller group more influence. Adding reasons for the votes leaves the allocation rule unchanged.
+* **Confidence levels** need careful wording. Someone can be confident an option will work and still dislike it, so ask about support and not about the forecast. Limiting the marks to ties keeps most of the count simple. It also gives voters a reason to mark "strongly" whenever a tie looks possible. If the marks changed every score, that incentive would apply to every ballot.
+* **Decision disapproval** separates rejection from indifference or confusion, which a blank ballot cannot do. Specify whether it reopens nominations, triggers a new proposal or keeps the present arrangement. A single yes-or-no question does not need it, because voting no already rejects the proposal.
+
+## Why objections do not lower an option's score
+
+If an objection counted against an option, an organised group could object to every rival and leave its own proposal ahead. Keeping objections as feedback preserves the information without rewarding that tactic. The price is that a widely disliked option can still win on approvals. A decision disapproval or a final vote between two finalists gives those opponents a direct way to stop it.
+
+## Where each part earns its place
+
+* **Feedback labels** help when a proposal will be revised or a similar decision will recur, such as a yearly project list. They add least to a single final vote.
+* **Confidence levels** help a small electorate choosing from many close options. In a large public vote ties are rare and the extra marks change little.
+* **Decision disapproval** helps when a few people drafted every option. It gives voters some protection against [control of the agenda](../governance-systems/agendas-proposals-and-amendments.md).
+* **The whole combination** suits shortlisting a large pool of proposals where broad acceptability matters more than intense support. For a budget, approvals alone can let one group choose every project. Compare the [packages each count buys](voting-on-budgets-and-project-lists.md), because adding reasons for the votes leaves the allocation rule unchanged.
+
+The sources gathered here include no public vote that tested the combination. [What would test it](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md#what-remains-untested) includes whether proposals improve between stages and whether feedback stays private.
 
 ## The privacy cost
 
-A distinctive pattern of marks, a timestamp or a result from a very small group could expose a voter. Suppress small breakdowns, avoid releasing individual combinations and let independent observers examine the process under confidentiality. If these protections make the result too vague to use, omit the additional questions. Compare the [safeguards for secret votes](secret-ballots-verifiable-counts-and-coercion.md) before adapting a method from [Web3 governance](https://governance.web3treasuries.org/).
+A distinctive pattern of marks, a timestamp or a result from a very small group could expose a voter. Suppress small breakdowns, avoid releasing individual combinations and let independent observers examine the process under confidentiality. Every extra mark on the ballot itself makes an unusual ballot easier to recognise, so confidence levels carry more risk than separate labels. If these protections make the result too vague to use, omit the additional questions. Compare the [safeguards for secret votes](secret-ballots-verifiable-counts-and-coercion.md) before adapting a method from [Web3 governance](https://governance.web3treasuries.org/).
