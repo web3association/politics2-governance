@@ -25,7 +25,7 @@ Decisions about language, schooling and heritage give communities scope to prese
 
 * Core standards move towards band 4 when there is agreement on what children must be able to do and good evidence on how to measure it.
 * Admissions are band 5 only while the criteria are precise. Criteria such as "suitability" bring back judgement and need closer review.
-* The preferred public language may be a value choice, while the need for interpretation in a hearing can follow from an existing right. Before a majority closes a language service, consider an enforceable guarantee or shared provision. If changing EC2 or cutting funds under EC4 would take away a people's authority over its own teaching, [check whose consent is needed](../participation/when-should-a-minority-have-a-separate-say.md#who-can-transfer-control-of-the-schools).
+* The preferred public language may be a value choice, while the need for interpretation in a hearing can follow from an existing right. Before a majority closes a language service, consider an enforceable guarantee or shared provision. If changing EC2 or cutting funds under EC4 would take away a people's authority over its own teaching, [check whose consent is needed](../participation/self-government-within-a-wider-majority.md#who-can-transfer-control-of-the-schools).
 
 ## Related pages
 

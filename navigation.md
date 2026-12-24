@@ -28,6 +28,7 @@
 * [Which powers do affected people need?](content/participation/which-powers-do-affected-people-need.md)
 * [What if nobody will consider my proposal?](content/participation/what-if-nobody-will-consider-my-proposal.md)
 * [When should a minority have a separate say?](content/participation/when-should-a-minority-have-a-separate-say.md)
+* [Self-government within a wider majority](content/participation/self-government-within-a-wider-majority.md)
 
 ## Local, regional and national decisions
 

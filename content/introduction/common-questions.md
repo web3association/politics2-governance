@@ -18,7 +18,7 @@ A town may include habitual residents in a budget vote even if national election
 
 ## Can a people govern itself if its members are outnumbered?
 
-It can elect its own assembly with the power and funding to run its schools. A district majority might otherwise take that authority away, even with every vote counted equally. [Northvale's school vote](../participation/when-should-a-minority-have-a-separate-say.md#who-can-transfer-control-of-the-schools) shows how separate consent can protect that power while all citizens keep equal rights in ordinary elections. Control of [future settlement](../participation/when-should-a-minority-have-a-separate-say.md#who-controls-settlement) needs its own agreement.
+It can elect its own assembly with the power and funding to run its schools. A district majority might otherwise take that authority away, even with every vote counted equally. [Northvale's school vote](../participation/self-government-within-a-wider-majority.md#who-can-transfer-control-of-the-schools) shows how separate consent can protect that power while all citizens keep equal rights in ordinary elections. Control of [future settlement](../participation/self-government-within-a-wider-majority.md#who-controls-settlement) needs its own agreement.
 
 ## Why should every vote count equally when some people pay more tax?
 

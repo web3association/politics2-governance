@@ -31,9 +31,9 @@ Many nations combine several of these, for example a federal system with autonom
 
 ## What if two peoples share a territory?
 
-Where historical communities live in different valleys, regional autonomy can give each control over its schools. Where their families live next door to one another, a boundary could put one people in the minority on both sides. Consider [assemblies elected by each people](../participation/when-should-a-minority-have-a-separate-say.md#who-speaks-for-a-group) to govern their own teaching, with one council for the site, access and transport. People belonging to both or neither need a say in common services and a way to challenge exclusion.
+Where historical communities live in different valleys, regional autonomy can give each control over its schools. Where their families live next door to one another, a boundary could put one people in the minority on both sides. Consider [assemblies elected by each people](../participation/self-government-within-a-wider-majority.md#who-speaks-for-a-group) to govern their own teaching, with one council for the site, access and transport. People belonging to both or neither need a say in common services and a way to challenge exclusion.
 
-A council may already have power to share a building. A lease cannot stop a legislature abolishing the assembly. That needs a constitutional guarantee binding the legislature. [Authority over future settlement](../participation/when-should-a-minority-have-a-separate-say.md#who-controls-settlement) has to be negotiated separately.
+A council may already have power to share a building. A lease cannot stop a legislature abolishing the assembly. That needs a constitutional guarantee binding the legislature. [Authority over future settlement](../participation/self-government-within-a-wider-majority.md#who-controls-settlement) has to be negotiated separately.
 
 ## Keeping the division secure
 

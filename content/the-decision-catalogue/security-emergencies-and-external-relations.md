@@ -24,7 +24,7 @@ Security decisions carry the highest stakes and often the greatest urgency. They
 ## Where the bands could move
 
 * An advance mandate can settle who may act under SE5. Whether conditions justify its use can remain a mixed judgement. Let an independent body [end the emergency](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md) and those bound by an SE8 agreement challenge the terms of [withdrawal](../international-governance/forms-of-international-cooperation.md).
-* Distinguish [changing who controls settlement](../participation/when-should-a-minority-have-a-separate-say.md#who-controls-settlement) under SE6 from deciding a person's case under SE7. A work invitation can be temporary. [Repeated renewals](../voting-and-participation/who-votes-and-with-what-weight.md#what-changes-when-a-worker-stays) call for a fresh justification of the terms. Even a precise rule in band 5 needs a human route of appeal that protects lawful status during review.
+* Distinguish [changing who controls settlement](../participation/self-government-within-a-wider-majority.md#who-controls-settlement) under SE6 from deciding a person's case under SE7. A work invitation can be temporary. [Repeated renewals](../voting-and-participation/who-votes-and-with-what-weight.md#what-changes-when-a-worker-stays) call for a fresh justification of the terms. Even a precise rule in band 5 needs a human route of appeal that protects lawful status during review.
 
 ## Related pages
 

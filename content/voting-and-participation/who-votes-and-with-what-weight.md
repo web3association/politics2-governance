@@ -18,7 +18,7 @@ Suppose the nurse moves to the town on a work permit. Where she lives has change
 | Citizenship | Who joins the state as a legal member? A lasting stake can support a claim to share in choosing the government. |
 | National membership | Who belongs to a people? [Nationalism](https://docs.nationalism.io) compares civic, cultural, ancestral and mixed answers. Several peoples can share a state. |
 | Eligibility | Who may vote on this question? Who may stand for this office? Any extra condition for candidates needs a reason tied to the duties of the office. |
-| Vote weight | Once the electorate is chosen, how much does each ballot count? Explain any [additional influence through separate consent](../participation/when-should-a-minority-have-a-separate-say.md#who-can-transfer-control-of-the-schools) too. |
+| Vote weight | Once the electorate is chosen, how much does each ballot count? Explain any [additional influence through separate consent](../participation/self-government-within-a-wider-majority.md#who-can-transfer-control-of-the-schools) too. |
 
 Calling someone ineligible states what the rule does. To defend it, explain why those left out can fairly be bound by the result.
 
@@ -41,7 +41,7 @@ A person can have a claim to information, a hearing, representation, a binding v
 
 * **A town budget.** Start with habitual residents where the town controls shared local services and people live under its decisions over time. Include long-term non-citizens in the case for a local franchise. Where existing law restricts the vote, give residents access to proposals, hearings and scrutiny, and make the case for any electoral change openly. [EU municipal voting rights](https://commission.europa.eu/topics/human-rights/your-fundamental-rights-eu/know-your-rights/right-vote-and-stand-candidate-municipal-elections_en) illustrate how national citizenship and local voting can differ.
 * **A service used across boundaries.** While the nurse lives outside the town, give her access to timetable design and a way to question a missed connection. If her village pays towards the route or loses a driver, negotiate that part with the village. A connection alone is a weak claim to decide the town's entire budget.
-* **A constitution.** People who will live under the new powers have a claim to help shape them, including settled non-citizens. A people surrendering a power of its own has a further claim to [decide whether to give it up](../participation/when-should-a-minority-have-a-separate-say.md). A chamber for all regions could still outvote the one losing its authority.
+* **A constitution.** People who will live under the new powers have a claim to help shape them, including settled non-citizens. A people surrendering a power of its own has a further claim to [decide whether to give it up](../participation/self-government-within-a-wider-majority.md). A chamber for all regions could still outvote the one losing its authority.
 * **An individual case.** Someone whose payment stops needs reasons and a hearing even if they could never vote. No number of neighbours should decide whether the person's evidence is true.
 
 ## What changes when a worker stays?
@@ -60,13 +60,15 @@ For settled residents, compare a practical route to citizenship with extending t
 
 For ordinary government, give adult citizens equal votes and an equal opportunity to [stand for office](../governance-systems/who-chooses-the-candidates.md#who-may-stand-for-election), subject to reasonable qualifications. Apply the same rules to citizens by birth and by naturalisation. Give others admitted to the same electorate equal weight too. People who live under common decisions often cannot leave without losing a home, family support or work. Giving one side extra votes lets it set future rules to its own advantage.
 
-Equal votes let citizens replace a government together. They cannot prevent a lasting majority from taking over a smaller people's institutions. Compare [protecting particular powers](../participation/when-should-a-minority-have-a-separate-say.md) with excluding some citizens from ordinary elections. The case for a different voting weight must address the particular decision.
+Equal votes let citizens replace a government together. They cannot prevent a lasting majority from taking over a smaller people's institutions. [Protecting particular powers](../participation/self-government-within-a-wider-majority.md) addresses that danger while everyone keeps an equal ordinary vote. The strongest objection is that [consent depends on whoever enforces it](../participation/self-government-within-a-wider-majority.md#is-consent-enough-without-control-of-ordinary-elections). The case for a different voting weight must address the particular decision.
 
 The strongest case for **weight by contribution** is that those financing an optional venture bear the loss if it fails. A council that supplies most of a shared fleet can reasonably seek a limit on spending its money without consent. It can set its contribution before joining or require agreement for increases. Giving it the same dominance over access, complaints and safety would extend financial control to people who have little choice of provider. Apply that test to shareholders, co-operatives and [voluntary networks](https://governance.web3treasuries.org) too. Can people really leave with their claims intact?
 
+Weighting ordinary votes by tax is harder to defend, because people rarely choose their political community and can lose a great deal by leaving it. From 1849 until 1918, [Prussia](https://www.deutschlandmuseum.de/en/history/calendar/1850-01-31-the-rich-are-more-equal-than-others/) divided male voters for its second chamber into three classes by the tax they paid, giving a first-class voter many times the weight of a third-class one. A rule like that also helps the people it favours to block its repeal.
+
 **Weight by intensity of harm** can protect a village facing demolition for a road that saves everyone else a minute. But whoever estimates losses would acquire power over the count. Compare redesign, compensation, an independent hearing and [separate consent](../participation/when-should-a-minority-have-a-separate-say.md). An equal budget of voting credits can let people express intensity across questions. Those able to organise the use of credits or forecast future votes may still gain an advantage.
 
-**Weight by knowledge** can improve a decision with a verifiable answer. Who selects the test, and can it distinguish expertise in costing a route from a view about whose journey counts? Give specialists authority over measurements under stated criteria, publish disputes and return unresolved trade-offs to those authorised to decide.
+**Weight by knowledge**, sometimes called epistocracy, can improve a decision with a verifiable answer. Who selects the test, and can it distinguish expertise in costing a route from a view about whose journey counts? Give specialists authority over measurements under stated criteria, publish disputes and return unresolved trade-offs to those authorised to decide.
 
 ## People the roll misses
 
