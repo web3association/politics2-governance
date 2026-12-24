@@ -1,5 +1,5 @@
 ---
-description: "What happens when nobody wins a majority, a promise is broken or the outgoing government refuses to leave."
+description: "What happens when nobody wins a majority, a promise is broken or the outgoing government refuses to leave, and what changes when it needs fewer people to govern."
 ---
 
 # How can a government be replaced?
@@ -44,3 +44,21 @@ Before the vote, test the following handover with someone outside the current ad
 Changing the minister does not by itself cancel a contract, an entitlement or a judgement. Use the agreed variation, appeal or termination provisions. Publish the cost of changing course and put the next year's [renewal](../governing-public-revenue-and-spending/one-year-in-the-town-budget.md) to the new authority.
 
 Records in separate custody and an independent payroll office help against a single holdout. If the courts, officials and security services all refuse to recognise a lawful transfer, a better count cannot compel them. The distribution of appointment and enforcement powers matters [long before polling day](who-can-overrule-whom.md).
+
+## What changes when fewer people carry out orders?
+
+A government that orders something unlawful needs people to carry it out. Clerks process the payments, officers make the arrests and taxpayers supply the money. Any of them can delay, object, leak the instruction or stop work. An outgoing leader who cannot find enough willing people has to go. This check is unreliable, because people are often afraid or persuaded, but it has never needed anyone's permission.
+
+Suppose superintelligence takes over payments, records, planning and much of the policing. One office could then issue an instruction that nobody has to agree to carry out. If the government also draws most of its income from automated production or natural resources, it loses less when residents stop working or paying tax. An election result still tells it to leave. Fewer people are in a position to insist.
+
+The checks that depended on people's cooperation therefore have to be built in on purpose.
+
+* **Divide control of the systems.** Give the payment, policing and identity systems separate custodians, appointed by different bodies. Each should accept instructions only from an office whose authority it can confirm independently.
+* **Require named people for coercive acts.** Detaining someone, using force, cutting off support or suspending an election should need approval from identifiable people who can lawfully refuse and are protected when they do.
+* **Tie authority to the election result.** Permission to instruct a system should expire with the term of office. The [body that certifies the result](#can-the-successor-actually-take-office) should be able to end it, and the outgoing leader should be unable to renew it.
+* **Keep public money conditional.** Require the assembly to approve spending each year, whatever its source, with no route for the executive to draw income directly.
+* **Keep people able to do essential work.** Residents, courts and local offices need [records, skills and a working fallback](../superintelligence-and-public-decisions/can-people-take-back-control-in-time.md) that the central government cannot switch off.
+
+The strongest objection is that divided systems are slower and cost more, and that a rival or a foreign power could exploit the delay. Automated systems might also refuse unlawful orders more reliably than frightened officials. A refusal built into the system helps only while nobody in office can rewrite it, so the question returns to who controls the rules. Narrow [emergency powers](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md) can answer the need for speed.
+
+Rehearse a handover in which the outgoing government keeps its passwords, its supplier and its income. If the successor cannot govern the next morning, the election has not yet transferred power.
