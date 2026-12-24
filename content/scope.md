@@ -4,7 +4,7 @@
 
 * **Introduction:** Follows a worker's request for an evening bus through funding, delivery and a change of government.
 * **Understanding public decisions:** Asks when a collective decision is needed, what a better outcome would look like and how to separate values from evidence and calculation.
-* **Who gets heard and who decides?:** Examines eligibility, voting weight, access to the agenda, consultation and minority consent.
+* **Hearings, proposals and consent:** Examines eligibility, voting weight, access to the agenda, consultation and minority consent.
 * **Local, regional and national decisions:** Compares autonomy, shared services, wider guarantees and the costs of leaving.
 * **International governance:** Examines common standards, agreements, voting power, enforcement and withdrawal.
 * **Governance systems:** Compares ways to reach agreement, choose representatives, entrust powers, scrutinise decisions, combine institutions and replace a government.

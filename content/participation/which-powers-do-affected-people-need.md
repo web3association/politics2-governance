@@ -2,7 +2,7 @@
 description: "A worker may need a hearing, a vote, a guarantee or an appeal. How to tell which one would resolve the problem."
 ---
 
-# Which powers do affected people need?
+# Hearings, votes and appeals
 
 Suppose the town invites everyone to comment on its budget. It then lets adult residents choose between longer library hours and park repairs. A hospital cleaner living across the boundary has sent in a request for an evening bus. Did the invitation give her any say?
 

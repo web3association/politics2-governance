@@ -2,7 +2,7 @@
 description: "How crowded ballots, frequent votes, delegation and compulsory voting look to someone short of time."
 ---
 
-# How much attention can people give?
+# Turnout, attention and voter fatigue
 
 A town proposes twelve questions a year. At twenty minutes to read each case and fifteen minutes to take part each time, twelve separate votes cost a regular voter seven hours. Four days with three questions each cost five hours. One annual ballot takes four hours and fifteen minutes. These estimates assume a reader gives each question the same attention however many appear together.
 

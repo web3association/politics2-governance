@@ -2,7 +2,7 @@
 description: "When a hearing is enough, when a harm calls for delay or compensation and when a change should need the consent of those it affects."
 ---
 
-# When should a minority have a separate say?
+# When should a minority's consent be required?
 
 A town of 9,000 wants to reroute heavy traffic through a village of 1,000. Suppose 7,200 townspeople support the plan and every villager opposes it. Even a two-thirds majority across the whole area would approve it. Raising the threshold gives the village no assurance that its case will be heard.
 

@@ -2,7 +2,7 @@
 description: "A test of whether officials can stop instructions, keep essential services running and repair mistakes during a supplier change."
 ---
 
-# Can people take back control in time?
+# Withdrawing authority before harm occurs
 
 A director can switch off a system that changes housing support. Rent is due tomorrow. A batch of 100 disputed reductions is waiting for review. Turning off the system after the payment file has left the office may simply preserve the error.
 

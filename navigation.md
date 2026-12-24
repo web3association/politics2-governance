@@ -12,22 +12,22 @@
 
 ## Understanding public decisions
 
-* [What would better government look like?](content/understanding-public-decisions/what-would-better-government-look-like.md)
+* [Judging public decisions](content/understanding-public-decisions/what-would-better-government-look-like.md)
 * [When do we need a collective decision?](content/understanding-public-decisions/when-do-we-need-a-collective-decision.md)
 * [What a decision does](content/understanding-public-decisions/what-a-decision-does.md)
 * [The shape of a choice](content/understanding-public-decisions/the-shape-of-a-choice.md)
 * [From value choice to calculation](content/understanding-public-decisions/from-value-choice-to-calculation.md)
 * [Separating the value choice from the evidence](content/understanding-public-decisions/separating-the-value-choice-from-the-evidence.md)
-* [Can a forecast decide a policy?](content/understanding-public-decisions/can-a-forecast-decide-a-policy.md)
+* [Forecasts and prediction markets](content/understanding-public-decisions/can-a-forecast-decide-a-policy.md)
 * [How agreed rules narrow future decisions](content/understanding-public-decisions/how-agreed-rules-narrow-future-decisions.md)
 * [Stakes, reversibility and urgency](content/understanding-public-decisions/stakes-reversibility-and-urgency.md)
 * [Who proposes, decides, carries out and reviews](content/understanding-public-decisions/who-proposes-decides-carries-out-and-reviews.md)
 
-## Who gets heard and who decides?
+## Hearings, proposals and consent
 
-* [Which powers do affected people need?](content/participation/which-powers-do-affected-people-need.md)
-* [What if nobody will consider my proposal?](content/participation/what-if-nobody-will-consider-my-proposal.md)
-* [When should a minority have a separate say?](content/participation/when-should-a-minority-have-a-separate-say.md)
+* [Hearings, votes and appeals](content/participation/which-powers-do-affected-people-need.md)
+* [Getting a proposal considered](content/participation/what-if-nobody-will-consider-my-proposal.md)
+* [When should a minority's consent be required?](content/participation/when-should-a-minority-have-a-separate-say.md)
 * [Self-government within a wider majority](content/participation/self-government-within-a-wider-majority.md)
 
 ## Local, regional and national decisions
@@ -49,11 +49,11 @@
 ## Governance systems
 
 * [Governance systems compared](content/governance-systems/governance-systems-compared.md)
-* [Who can overrule whom?](content/governance-systems/who-can-overrule-whom.md)
+* [Majority rule, power-sharing and concentrated power](content/governance-systems/who-can-overrule-whom.md)
 * [How communities reach agreement](content/governance-systems/how-communities-reach-agreement.md)
 * [Direct democracy](content/governance-systems/direct-democracy.md)
 * [Representative democracy and republics](content/governance-systems/representative-democracy-and-republics.md)
-* [Who chooses the candidates?](content/governance-systems/who-chooses-the-candidates.md)
+* [Candidates, parties and campaign funding](content/governance-systems/who-chooses-the-candidates.md)
 * [How can a government be replaced?](content/governance-systems/how-can-a-government-be-replaced.md)
 * [Delegative democracy](content/governance-systems/delegative-democracy.md)
 * [Citizens' assemblies and sortition](content/governance-systems/citizens-assemblies-and-sortition.md)
@@ -64,7 +64,7 @@
 
 ## Voting and participation
 
-* [How much attention can people give?](content/voting-and-participation/how-much-attention-can-people-give.md)
+* [Turnout, attention and voter fatigue](content/voting-and-participation/how-much-attention-can-people-give.md)
 * [When should a decision go to a vote?](content/voting-and-participation/when-should-a-decision-go-to-a-vote.md)
 * [Who votes and with what weight](content/voting-and-participation/who-votes-and-with-what-weight.md)
 * [Voting methods compared](content/voting-and-participation/voting-methods-compared.md)
@@ -81,7 +81,7 @@
 * [Which revenue decisions remain open](content/governing-public-revenue-and-spending/which-revenue-decisions-remain-open.md)
 * [How communities allocate public funds](content/governing-public-revenue-and-spending/how-communities-allocate-public-funds.md)
 * [Sharing revenue between communities](content/governing-public-revenue-and-spending/sharing-revenue-between-communities.md)
-* [One year in the town budget](content/governing-public-revenue-and-spending/one-year-in-the-town-budget.md)
+* [Annual budgets and continuing commitments](content/governing-public-revenue-and-spending/one-year-in-the-town-budget.md)
 
 ## Delivery, accountability and review
 
@@ -89,7 +89,7 @@
 * [Giving reasons and keeping a public record](content/delivery-accountability-and-review/giving-reasons-and-keeping-a-public-record.md)
 * [Following public money from approval to results](content/delivery-accountability-and-review/following-public-money-from-approval-to-results.md)
 * [Challenging a decision or changing a rule](content/delivery-accountability-and-review/challenging-a-decision-or-changing-a-rule.md)
-* [What if the rule worked exactly as written?](content/delivery-accountability-and-review/what-if-the-rule-worked-exactly-as-written.md)
+* [When a rule is followed and still fails](content/delivery-accountability-and-review/what-if-the-rule-worked-exactly-as-written.md)
 * [Capture and concentrated influence](content/delivery-accountability-and-review/capture-and-concentrated-influence.md)
 * [Who checks the watchdogs?](content/delivery-accountability-and-review/who-checks-the-watchdogs.md)
 * [Emergency powers and the return to ordinary authority](content/delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md)
@@ -99,11 +99,11 @@
 * [Which public decisions superintelligence could take on](content/superintelligence-and-public-decisions/which-public-decisions-superintelligence-could-take-on.md)
 * [Comparing options and challenging the forecast](content/superintelligence-and-public-decisions/challenging-a-forecast.md)
 * [Mandates, objectives and limits](content/superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md)
-* [When delegated decisions collide](content/superintelligence-and-public-decisions/conflicting-mandates.md)
+* [When mandates conflict](content/superintelligence-and-public-decisions/conflicting-mandates.md)
 * [From advice to authorised action](content/superintelligence-and-public-decisions/from-advice-to-authorised-action.md)
 * [Keeping human confirmation meaningful](content/superintelligence-and-public-decisions/keeping-human-confirmation-meaningful.md)
 * [Monitoring, fail-safes and recovery](content/superintelligence-and-public-decisions/monitoring-fail-safes-and-recovery.md)
-* [Can people take back control in time?](content/superintelligence-and-public-decisions/can-people-take-back-control-in-time.md)
+* [Withdrawing authority before harm occurs](content/superintelligence-and-public-decisions/can-people-take-back-control-in-time.md)
 * [National guidance, regional choice and faster learning](content/superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning.md)
 * [Who controls superintelligence in public services](content/superintelligence-and-public-decisions/who-controls-public-ai-systems.md)
 * [Could P = NP make self-government easier?](content/superintelligence-and-public-decisions/p-versus-np-and-public-decisions.md)
@@ -119,7 +119,7 @@
 
 * [Direct democracy in Switzerland](content/governance-in-practice/direct-democracy-in-switzerland.md)
 * [Participatory budgeting, citizens' assemblies and voting reforms](content/governance-in-practice/participatory-budgeting-citizens-assemblies-and-voting-reforms.md)
-* [What happened to the proposals in Aarau?](content/governance-in-practice/what-happened-to-the-proposals-in-aarau.md)
+* [Participatory budgeting in Aarau](content/governance-in-practice/what-happened-to-the-proposals-in-aarau.md)
 * [Automated decisions in government](content/governance-in-practice/automated-decisions-in-government.md)
 
 ## Evidence and open questions

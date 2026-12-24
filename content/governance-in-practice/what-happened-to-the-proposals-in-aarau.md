@@ -2,7 +2,7 @@
 description: "How a Swiss town went from 161 ideas to 17 selections, what it cost and what changed after the vote."
 ---
 
-# What happened to the proposals in Aarau?
+# Participatory budgeting in Aarau
 
 The city of Aarau offered CHF 50,000 for projects in its Stadtidee pilot. What should another town copy? The answer depends on whether it wants to reach new participants, fund a different mix of ideas or get more work completed.
 

@@ -2,7 +2,7 @@
 description: "How parties, nominations, money and media access shape the alternatives voters can choose."
 ---
 
-# Who chooses the candidates?
+# Candidates, parties and campaign funding
 
 Suppose a district has elected the same party for twenty years. This year 80 party members choose between two prospective candidates. At the general election 20,000 people choose between that nominee and the nominees of other parties. Which decision would a resident who dislikes the incumbent most want to influence?
 

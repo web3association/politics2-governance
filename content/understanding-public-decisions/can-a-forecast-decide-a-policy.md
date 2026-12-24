@@ -2,7 +2,7 @@
 description: "When expert forecasts, public predictions and markets can help choose between policies, and what happens to the option nobody tries."
 ---
 
-# Can a forecast decide a policy?
+# Forecasts and prediction markets
 
 Suppose one bus timetable would carry 200 passengers a night and another 160. If the town wants the most journeys at the same cost, the first looks better. If it wants nobody stranded after the last hospital shift, the second might be the only one that works.
 

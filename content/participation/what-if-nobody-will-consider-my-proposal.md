@@ -2,7 +2,7 @@
 description: "How to raise a problem, obtain reasons for a refusal and challenge a missing option before the decision."
 ---
 
-# What if nobody will consider my proposal?
+# Getting a proposal considered
 
 A hospital cleaner asks for the last bus to meet the evening shift. The transport office says the timetable is the operator's responsibility. The operator says the council bought the hours. The council invites her to a meeting during her shift. Everyone has replied. Nobody has considered changing the service.
 

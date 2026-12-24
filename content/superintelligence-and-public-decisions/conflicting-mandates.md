@@ -2,7 +2,7 @@
 description: "How individually valid decisions can together break a public commitment, and who may step in."
 ---
 
-# When delegated decisions collide
+# When mandates conflict
 
 A public guarantee can fail even when each service follows its instructions exactly. Make one office responsible for checking the combined effect before changes take effect.
 

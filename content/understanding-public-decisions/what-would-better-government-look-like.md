@@ -2,7 +2,7 @@
 description: "How to tell whether people had a real choice and whether the decision improved their lives."
 ---
 
-# What would better government look like?
+# Judging public decisions
 
 The last bus leaves at 7pm. The hospital shift ends at 9pm. A worker who cannot afford a taxi has a reason to ask for a later bus. She may have little reason to spend her evenings reading the council's transport budget.
 

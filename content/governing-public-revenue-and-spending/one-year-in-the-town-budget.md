@@ -2,7 +2,7 @@
 description: "How an evening bus wins funding, what the town owes the following year and who can change the promise."
 ---
 
-# One year in the town budget
+# Annual budgets and continuing commitments
 
 Suppose a town has £10 million available this year under its existing taxes and grants. The council sets aside £8.9 million for existing services, statutory duties and debt payments, £400,000 for reserves and £100,000 for administration, outreach and independent review. That leaves £600,000 for new projects. None of the money is restricted to capital works in this example.
 

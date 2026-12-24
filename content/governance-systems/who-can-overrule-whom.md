@@ -2,7 +2,7 @@
 description: "How to compare majority rule, power-sharing, rule by experts and concentrated power when a decision is contested."
 ---
 
-# Who can overrule whom?
+# Majority rule, power-sharing and concentrated power
 
 A flood is forecast tonight. The district has one pump and two neighbourhoods in danger. One official could send it immediately. A vote might be too late. Does that make the official the best person to decide which neighbourhood the district should protect first for the next twenty years?
 

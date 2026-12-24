@@ -2,7 +2,7 @@
 description: "How people can reopen a decision that was carried out correctly and get help while the rule is reconsidered."
 ---
 
-# What if the rule worked exactly as written?
+# When a rule is followed and still fails
 
 The last bus used to leave at 7pm. The town pays for evening buses and requires a departure at or after 9pm. The operator runs one at 9pm every night. A hospital cleaner finishes her shift at 9pm and needs ten minutes to walk to the stop.
 
