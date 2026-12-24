@@ -45,8 +45,6 @@ Many communities will combine these, using open or public models for decisions t
 * **Exit terms** that make switching suppliers practical.
 * **Continuity arrangements** for critical systems, such as a copy of the model held by a third party.
 
-How failures are handled is covered in [monitoring, fail-safes and recovery](monitoring-fail-safes-and-recovery.md), and how institutions can be turned away from their purpose in [capture and concentrated influence](../delivery-accountability-and-review/capture-and-concentrated-influence.md).
-
 ## A practical test of replacement
 
 Ask a second bidder to process a sample using exported records. Trace both bidders' suppliers and repeat with the shared provider unavailable. A national service can lower costs for small councils if councils can still reject its defaults. Give residents an independent route to question the records and obtain a correction before a deadline.
@@ -54,3 +52,5 @@ Ask a second bidder to process a sample using exported records. Trace both bidde
 Repeat with both bidders able to produce a plan but unable to tell which changes to the register were authorised. Have the council establish who can approve a contract independently of either bidder. Give residents enough information to [challenge the plan](p-versus-np-and-public-decisions.md) without releasing private records. Public ownership of the model leaves both tasks open.
 
 Compare three years of fees, transition work, retained staff and a tested [emergency service](can-people-take-back-control-in-time.md) with the cost of a smaller in-house system or keeping the work with an ordinary public office. If a rival needs six months to take over a service the town can run manually for only a week, the right to cancel the contract is inadequate.
+
+How failures are handled is covered in [monitoring, fail-safes and recovery](monitoring-fail-safes-and-recovery.md), and how institutions can be turned away from their purpose in [capture and concentrated influence](../delivery-accountability-and-review/capture-and-concentrated-influence.md).

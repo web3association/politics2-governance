@@ -6,11 +6,13 @@ description: >-
 
 # Emergency powers and the return to ordinary authority
 
-A flood, an epidemic or an attack can demand a decision before representatives can meet. Use ordinary statutory and operational powers where they suffice. Identify the precise gap that calls for extra authority, including the harm caused by waiting and by acting in error.
+A flood, an epidemic or an attack can demand a decision before representatives can meet. Extra powers are justified for the gap that ordinary powers cannot fill, for a fixed time and only while a body other than the one using them can end them. A power that lapses unless renewed is safer than one that lasts until somebody repeals it, because delay then works in favour of ordinary authority.
+
+Start with what is already allowed. A duty officer who can already close a road or isolate a water main needs no new power to do it. The gap is what remains, weighing the harm of waiting against the harm of acting in error.
 
 ## Agreeing the rules in advance
 
-Test the rules before an emergency, imagining that a political opponent holds every power proposed.
+The rules have to be acceptable when a political opponent holds every power proposed. Four of them need settling before an emergency.
 
 * **Who may declare an emergency**, and what counts as one.
 * **Who may act**, and which powers they gain.
@@ -38,7 +40,7 @@ Test the rules before an emergency, imagining that a political opponent holds ev
 
 Suppose a temporary office recognises replacement credentials for public officials. If only people it recognises may attend the meeting about its renewal, it can influence the decision to keep its powers. Agree an independent way to establish who may sit, a place or alternative channel to meet and a procedure for urgent challenges before the vote.
 
-Keep the powers to suspend an instruction, decide an individual claim and extend the emergency separate. Let exceptional powers lapse unless representatives give fresh reasons and approve a new end date. Continue ordinary duties such as paying for care. Test whether a claimant can obtain a correction the next day without the former office's assent.
+The powers to suspend an instruction, decide an individual claim and extend the emergency belong with separate bodies. Holding all three would let one office create the disorder that justifies its own extension. Let exceptional powers lapse unless representatives give fresh reasons and approve a new end date. Continue ordinary duties such as paying for care. Test whether a claimant can obtain a correction the next day without the former office's assent.
 
 If digital checks could remain unreliable through the next election, put the continuing work on a permanent legal footing before the emergency powers expire. Give local offices responsibility for enrolment, an independent body power to hear appeals and observers access to the process. Publish refusals and delays in aggregate, including by area where privacy permits. A [public budget](../superintelligence-and-public-decisions/p-versus-np-and-public-decisions.md) can change substantially according to whose delegations the office recognises. Test a change of government while that office disputes the incoming representatives' authority.
 

@@ -48,8 +48,10 @@ If staff seldom decide cases themselves, they may lose the ability to operate wi
 * **Test recovery** regularly, by pausing the system and running the fallback.
 * **Plan for replacement.** Test a second supplier and a service run without either one. See [control of public systems](who-controls-public-ai-systems.md).
 
-How confirmation and monitoring work together is covered in [keeping human confirmation meaningful](keeping-human-confirmation-meaningful.md), and urgent action in [emergency powers and the return to ordinary authority](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md).
+## Rehearsing a failure
 
 Name the duty officer who can pause the service, restore the last valid rules, contact everyone affected and reopen past cases. Rehearse a day without the provider, including [a conflict between agencies](conflicting-mandates.md). Record what staff cannot recover in time. Measure [capacity against the actual deadline](can-people-take-back-control-in-time.md).
 
 Repeat with the provider still online and the usual evidence of authority disputed. Keep information available and accept provisional claims to preserve deadlines. Hold the disputed change, arrange urgent provision and require an independent check before resuming it. Test whether the monitor can [end the temporary arrangement](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md) through a route the operator cannot block.
+
+How confirmation and monitoring work together is covered in [keeping human confirmation meaningful](keeping-human-confirmation-meaningful.md), and urgent action in [emergency powers and the return to ordinary authority](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md).

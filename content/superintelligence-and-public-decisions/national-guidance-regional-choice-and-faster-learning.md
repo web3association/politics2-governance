@@ -41,8 +41,10 @@ Where something must be the same everywhere, such as a common safety standard, i
 * **Hidden value choices.** Guidance may carry value choices that regions do not notice, so each piece of guidance should state the value choices it makes.
 * **Dependence on one provider.** Two seemingly independent systems may use the same survey or model. Have a separate team inspect original records and seek evidence from people missed by the survey.
 
-How regions learn from each other is covered in [experimentation, learning and wider adoption](../local-regional-and-national-decisions/experimentation-learning-and-wider-adoption.md), and why some decisions suit regions in [the case for local and regional decisions](../local-regional-and-national-decisions/the-case-for-local-and-regional-decisions.md).
+## Two districts, one recommendation
 
 Suppose both districts in the [language course example](challenging-a-forecast.md) receive the same suggested online course. Give each the method, cost model, its own records and the ability to choose the local association. Record who declines, the cost of adapting the advice and how long it takes to observe attendance and learning. A district unable to obtain its records or pay for an alternative has little real choice.
 
 For effects on another region's water or mobility, decide the common obligation through [a shared decision](../local-regional-and-national-decisions/sharing-a-decision-between-levels.md). Guidance alone cannot guarantee it.
+
+How regions learn from each other is covered in [experimentation, learning and wider adoption](../local-regional-and-national-decisions/experimentation-learning-and-wider-adoption.md), and why some decisions suit regions in [the case for local and regional decisions](../local-regional-and-national-decisions/the-case-for-local-and-regional-decisions.md).

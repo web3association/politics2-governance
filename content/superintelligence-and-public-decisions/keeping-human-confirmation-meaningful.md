@@ -7,7 +7,7 @@ description: >-
 
 # Keeping human confirmation meaningful
 
-An officer has 45 seconds to accept a recommendation assembled from six records. Signing it makes the officer identifiable. Can they actually spot an error, reach a different judgement and stop the payment file? [Parasuraman and Riley](https://journals.sagepub.com/doi/10.1518/001872097778543886) examine both over-reliance on automation and the cost of failing to use it where it helps.
+An officer has 45 seconds to accept a recommendation assembled from six records. Signing it makes the officer identifiable. Can they actually spot an error, reach a different judgement and stop the payment file? [Parasuraman and Riley](https://journals.sagepub.com/doi/10.1518/001872097778543886) examine both over-reliance on automation, often called automation bias, and the cost of failing to use it where it helps.
 
 ## Why confirmation becomes rubber-stamping
 
@@ -43,8 +43,8 @@ Two European provisions illustrate different questions. [Article 22 of the Gener
 
 [Article 14 of Regulation (EU) 2024/1689](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14) addresses the design of high-risk systems within its scope, including enabling people to understand limitations, disregard or reverse outputs and intervene or stop operation. The [regulation](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) specifies scope and application dates. These provisions do not establish a universal requirement for an officer to approve every public decision. The practical test here is whether oversight can prevent or repair the harm in question.
 
-How confirmation fits into a system's growing authority is covered in [from advice to authorised action](from-advice-to-authorised-action.md).
-
 ## Can reviewers catch an error in time?
 
 In a rehearsal, include known mistakes among ordinary cases under the usual workload. Give reviewers source evidence, [an alternative](challenging-a-forecast.md), time and authority to refuse. Record consequential mistakes they miss. If those mistakes would reach residents before correction, narrow the delegation or keep the service advisory. Repeat with [a whole queue of disputed cases](can-people-take-back-control-in-time.md). A high success rate on an isolated test can conceal a shortage of people able to act before the deadline.
+
+How confirmation fits into a system's growing authority is covered in [from advice to authorised action](from-advice-to-authorised-action.md).

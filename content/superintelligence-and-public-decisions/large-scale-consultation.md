@@ -4,7 +4,7 @@ description: "How translation, grouping and assisted deliberation could help a c
 
 # Can everyone be heard in a large consultation?
 
-A large [public consultation](../participation/which-powers-do-affected-people-need.md) can uncover an objection nobody on a committee anticipated. To know how widely that objection is shared, ask who took part, who stayed away and what question they answered.
+With enough staff or suitable tools, every message can be read, translated and compared. That lets a community hear from far more people without telling it how many agree. A large [public consultation](../participation/which-powers-do-affected-people-need.md) can uncover an objection nobody on a committee anticipated. It is a poor guide to how widely that objection is shared, because the people who respond choose themselves. Use it to find missing options and arguments, a representative sample to estimate support and an authorised vote or body to decide.
 
 ## Let someone else frame the question
 

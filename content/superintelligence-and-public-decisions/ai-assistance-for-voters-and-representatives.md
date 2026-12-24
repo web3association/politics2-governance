@@ -41,10 +41,10 @@ Faster analysis leaves representatives with duties a report cannot discharge.
 * **Setting mandates** for agencies and superintelligence, then checking what actually happened.
 * **Noticing what the analysis misses**, such as the concerns of people who did not take part.
 
-How voters prove who they are is covered by [Identity](https://identity.politics2.org), and which decisions should go to a vote in [when should a decision go to a vote?](../voting-and-participation/when-should-a-decision-go-to-a-vote.md)
-
 ## Who actually casts the vote?
 
 Suppose a voter asks for advice on the bus. The assistant recommends the library because the voter said they rarely travel. Ask it to show the strongest case for the bus, including a family member's late shift. The voter may still prefer the library. The request to compare gives no authority to submit either choice.
 
 For a binding public ballot, start with private advice and a separate action by the voter or a named delegate. If the same service advises, records instructions and casts ballots, show how a voter can privately discover and reverse a mistake when that service fails. Without that route, keep the final action separate. A staffed register and an independent election officer can support this safeguard without adopting a new [identity system](https://identity.politics2.org).
+
+How voters prove who they are is covered by [Identity](https://identity.politics2.org), and which decisions should go to a vote in [when should a decision go to a vote?](../voting-and-participation/when-should-a-decision-go-to-a-vote.md)

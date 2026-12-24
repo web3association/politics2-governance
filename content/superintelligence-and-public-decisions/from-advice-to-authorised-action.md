@@ -28,7 +28,7 @@ What would be gained by letting a system act without waiting for a person? Compa
 
 ## What would have happened without the decision?
 
-A system recommends refusing support to 20 households that staff paid. All 20 remained housed. That observation cannot show that refusal would have been safe. Payment itself may have kept them housed. An independent review can check entitlement under the rule. Estimating the effect on homelessness requires a credible comparison with what would have happened without support.
+A system recommends refusing support to 20 households that staff paid. All 20 remained housed. That observation cannot show that refusal would have been safe. Payment itself may have kept them housed. An independent review can check entitlement under the rule. Estimating the effect on homelessness requires a counterfactual: a credible account of what would have happened without support.
 
 Where both choices are acceptable, use a staged trial with comparable offices or random assignment and record the starting population. Never withhold an entitlement to test its effect. Where the alternative outcome cannot be estimated reliably, publish that uncertainty and keep the risk with the public body.
 
@@ -47,6 +47,8 @@ After an update, testing should restart at a stage that matches the size of the 
 
 A review of old records can reproduce an error shared by the whole office. [Robodebt and the Dutch childcare benefits case](../governance-in-practice/automated-decisions-in-government.md) show why the legal basis, the evidence required and responsibility for correcting earlier cases need separate checks.
 
-Which decisions to consider at all is covered in [which public decisions superintelligence could take on](which-public-decisions-superintelligence-could-take-on.md), and how regions can try systems and share results in [national guidance, regional choice and faster learning](national-guidance-regional-choice-and-faster-learning.md).
+## When to give a system more authority
 
 Advance only for a demonstrated gain worth the additional power. Track time and cost per correct result, serious mistakes, missed entitlements, delays by group and the outcome of independent reviews. A rise in appeals may mean access improved. Investigate both complaints and a sample of unchallenged cases. If a simpler rule performs as well, use it. If [withdrawal cannot protect people in time](can-people-take-back-control-in-time.md), limit the system to advice.
+
+Which decisions to consider at all is covered in [which public decisions superintelligence could take on](which-public-decisions-superintelligence-could-take-on.md), and how regions can try systems and share results in [national guidance, regional choice and faster learning](national-guidance-regional-choice-and-faster-learning.md).

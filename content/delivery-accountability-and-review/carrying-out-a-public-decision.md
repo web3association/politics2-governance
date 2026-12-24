@@ -6,7 +6,7 @@ description: >-
 
 # Carrying out a public decision
 
-A council approves an evening bus but the operator has received no order and the regional authority expects the town to pay. Before announcing the service, name the office responsible, the funding, the deadline and which decisions remain open.
+A council approves an evening bus but the operator has received no order and the regional authority expects the town to pay. Everybody agreed and nobody has a duty to act. A decision is ready to announce once one office is responsible for it, the money is available, a deadline is set and residents know what happens if it is missed.
 
 ## What every decision should name
 
@@ -38,7 +38,7 @@ Agree a response to non-delivery before committing the money. It should cover im
 
 ## Delivery by contractors and automated services
 
-Retain public responsibility for the service. Require access to records, authority to pause unsafe instructions and a way to [take back the work](../superintelligence-and-public-decisions/can-people-take-back-control-in-time.md). State who can vary the specification and how an affected person can challenge a change.
+The public body stays responsible to residents even when a contractor or an automated service does the work, because residents have no contract to enforce. It needs access to records, authority to pause unsafe instructions and a way to [take back the work](../superintelligence-and-public-decisions/can-people-take-back-control-in-time.md). State who can vary the specification and how an affected person can challenge a change.
 
 Suppose every journey ran exactly on time. If workers were still on shift, penalising the operator for compliance would hide the council's mistake. Give them a way to [reopen the service standard](what-if-the-rule-worked-exactly-as-written.md).
 

@@ -36,6 +36,8 @@ Suppose only the three towns with spare drivers adopt a successful night route. 
 
 Superintelligence could identify comparable districts or draft several options quickly. Publish the matching criteria, include places that abandoned the change and check whether results survive a different comparison. A faster report cannot reveal next year's staff retention today.
 
+Compare [the same programme in two districts](../superintelligence-and-public-decisions/challenging-a-forecast.md). Publish how quickly each drafted its rule and how long it took to observe retention and effects on neighbours. A common service can spread an error as quickly as an improvement.
+
 ## Limits
 
 * **Protections still apply.** An experiment should never remove a universal protection from the people taking part.
@@ -44,5 +46,3 @@ Superintelligence could identify comparable districts or draft several options q
 * **People should know.** Residents should be told when a policy is being tested and how the results will be used.
 
 How far the evidence supports local experimentation is assessed in [what the evidence establishes and what remains uncertain](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md).
-
-Compare [the same programme in two districts](../superintelligence-and-public-decisions/challenging-a-forecast.md). Publish how quickly each drafted its rule and how long it took to observe retention and effects on neighbours. A common service can spread an error as quickly as an improvement.
