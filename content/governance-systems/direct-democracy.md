@@ -29,7 +29,7 @@ In a direct decision, eligible people choose a policy themselves. An initiative 
 
 * **Complex trade-offs.** A yes or no vote cannot weigh many competing priorities at once, as a budget must.
 * **Low or uneven turnout.** When few vote, an organised minority can decide.
-* **Campaign money and misleading claims.** Voters often rely on short campaign messages.
+* **Campaign money and misinformation.** Voters often rely on short campaign messages, and a false claim published in the last days can go unanswered. Publish who paid for each campaign and give an independent body a set time to correct claims about what the proposal does.
 * **Minority rights.** A majority can vote to restrict a minority unless universal protections limit what can be put to a vote.
 * **Rules that are hard to undo.** Approving a permanent tax limit can constrain later voters who want a new service. Put the amendment procedure beside the original proposal. [California's Legislative Analyst](https://lao.ca.gov/reports/2012/tax/property-tax-primer-112912.pdf#page=34) explains how Proposition 13, adopted in 1978, limited property taxation.
 * **Competition for attention.** [How often and when people vote](../voting-and-participation/how-much-attention-can-people-give.md) can affect who takes part.
@@ -39,7 +39,7 @@ In a direct decision, eligible people choose a policy themselves. An initiative 
 * **Signature thresholds** high enough to filter out frivolous proposals but low enough for ordinary residents to reach. See [representation and participation](../the-decision-catalogue/representation-and-participation.md).
 * **Checks on wording** by an independent body, so that the question is clear and fair.
 * **Counter-proposals.** [Swiss voters](../governance-in-practice/direct-democracy-in-switzerland.md) can compare an initiative with a direct alternative from the authorities.
-* **Independent preparation.** Let a citizens' panel test the claims for and against a measure. Show each side the objections and publish the reply before votes are cast.
+* **Independent preparation.** Let a citizens' panel test the claims for and against a measure. [Five decisions put to the test](../worked-examples/five-decisions-put-to-the-test.md) compares this with a council trial and a binding vote. Show each side the objections and publish the reply before votes are cast.
 * **Sensible rules on turnout and majorities.** See [referendums, thresholds and quorums](../voting-and-participation/referendums-thresholds-and-quorums.md).
 
 ## Would the council do as well?

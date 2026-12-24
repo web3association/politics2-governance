@@ -6,7 +6,7 @@ description: >-
 
 # Citizens' assemblies and sortition
 
-A citizens' assembly is a group of residents chosen at random to examine a question in depth and reach a view. Selection by lot, known as sortition, was used for most public offices in ancient Athens. It has returned in recent decades as a way to bring careful, representative deliberation into modern democracy.
+A citizens' assembly is a group of residents chosen at random to examine a question in depth and reach a view. Selection by lot, known as sortition, was used for most public offices in ancient Athens. It has returned in recent decades as part of deliberative democracy, the view that public decisions gain authority when people have reasoned about them together.
 
 ## How an assembly works
 

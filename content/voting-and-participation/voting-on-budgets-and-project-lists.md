@@ -33,7 +33,7 @@ Dividing by the number of supporters works here because each project's supporter
 
 ## What if the quote rises by £1,000?
 
-Now the bus costs £251,000, or £1,004 per supporter. After the first two purchases neither group can afford its remaining project. The town still has £270,000. **The rule for finishing the count can now decide the result.**
+Now the bus costs £251,000, or £1,004 per supporter. After the first two purchases neither group can afford its remaining project. The town still has £270,000. **The rule for finishing the count, known as the completion rule, can now decide the result.**
 
 | Rule agreed before the vote | Final selection | Money left |
 | --- | --- | --- |

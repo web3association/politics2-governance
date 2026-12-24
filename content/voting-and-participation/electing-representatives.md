@@ -24,7 +24,7 @@ A local representative for every district and a seat for every sizeable politica
 
 ## How they compare
 
-* **One member per district** gives everyone a named representative. Independent boundary review matters because moving a few streets can change several seats without changing a single preference.
+* **One member per district** gives everyone a named representative. Moving a few streets can change several seats without changing a single preference, and drawing boundaries to favour a party is known as gerrymandering. Independent boundary review matters for that reason.
 * **A party list** makes it easy to support a programme. Closed lists give [candidate selectors](../governance-systems/who-chooses-the-candidates.md) considerable power. Open lists can widen choice while encouraging competition for attention within a party.
 * **The single transferable vote** lets voters cross party lines and choose among local candidates. Publish the quota, how surplus votes transfer and when a ballot stops counting. A small number of seats per district still leaves a substantial threshold for winning one.
 * **A mixed system** can preserve a local member and correct the overall party balance. In [New Zealand](https://elections.nz/democracy-in-nz/what-is-new-zealands-system-of-government/what-is-mmp), the party vote largely determines the distribution of seats among qualifying parties. Allow for thresholds and a party winning more local seats than its proportional allocation. A parallel system that simply adds list seats independently can leave much of the distortion intact.

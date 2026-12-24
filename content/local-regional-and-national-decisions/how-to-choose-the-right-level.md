@@ -4,7 +4,7 @@ description: "Five tests for keeping decisions local, sharing a task with neighb
 
 # How to choose the right level
 
-Start with those most directly affected. Give them the decision where they can act, pay for it and protect others. Move the part they cannot resolve together to a wider body. Compare the [European Charter of Local Self-Government, Article 4](https://rm.coe.int/european-charter-for-local-self-government-english-version-pdf-a6-59-p/16807198a3#page=14), which weighs proximity alongside the task, efficiency and economy.
+Start with those most directly affected. Give them the decision where they can act, pay for it and protect others. Move the part they cannot resolve together to a wider body. This presumption in favour of the closest level that can do the job is often called subsidiarity. Compare the [European Charter of Local Self-Government, Article 4](https://rm.coe.int/european-charter-for-local-self-government-english-version-pdf-a6-59-p/16807198a3#page=14), which weighs proximity alongside the task, efficiency and economy.
 
 ## Five tests
 
@@ -45,8 +45,6 @@ Settle the basic powers and the procedure for changing them before a particular 
 * **Leaving a decision local when its costs fall on neighbours.** A town that approves a polluting plant upstream of another town should not decide alone.
 * **Never reviewing the placement.** [Shared analysis](../superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning.md) may put a local choice within reach. A district still needs power to act, money and an independent way to check advice.
 
-The advantages behind each direction are set out in [the case for local and regional decisions](the-case-for-local-and-regional-decisions.md) and [the case for national decisions](the-case-for-national-decisions.md).
-
 Cheap analysis can let a small district compare its own options. Shared rivers, transport and services used across boundaries still need wider agreement. Before pooling administration, test whether a member can [leave with usable records](../superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning.md).
 
 ## Can a very small community govern without its own administration?
@@ -60,3 +58,5 @@ Ask who can take a decision that costs the common office money. If the contract 
 A village may have just one person able to review a complaint and that person's family may be involved. Arrange an outside reviewer before the first dispute, give residents a private way to reach them and fund the remedy. Share that function while keeping the timetable local. Recheck after an election, the loss of a volunteer and a year in which the village cannot finance the agreed minimum.
 
 If the villages cannot agree on the driver, try a common timetable for that run, a competitive bid for an extra shift and a transfer from the village gaining most. Set a fallback before either village relies on the service. If the only driver leaves, the right to choose a timetable is worth little without a [funded minimum and a replacement plan](../governing-public-revenue-and-spending/sharing-revenue-between-communities.md).
+
+The advantages behind each direction are set out in [the case for local and regional decisions](the-case-for-local-and-regional-decisions.md) and [the case for national decisions](the-case-for-national-decisions.md).

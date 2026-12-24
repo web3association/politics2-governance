@@ -37,4 +37,4 @@ Where the town breached a duty, arrange the remedy owed, identify everyone affec
 
 Check anonymised shift patterns against actual departures and onward journeys, then ask a sample of workers, including people who stopped taking late shifts. Publish how many shifts had a usable journey before and after the change, who still lacks one and what it cost. Avoid publishing a rare shift that identifies the person who complained.
 
-A second complaint may reveal a second problem. Give the worker the new timetable, the reason for the decision and a route [past the original reviewer](who-checks-the-watchdogs.md). Close the service failure only once someone has checked what happened.
+A second complaint may reveal a second problem. Give the worker the new timetable, the reason for the decision and a route [past the original reviewer](who-checks-the-watchdogs.md). Close the service failure only once someone has checked what happened. The same questions can show [whether public decisions are improving people's lives](../understanding-public-decisions/what-would-better-government-look-like.md) more widely.

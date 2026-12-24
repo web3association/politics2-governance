@@ -29,7 +29,7 @@ The [Bank of England's discussion of the 2025 remit](https://www.bankofengland.c
 * **Specialist knowledge** is needed and is hard for a general assembly to hold.
 * **Fairness demands distance.** Representatives should not draw their own constituency boundaries or run their own elections.
 
-Delegation does not suit value choices. When an agency's decisions start to settle who wins and who loses in ways its mandate did not foresee, the question should return to elected bodies.
+Delegation does not suit value choices. Extending it to them would move towards technocracy, in which specialists choose the goals as well as the means. When an agency's decisions start to settle who wins and who loses in ways its mandate did not foresee, the question should return to elected bodies.
 
 ## Keeping experts accountable
 
