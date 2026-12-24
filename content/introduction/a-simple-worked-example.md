@@ -51,6 +51,17 @@ The bus leaves at 9pm exactly. The cleaner needs ten minutes to walk from the wa
 
 The officer carries her original request forward. The council compares moving the departure to 9.15pm with a connecting shuttle. It hears from passengers who would miss a train if the bus moved. Suppose a roster change protects that connection and costs another £8,000 this year. The council authorises the change in public, leaving £12,000. It asks workers whether the new time works, including on nights when a handover runs late.
 
+## The decisions in summary
+
+| Part of the decision | Band | Who decides | How to challenge it |
+| --- | --- | --- | --- |
+| Which projects reach the shortlist | 4 to 5 | The town's transport team, under published conditions | An independent reviewer before the shortlist closes |
+| Which projects to fund | 2 | Voters, within the sum the council authorises | Question an estimate before the vote or propose a change in the next budget |
+| The minimum service everyone receives | 2 to 3 | The region | Ask regional representatives to change the standard |
+| The timetable within that service | 4 | Regional planners, who can compare a version prepared using superintelligence | Ask for a correction to a stop, connection or driver's hours |
+| The payment to the operator | 5 | The contract manager, applying the contract | Ask an auditor to check the journeys claimed |
+| Moving the departure to 9.15pm | 2 | The council, in public | Ask the council to reopen the promise |
+
 ## After the election
 
 New councillors want the park repaired. The contract still runs to the end of the year. The [new administration](../governance-systems/how-can-a-government-be-replaced.md) needs the signed terms, the revised timetable and unresolved complaints. Renewing the bus and library at their original prices and maintaining the lights would take £412,000 next year. The revised service needs a fresh quote.

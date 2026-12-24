@@ -1,35 +1,35 @@
 ---
-description: "How a missed bus leads to questions about whose needs count, who can decide and what happens if the decision fails."
+description: "The reasoning in ten steps, from a missed bus to the authority people should keep when superintelligence does the analysis."
 ---
 
 # The argument in brief
 
-A hospital cleaner finishes work after the last bus. She can see a problem that never appears in the operator's figures. The timetable is reliable and nobody is waiting for a service that does not exist. Who has a reason to find out about her journey and the power to change it?
+A hospital cleaner finishes work after the last bus. The timetable is reliable and nobody is waiting for a service that does not exist, so her problem never appears in the operator's figures. The argument starts from decisions like this one and asks what each needs in order to be made well.
 
 ## From a problem to a decision
 
-1. **Ask what needs a common decision.** Changing a shift might cost less than running a bus. A hospital shuttle might leave carers and restaurant workers stranded. Compare [what each option leaves undone](../understanding-public-decisions/when-do-we-need-a-collective-decision.md) before committing public money.
-2. **Find the people affected.** The worker may live outside the town, the driver may serve another village and the library may lose funding. Hear all three claims. Justify [who can vote or stand and how much each ballot counts](../voting-and-participation/who-votes-and-with-what-weight.md) separately. Give adult citizens equal rights in ordinary elections and ask how settled non-citizens can hold decision-makers to account.
-3. **Make room for a missing option.** An invitation to a meeting during the shift is of little use. Someone must hear the problem, consider another timetable, explain a rejection and allow [a challenge before the shortlist closes](../participation/what-if-nobody-will-consider-my-proposal.md).
-4. **Split the choice.** A shared driver calls for a joint schedule. Villages with separate vehicles can still choose different hours and [use the same planning office](../local-regional-and-national-decisions/how-to-choose-the-right-level.md). Two communities can share a school bus while each retains control of its teaching. [Transferring that protected power](../participation/when-should-a-minority-have-a-separate-say.md#who-can-transfer-control-of-the-schools) needs the consent of the people giving it up.
-5. **Ask what information would settle it.** A forecast can estimate use. Even perfect knowledge of passenger numbers cannot decide how much access to a late journey matters compared with library hours. State the [trade-off](../understanding-public-decisions/separating-the-value-choice-from-the-evidence.md) and let people dispute the evidence.
-6. **Choose who can act.** Give an elected council the chance to bargain over the whole budget. Where it repeatedly overlooks a group, compare a guaranteed hearing, a panel chosen by lot and a [direct decision on a costed alternative](../governance-systems/governance-systems-compared.md).
-7. **Count time as a cost.** Someone who wants a say on the bus need not study every tender. Advice, representation and a [revocable delegation](../voting-and-participation/flexible-delegation.md) save different kinds of work. Find out which lets the worker express her preference in the time she has.
-8. **Agree how a choice becomes a result.** The same ballots can fund a bus or repair a park. Publish [which rule selects the projects](../voting-and-participation/voting-on-budgets-and-project-lists.md), whose estimate decides what fits and how to question it before voting.
-9. **Limit the authority that follows.** A power to draw up a timetable need not include power to cancel a service. A contractor, an agency or superintelligence should act only within [limits people can enforce](../superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md). Name someone who can intervene before the last useful moment.
-10. **Check who gets home.** A punctual bus could still leave before the worker reaches the stop. Someone must answer for the result, correct mistakes across similar cases and [reconsider the promise itself](../delivery-accountability-and-review/what-if-the-rule-worked-exactly-as-written.md). Test that responsibility again after [a change of government](../governance-systems/how-can-a-government-be-replaced.md).
+1. **Some problems need a common decision and others do not.** Changing a shift might cost less than running a bus, while a hospital shuttle could leave carers and restaurant workers stranded. The case for public authority rests on [what the alternatives leave undone](../understanding-public-decisions/when-do-we-need-a-collective-decision.md).
+2. **Being affected gives people claims of different kinds.** The cleaner may live outside the town, the driver may serve another village and the library may lose funding. All three have a claim to be heard. [Who can vote or stand, and how much each ballot counts](../voting-and-participation/who-votes-and-with-what-weight.md), needs a further reason.
+3. **A say means little if the right option never reaches the ballot.** An invitation to a meeting during her shift is of little use to the cleaner. Someone must hear the problem, cost another timetable, explain a rejection and allow [a challenge before the shortlist closes](../participation/what-if-nobody-will-consider-my-proposal.md).
+4. **What would settle a question varies.** A forecast can estimate how many people will use the bus. Even perfect knowledge of passenger numbers cannot say how much a late journey matters compared with library hours. Keeping [the value choice and the evidence apart](../understanding-public-decisions/separating-the-value-choice-from-the-evidence.md) lets people dispute each on its own terms.
+5. **Agreed rules can turn repeated arguments into calculations.** Once a contract says what a completed journey is worth, the monthly payment is arithmetic. The argument moves to writing the rule and checking what goes into it, where [fewer people may be watching](../evidence-and-open-questions/does-standardisation-reduce-discretion-or-move-it.md). A rule earns its place when it improves on a reasoned hearing and people can challenge its inputs.
+6. **The people who live with a decision have the strongest claim to make it.** Villages with separate vehicles can choose different hours. A shared driver calls for a joint schedule, which [leaves everything else with each village](../local-regional-and-national-decisions/how-to-choose-the-right-level.md). A people that runs its own schools should lose that power [only with its consent](../participation/self-government-within-a-wider-majority.md).
+7. **People who cannot easily leave need equal power over those who govern them.** Few people choose the political community they are born into, and leaving can cost them a home, family support or work. That supports [equal votes in ordinary elections](../voting-and-participation/who-votes-and-with-what-weight.md#equal-votes-and-their-alternatives) and a [way to replace a government](../governance-systems/how-can-a-government-be-replaced.md) that wants to stay.
+8. **No single institution or voting method suits every decision.** An elected council can bargain over the whole budget yet repeatedly overlook one group. A direct vote settles a clear choice and takes time a shift worker may not have. [The same rankings](../voting-and-participation/voting-methods-compared.md) can produce three different winners and [the same budget ballots](../voting-and-participation/voting-on-budgets-and-project-lists.md) can fund a bus or repair a park, depending on the count. [Each institution](../governance-systems/governance-systems-compared.md) has to do something a simpler arrangement cannot, and advice, representation and [revocable delegation](../voting-and-participation/flexible-delegation.md) each save people a different kind of work.
+9. **A decision matters only if it is carried out, and some will be wrong.** A punctual bus can still leave before the worker reaches the stop. Someone must answer for the result, correct mistakes across similar cases and [reconsider the promise itself](../delivery-accountability-and-review/what-if-the-rule-worked-exactly-as-written.md).
+10. **Superintelligence changes who can do the analysis. People keep the authority to choose.** It could compare every timetable for a village that has no planner, which strengthens the case for local decisions. It could also let a few people govern [without needing anyone else's cooperation](../governance-systems/how-can-a-government-be-replaced.md#what-changes-when-fewer-people-carry-out-orders). It should act only within [limits people can enforce](../superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md) and [withdraw in time](../superintelligence-and-public-decisions/can-people-take-back-control-in-time.md).
 
 ## Five bands from value choice to calculation
 
 The same proposal contains several questions. The bands describe what would settle each one.
 
-| Band | In the bus decision |
-| --- | --- |
-| 1. Value choice | How much should we value access for people with few alternatives? |
-| 2. Preference informed by evidence | Given the prices and likely benefits, do we prefer the bus or the park? |
-| 3. Mixed judgement | How much reliability can we promise when costs and demand are uncertain? |
-| 4. Evidence under agreed goals | Which timetable meets the standard at least cost? |
-| 5. Applying a rule | What does the contract pay for the journeys verified this month? |
+| Band | What would settle it | In the bus decision |
+| --- | --- | --- |
+| 1. Value choice | Collective preference | How much should we value access for people with few alternatives? |
+| 2. Preference informed by evidence | Preference, once costs and effects are known | Given the prices and likely benefits, do we prefer the bus or the park? |
+| 3. Mixed judgement | Values and uncertain evidence together | How much reliability can we promise when costs and demand are uncertain? |
+| 4. Evidence under agreed goals | Expert analysis within a mandate | Which timetable meets the standard at least cost? |
+| 5. Applying a rule | A published rule and accepted inputs | What does the contract pay for the journeys verified this month? |
 
 A decision can move between bands when an assumption changes. An invoice calculation becomes a dispute about facts if the operator and passengers disagree over a cancellation. The [decision catalogue](../the-decision-catalogue/the-decision-catalogue-at-a-glance.md) explains these judgements for 84 tasks. It leaves authority, stakes and the right of appeal to be justified separately.
 
