@@ -7,7 +7,7 @@ description: >-
 
 # How agreed rules narrow future decisions
 
-Each time a community adopts a lasting rule, it replaces many future arguments with one. This is how most of the work of government becomes routine, and why the quality of a few foundational choices matters so much.
+An agreed rule can settle a recurring question. It works only while people agree what the rule means, who has power to apply it and which facts count.
 
 ## Three layers of a rule
 
@@ -17,7 +17,7 @@ Each time a community adopts a lasting rule, it replaces many future arguments w
 | Setting parameters     | Choosing the numbers within it, such as a rate, a threshold or a target               | 2–5, depending on whether a formula sets them | Regularly         |
 | Administering          | Applying the rule and its parameters to individual cases                              | 4–5                                           | Continuously      |
 
-Three examples show the layers at work:
+Consider how the same three layers appear in a charge, a grant and a service guarantee.
 
 * **A land charge.** Adopting it means choosing to tax land values. Setting parameters means choosing the revenue target and the formula for the rate. Administering it means valuing sites and sending bills.
 * **A school funding formula.** Adopting it means agreeing to fund schools per pupil with extra weight for need. Setting parameters means choosing the weights. Administering it means counting pupils and paying schools.
@@ -26,8 +26,8 @@ Three examples show the layers at work:
 ## Why lasting rules help
 
 * **Predictability.** People and businesses can plan around rules they know will hold.
-* **Equal treatment.** Everyone in the same position is treated the same way.
-* **Less lobbying.** Fewer occasions arise to argue for special treatment.
+* **Comparable treatment.** A published rule gives people a basis for challenging differences between like cases.
+* **Fewer individual bargains.** Interests can still organise around exceptions or a change to the formula.
 * **Attention for real choices.** Time saved on recurring arguments can go to the value choices that remain.
 * **Room for automation.** A published rule with accepted inputs can be applied by a machine, with a human route of appeal.
 
@@ -39,7 +39,7 @@ Three examples show the layers at work:
 
 ## Deciding when to reopen a rule
 
-A settled rule should be neither reopened every year nor left untouched forever. Five tools help:
+Reopening a rule every year costs time and makes planning harder. Leaving it untouched can preserve an injustice. Choose a way to revisit it that fits the risk.
 
 1. **Trials before adoption.** A region or town can test a rule first, so the decision to adopt it rests on observed results.
 2. **Sunset clauses.** The rule lapses on a set date unless it is renewed, which forces a review.
@@ -49,6 +49,6 @@ A settled rule should be neither reopened every year nor left untouched forever.
 
 ## Exceptions without erosion
 
-Hardship cases are real, but exceptions granted case by case can hollow a rule out. Exceptions work better when their criteria are published, every exception granted is recorded and the total is reported each year. A growing list of exceptions is itself a sign that the rule needs review.
+Give a named officer a narrow power to prevent hardship with written reasons, a limit and independent review. Publish anonymised totals and who could not get help. Repeated exceptions for the same reason suggest a problem with the rule. Repeated refusals may mean the same thing. The [last bus can meet its standard](../delivery-accountability-and-review/what-if-the-rule-worked-exactly-as-written.md) and still leave workers stranded.
 
 For how this applies to public revenue, see [which revenue decisions remain open](../governing-public-revenue-and-spending/which-revenue-decisions-remain-open.md).

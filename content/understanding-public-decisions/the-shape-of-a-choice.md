@@ -7,7 +7,7 @@ description: >-
 
 # The shape of a choice
 
-The shape of a choice is the form of the options on offer: one proposal to accept or reject, a list to pick from, a number to set or a set of projects to fund. Whatever the subject, the shape limits which ballots and counting methods can work.
+A question about a bus might ask residents to approve one route, rank several routes, set a fare or fit a service into a complete budget. The shape describes the options open to the person deciding.
 
 ## Five shapes
 
@@ -19,7 +19,7 @@ The shape of a choice is the form of the options on offer: one proposal to accep
 | A number          | A value on a continuous scale          | A tax rate or a speed limit                      | A choice between a few published values, or setting within an agreed range |
 | A costed set      | Projects that must fit within a budget | A participatory budget                           | Counting that takes cost into account, such as the method of equal shares  |
 
-The methods are compared in [voting methods compared](../voting-and-participation/voting-methods-compared.md).
+The methods are compared in [voting methods compared](../voting-and-participation/voting-methods-compared.md). An open negotiation may produce a new option before any of these choices is ready. A [monitoring report](what-a-decision-does.md) can inform a vote without itself having a ballot shape.
 
 ## Shape and form are different things
 
@@ -27,7 +27,7 @@ The shape describes the options. [What a decision does](what-a-decision-does.md)
 
 ## Framing changes the shape
 
-Many disputes are really about how a question is framed:
+Consider three ways that the people drafting a question can narrow the options.
 
 * **A number can become a choice between options.** Voters cannot easily write in a tax rate, but they can choose between three published rates with their costs and effects.
 * **A many-option question can become a series of yes-or-no votes.** This is simple but lets whoever orders the votes steer the result, because rejected options may never return.
@@ -37,11 +37,11 @@ Whoever frames the question shapes the answer, which is why agenda rights need r
 
 ## Shape and scale
 
-The number of people deciding interacts with the shape:
+At a larger scale the work of reading, combining and checking choices can change which ballot is practical.
 
 * **Yes-or-no and approval ballots scale well.** Each location can count its own totals, and the totals simply add up.
-* **Numbers are hard for large electorates.** A ballot can offer a few published values, or voters can choose representatives who set the number within an agreed range.
-* **Costed sets need ballots that show costs.** Voters must see what each project costs and what the budget is, or the result will not be affordable.
+* **Numbers need a stated rule.** Offering a few values can exclude a compromise. Taking the [median of proposed figures](../voting-and-participation/matching-the-voting-method-to-the-decision-and-its-scale.md) works best under particular assumptions about preferences.
+* **Costed sets need a spending limit.** Show each price and make the counting rule respect the total. If two projects share a driver, check that both can run even when both fit the budget.
 * **Ranked ballots grow harder as options multiply.** Ranking three familiar options is easy, but ranking fifteen is not.
 
 [Matching the voting method to the decision and its scale](../voting-and-participation/matching-the-voting-method-to-the-decision-and-its-scale.md) brings shape, band and scale together.

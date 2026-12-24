@@ -6,7 +6,7 @@ description: >-
 
 # Public spending and services
 
-Once revenue rules are settled, spending is where most of the remaining preference choices lie: how much to provide, what to prioritise and who is entitled to what. Within those choices sit evidence-led decisions about how to deliver services and rule-based decisions about individual eligibility.
+Choosing how much to provide and who should receive it involves trade-offs. Once these are agreed, planners can compare ways to deliver the service and officers can apply eligibility rules to individual claims.
 
 ## Decisions
 
@@ -25,6 +25,10 @@ Once revenue rules are settled, spending is where most of the remaining preferen
 * Priorities between services stay value choices, but evidence of what each option achieves can narrow the range people need to consider.
 * An entitlement moves to band 5 for individuals once its criteria are precise. The criteria themselves remain open to revision.
 * Agreed funding formulas can turn recurring allocations into calculations, as with funding per pupil or per patient. See [how agreed rules narrow future decisions](../understanding-public-decisions/how-agreed-rules-narrow-future-decisions.md).
+
+## When the minimum is disputed
+
+Ask whether residents are allocating spare funds or asking for an existing entitlement. An officer can check an award. A council may need to [revise a standard](../delivery-accountability-and-review/what-if-the-rule-worked-exactly-as-written.md) that excludes a whole shift. For a new service, require [a second-year estimate](../governing-public-revenue-and-spending/one-year-in-the-town-budget.md) before allowing a one-year vote to settle a long commitment.
 
 ## Related pages
 

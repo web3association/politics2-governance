@@ -1,26 +1,28 @@
 ---
-description: >-
-  Optional, standard feedback that voters can give before a vote or with their
-  ballot, kept apart from the ballot, and how it combines with approval voting
-  to shortlist proposals.
+description: "How optional feedback, confidence levels and a way to reject every option can add to a ballot, and what the totals cannot tell us."
 ---
 
 # Expressive voting for public decisions
 
-A ballot records what each voter chose but not why. Expressive voting gives voters an optional way to say more: why they supported or opposed an option, what would change their mind and whether the options on offer were good enough. It was first designed in the Web3 Treasuries [governance analysis](https://governance.web3treasuries.org), and it can accompany any voting method, from a yes-or-no referendum to approval voting, a Condorcet method or a two-round runoff. Its purpose is to improve the decision in hand, and the ones that follow, by making the reasons behind votes readily available.
+A town approves a proposal by 60 votes to 40. On a separate form, 30 people say it is too expensive. Did the cost explain the opposition?
+
+All 30 could have voted against it. All 30 could have voted for it while wishing it cost less. Both groups might have preferred a cheaper version, or opposed the cuts needed to make it cheaper. The totals are compatible with each account.
+
+Expressive voting gives voters an optional way to say more than the ballot allows: why they supported or opposed an option, what would change their mind and whether the options were good enough. It can accompany a referendum, a runoff or any other method. Its value lies in improving the next version of a proposal. Here the objection suggests an alternative. Show what the lower price would remove, then ask people to compare the two versions.
 
 ## Optional and kept apart from the ballot
 
-* **Optional.** No one has to give feedback, so voting takes no longer for those who do not want to. Those who want to say more can.
-* **Separate from the ballot.** The ballot is cast and counted as usual. Feedback is recorded separately and is never attached to a particular ballot.
-* **Open only to eligible voters.** The system checks that the person giving feedback is entitled to vote on the decision, and can limit each person to one set of feedback at each stage, without recording who gave which feedback. How people can prove they are eligible without revealing who they are is covered by [Identity](https://identity.politics2.org).
-* **No proof of what was said.** Voters can be given no way to prove which feedback they gave. This is a design choice: it leaves a vote buyer or employer nothing to demand as evidence.
+* Let people vote without answering any further questions. Explain who can give feedback. If the invitation is open to all users, report that separately from a survey of eligible voters.
+* Keep feedback and votes separate, including when checking eligibility and storing times of receipt. Never require or issue proof of a choice. Someone watching a remote voter can still see what they do.
+* Publish the number invited and the number who replied. Multiple labels can come from the same person. People who respond voluntarily may care more, know more or have more time than the rest.
 
 ## Standard feedback labels
 
-Feedback works best as a short, fixed set of labels that everyone uses, with voters choosing one or several for each option. For example:
+A short, standard set of labels takes seconds to use and lets people compare one vote with the next. Because many voters choose the same labels, a label is also harder to trace to one person than a written comment. Using the same core set each time means voters learn it once. A particular decision can add a few of its own, and the set should be reviewed as the reasons that matter change.
 
-| Label                   | What it tells the proposer                                       |
+Treat each label as a possible interpretation. Leave a separate route for a reason the list omits.
+
+| Label | What to investigate |
 | ----------------------- | ---------------------------------------------------------------- |
 | Too expensive           | The cost outweighs the benefit, or the money is needed elsewhere |
 | Not enough information  | Voters could not judge the option from what was published        |
@@ -30,53 +32,42 @@ Feedback works best as a short, fixed set of labels that everyone uses, with vot
 | Good value              | The benefit justifies the cost                                   |
 | Clear and well prepared | The option was easy to understand and judge                      |
 
-Shared labels have three advantages:
-
-* **Quick to give.** Choosing a label takes seconds.
-* **Easy to add up.** Totals show at a glance why an option gained or lost support.
-* **Hard to single out.** Because many voters choose the same labels, one voter's feedback cannot be picked out from everyone else's.
-
-The same core set should be used for every vote, so that voters learn it once and giving feedback becomes routine. A few labels can be added for a particular decision where needed.
-
-Nothing about the set is permanent. As circumstances change, so do the reasons that matter. If the cost of producing things fell sharply, for example, cost could become a minor factor in many decisions, and labels about where infrastructure should go or how it should work would tell proposers more than "too expensive". The set can be reviewed from time to time, but the aim stays the same: a short, standard set of labels that fits the decision being made.
+Test the wording with people who favour different options. "Too expensive" might refer to the total budget, the fare or the cost to one neighbourhood. If the distinction changes the response, ask a more specific question next time. Compare the cost of gathering these answers with a small sample of interviews that can explore why people object.
 
 ## Before the vote and at the vote
 
 | Stage             | When                            | What voters can give                                                          | What it is for                                                                                                                      |
 | ----------------- | ------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | Temperature check | Weeks or months before the vote | Labels, a provisional view of each option and, if they wish, written comments | Gives proposers, representatives or officials time to improve the information, costs or design before the decision is put to a vote |
-| The vote          | With the ballot                 | Labels for each option                                                        | Explains the result and guides the next decision on the same subject                                                                |
+| The vote          | With the ballot                 | Labels for each option                                                        | Suggests questions to test before the next decision                                                                |
 
-The temperature check is optional but useful. Proposers should publish the totals as they come in and say what they changed in response, and why, so that people can see their feedback was read. Written comments suit this earlier stage, where there is time to read and summarise them. At the vote itself labels are usually enough, and they are easier to keep anonymous.
+Collect early views while changes are still possible. Give the same information to all sides and publish the response at an agreed time. A running total may encourage coordination or deter people with a less popular view. During a binding vote freeze the options and keep feedback from influencing an unfinished count.
 
 ## Expressive approval voting
 
-Approval voting asks voters to mark every option they find acceptable, and the option with the most approvals wins. Expressive approval voting combines it with feedback labels and two further optional additions. Unlike feedback, these sit on the ballot itself.
+Approval asks which options people accept, and the option with the most approvals wins. It can narrow a long list, especially if the shortlist also reserves room for a distinct minority alternative. Expressive approval voting combines it with feedback labels and two optional additions. Unlike the labels, these sit on the ballot itself.
 
-| Addition             | What the voter can do                                                   | Effect on the result                                                                 | Cost                                      |
-| -------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ----------------------------------------- |
-| Confidence levels    | Mark an approval as "strongly approve", "approve" or "somewhat approve" | None, except to break ties                                                           | More effort, and more distinctive ballots |
-| Decision disapproval | Reject the whole set of options                                         | If enough voters choose it, the decision is abandoned or reopened with new proposals | Needs a threshold agreed in advance       |
+| Addition | What the voter can do | Effect on the result | Cost |
+| --- | --- | --- | --- |
+| Confidence levels | Mark an approval as "strongly approve", "approve" or "somewhat approve" | None, except to break a tie | More effort and more distinctive ballots |
+| Decision disapproval | Reject the whole set of options | If enough voters choose it, the decision is abandoned or reopened | A threshold, a limit on repeated rounds and a fallback have to be agreed in advance |
 
-Feedback labels can also show which options a voter objects to, and why. Objections have no effect on the result for a reason: if they counted against options, organised groups could vote down every rival. Keeping them as feedback preserves the information without the incentive.
+* **Confidence levels** need careful wording. Someone can be confident an option will work and still dislike it, so ask about support and not about the forecast. Limiting the marks to ties keeps most of the count simple. It also gives voters a reason to mark "strongly" whenever a tie looks possible. If the marks changed every score, that incentive would apply to every ballot.
+* **Decision disapproval** separates rejection from indifference or confusion, which a blank ballot cannot do. Specify whether it reopens nominations, triggers a new proposal or keeps the present arrangement. A single yes-or-no question does not need it, because voting no already rejects the proposal.
 
-A decision disapproval works with ranked ballots too. With a single yes-or-no question it is not needed, because voting no already sends the proposal back.
+## Why objections do not lower an option's score
+
+If an objection counted against an option, an organised group could object to every rival and leave its own proposal ahead. Keeping objections as feedback preserves the information without rewarding that tactic. The price is that a widely disliked option can still win on approvals. A decision disapproval or a final vote between two finalists gives those opponents a direct way to stop it.
 
 ## Where each part earns its place
 
-* **Feedback labels** help wherever proposals will be revised or similar decisions recur, such as a yearly project list or a rule reviewed every few years, and in a temperature check before any significant vote.
-* **Confidence levels** help when many options are close and ties are likely, or when proposers need to know how firm their support is. In large public votes, where ties are rare, they add little.
-* **Decision disapproval** helps whenever the options were drafted by a few people and may all be poor. It is a protection against control of the agenda. See [agendas, proposals and amendments](../governance-systems/agendas-proposals-and-amendments.md).
+* **Feedback labels** help when a proposal will be revised or a similar decision will recur, such as a yearly project list. They add least to a single final vote.
+* **Confidence levels** help a small electorate choosing from many close options. In a large public vote ties are rare and the extra marks change little.
+* **Decision disapproval** helps when a few people drafted every option. It gives voters some protection against [control of the agenda](../governance-systems/agendas-proposals-and-amendments.md).
+* **The whole combination** suits shortlisting a large pool of proposals where broad acceptability matters more than intense support. For a budget, approvals alone can let one group choose every project. Compare the [packages each count buys](voting-on-budgets-and-project-lists.md), because adding reasons for the votes leaves the allocation rule unchanged.
+
+The sources gathered here include no public vote that tested the combination. [What would test it](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md#what-remains-untested) includes whether proposals improve between stages and whether feedback stays private.
 
 ## The privacy cost
 
-* **Feedback adds little risk** when it is recorded apart from the ballot, uses standard labels and cannot be proved. Written comments are the hardest part to keep anonymous, so they should be published only in summary.
-* **Additions on the ballot add more.** The more ways a voter can mark a ballot, the more likely it is that a ballot is unique, especially in a small electorate. A unique ballot can be recognised, which lets a vote buyer or employer demand a particular pattern as proof. Publishing only totals, and combining results from small groups before publishing them, reduces this risk. See [secret ballots, verifiable counts and coercion](secret-ballots-verifiable-counts-and-coercion.md).
-
-## Where it fits
-
-* **Feedback** can accompany any public vote, whichever method suits the shape of the choice. See [matching the voting method to the decision and its scale](matching-the-voting-method-to-the-decision-and-its-scale.md).
-* **Expressive approval voting** suits shortlisting from a large pool of proposals before a final vote, and choosing one option from many where broad acceptability matters more than intense support.
-* **Approval totals** should not be used to divide a budget between projects, because they let a majority take everything. Feedback labels can still accompany a budget vote. See [voting on budgets and project lists](voting-on-budgets-and-project-lists.md).
-
-How the ballot was designed for Web3 networks is set out in [Governance](https://governance.web3treasuries.org).
+A distinctive pattern of marks, a timestamp or a result from a very small group could expose a voter. Suppress small breakdowns, avoid releasing individual combinations and let independent observers examine the process under confidentiality. Every extra mark on the ballot itself makes an unusual ballot easier to recognise, so confidence levels carry more risk than separate labels. If these protections make the result too vague to use, omit the additional questions. Compare the [safeguards for secret votes](secret-ballots-verifiable-counts-and-coercion.md) before adapting a method from [Web3 governance](https://governance.web3treasuries.org/).

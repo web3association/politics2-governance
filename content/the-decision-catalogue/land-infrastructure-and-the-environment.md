@@ -24,9 +24,9 @@ Decisions about land and the physical environment combine long-lasting value cho
 
 ## Where the bands could move
 
-* Planning applications move towards band 5 when plans set precise rules, such as heights and densities, rather than general policies that need interpretation.
+* Planning applications move towards band 5 when plans specify limits on height and density. Broad policies leave more room for interpretation.
 * Pollution limits move towards band 4 once people agree how much risk is acceptable. The acceptable level itself stays a value choice.
-* Major infrastructure stays a mixed judgement, because the people who bear its costs are rarely the people who gain most.
+* A road can benefit travellers while a few households bear the noise. Test the distribution separately from engineering feasibility. For LE9 a downstream community can contest both the [shared standard and who enforces it](../international-governance/forms-of-international-cooperation.md).
 
 ## Related pages
 

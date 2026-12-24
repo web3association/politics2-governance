@@ -13,31 +13,31 @@ In delegative democracy, sometimes called liquid democracy, each person can vote
 
 | Feature           | Elected representative            | Delegate                                                             |
 | ----------------- | --------------------------------- | -------------------------------------------------------------------- |
-| Term              | Fixed, usually four or five years | None: a delegation lasts until it is withdrawn                       |
-| Scope             | Every subject                     | One subject or several, as each voter chooses                        |
+| Term | An electoral term subject to rules on dissolution or removal | Until expiry or withdrawal |
+| Scope | Decisions within the office | The subjects the voter authorises |
 | Who can be chosen | Candidates on the ballot          | Usually anyone eligible to vote                                      |
-| Weight            | One seat each                     | Equal to the number of votes delegated                               |
-| Override          | Not possible between elections    | The voter can vote directly on any question, overriding the delegate |
+| Weight | Typically one vote in an assembly | Valid delegated weight plus any personal vote |
+| Override | A constituent cannot ordinarily replace the representative's vote | A direct vote can replace the proxy's instruction before the deadline |
 
 ## When a delegation gives legitimate authority
 
-A delegate's authority is legitimate when it rests on choices that each voter can see, change and withdraw. That needs:
+A voter needs to know who can act on their behalf and to be able to change the instruction in time. Check each of the following powers.
 
 * **A free choice** of delegate, made without pressure or payment.
-* **The right to withdraw at any time**, without penalty.
+* **The right to withdraw without penalty.** Apply the withdrawal to future decisions and give voters a [private route to intervene before the deadline](../voting-and-participation/flexible-delegation.md#can-a-voter-take-back-a-vote-in-time) on a current question.
 * **The right to override** by voting directly on a particular question.
 * **Public votes by delegates**, so that those who delegated can see how their votes were used. The voters' own choices of delegate can stay private.
 * **Limits on how far a vote can travel**, so that people know who finally casts it.
 
-Under these conditions a delegate's authority can be closer to continuing consent than an election held every few years.
+This can give a busy voter more control over particular questions. The gain depends on noticing a disagreement, having time to act and understanding which decisions a subject includes. A voter who trusts a representative to trade a transport concession for a housing guarantee might prefer the broader mandate.
 
-## Trials so far
+## What trials tell us
 
-* **The Pirate Party in Germany** used delegation software called LiquidFeedback for internal decisions in the early 2010s. A study of its system found that a small number of delegates came to hold very large numbers of votes.
-* **Demoex**, a local party in Vallentuna, Sweden, held a council seat from 2002 and let its members decide how its councillor voted, either directly or through delegates.
-* **Google** ran an internal trial of delegated voting among its staff, reported in 2015.
+In [German Pirate Party records examined by Kling and colleagues](https://arxiv.org/pdf/1503.07723#page=7), removing delegated votes left 84.9% of outcomes unchanged. A delegate could hold considerable weight and usually agree with direct voters. The comparison keeps those direct votes fixed. It cannot show who would have voted, bargained or stood aside without delegation.
 
-These trials were small, and none has been used to govern a town, region or nation.
+In [two experiments by Mooers and colleagues](https://arxiv.org/html/2212.09715v3), participants delegated enough to undermine the expected gain from concentrating decisions among better-informed voters. Even individually reasonable transfers can leave too few independent judgements. The tasks had correct answers. A voter may reasonably value a delegate who shares their priorities over one who predicts costs more accurately.
+
+Before making delegation binding, compare it with advice followed by a direct vote, an elected representative and the option to abstain. Use the same time allowance and the same issues. Ask privately which preferences were expressed, how much work they took and whether any group could control a result. Trial a contested withdrawal in time to count. An easy withdrawal alone cannot establish representativeness or a saving in effort.
 
 ## Risks
 
@@ -48,6 +48,6 @@ These trials were small, and none has been used to govern a town, region or nati
 
 ## What it changes for representatives
 
-Where delegation is allowed, representatives become delegates who must keep earning trust subject by subject. An assembly can still meet and deliberate, but each member's vote could carry the weight of the delegations they hold. This keeps the benefits of debate while letting voters move their support at any time.
+A resident might delegate an individual referendum while leaving representatives to negotiate a whole budget. A person appointed for one subject does not acquire a right to trade away a decision on another. Revocation ends future authority under the published rules. Existing contracts need their own variation or termination procedure.
 
 The mechanics, including delegation by subject using the codes in [the decision catalogue](../the-decision-catalogue/the-decision-catalogue-at-a-glance.md), are set out in [flexible delegation](../voting-and-participation/flexible-delegation.md). How each person is counted once is covered by [Identity](https://identity.politics2.org).

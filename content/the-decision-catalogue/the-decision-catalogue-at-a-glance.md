@@ -1,19 +1,16 @@
 ---
-description: >-
-  The main kinds of decision every political community makes, each placed by
-  what it does, its shape, band and usual level, as one lookup table for every
-  other page.
+description: "Find a decision by subject, check the reason for its classification and identify who can challenge it."
 ---
 
 # The decision catalogue at a glance
 
-The catalogue lists the main kinds of decision that every political community makes, grouped into ten subjects. It is the lookup table for the rest of these pages: when another page needs to say what kind of decision something is, it points here.
+The 84 entries group public decisions into ten subjects. Look up the task closest to yours, check the assumptions and follow the links to compare the options. Some communities leave a task to individuals, associations or a joint body.
 
 ## The ten subjects
 
 | Code | Subject                                                                                                | What it covers                                                              | Typical bands |
 | ---- | ------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------- | ------------- |
-| CO   | [Constitution, membership and political authority](constitution-membership-and-political-authority.md) | Founding rules, membership, institutions and the division of powers         | 1–3           |
+| CO   | [Constitution, membership and political authority](constitution-membership-and-political-authority.md) | Founding rules, membership, institutions and the division of powers         | 1–5           |
 | RP   | [Representation and participation](representation-and-participation.md)                                | Electoral systems, constituencies, initiatives and access to the agenda     | 1–4           |
 | LR   | [Laws, rights and justice](laws-rights-and-justice.md)                                                 | Rights, restrictions, sanctions and the facts of individual cases           | 1–5           |
 | RV   | [Revenue, money and borrowing](revenue-money-and-borrowing.md)                                         | Tax bases, valuations, rates, the national currency and borrowing           | 2–5           |
@@ -26,30 +23,29 @@ The catalogue lists the main kinds of decision that every political community ma
 
 ## How to read an entry
 
-Every subject page uses the same table:
+Each table separates six questions.
 
-* **Decision**, with a short code such as RV3, so that other pages and delegations can refer to it.
-* **Form and shape**: [what the decision does](../understanding-public-decisions/what-a-decision-does.md) and [the shape of the choice](../understanding-public-decisions/the-shape-of-a-choice.md).
-* **Band and reason**: where the choice sits [between value choice and calculation](../understanding-public-decisions/from-value-choice-to-calculation.md), and why.
-* **Usual level**: where the decision is most often best taken. Communities can and do differ.
-* **Who usually decides**: the institution that most often suits it.
-* **How it is challenged**: the route for correcting a mistake or changing the rule.
+* **Decision** identifies a task with a short code such as RV3.
+* **Form and shape** distinguish [what the decision does](../understanding-public-decisions/what-a-decision-does.md) from [the options available](../understanding-public-decisions/the-shape-of-a-choice.md).
+* **Band and reason** explain where the choice sits [between value choice and calculation](../understanding-public-decisions/from-value-choice-to-calculation.md).
+* **Usual level** gives a starting suggestion. Test it against the effects on other communities, capacity and the cost of sharing.
+* **Who usually decides** suggests an allocation of authority based on the task. The table makes no claim about how frequently countries use that arrangement.
+* **How it is challenged** gives a route for correcting a mistake or changing the rule.
 
-The entries describe a typical arrangement, not a single correct one. Each subject page ends with the assumptions that would move its entries between bands.
+Each subject page examines assumptions that could move a choice between bands.
 
 ## What the codes are for
 
-The codes let people delegate by subject, for example passing every RV decision to one trusted person while voting directly on everything else. They let a mandate for an AI system name exactly which tasks it covers, and they let communities compare how they handle the same decision.
+A public notice can use RV3 to identify a rate calculation and RV2 to identify who chose the target. Someone who appointed a delegate for one has given no instruction on the other. A code alone cannot distinguish between matters for a public vote and an individual appeal.
 
-A code names a task. It does not grant anyone authority over it. Authority comes from a mandate or a delegation that people have chosen to give. See [flexible delegation](../voting-and-participation/flexible-delegation.md) and [mandates: objectives, limits and when to return to people](../superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md).
+Look for the instruction that grants authority, including [a personal delegation](../voting-and-participation/flexible-delegation.md) or [a public mandate](../superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md). Without it, a code describes the task and leaves the power to act unresolved.
 
-## Patterns across the subjects
+## Who can challenge a classification?
 
-* **Founding and membership decisions** sit in bands 1 to 3 and need the widest consent.
-* **Revenue and administration** contain the most decisions in bands 4 and 5, so they are where standard rules and automation can do the most.
-* **Education, culture and language** are dominated by value choices and vary most between communities.
-* **Every subject contains individual cases**, and every individual case needs a route of appeal.
+Ask the office proposing a decision to publish the code, authority, assumptions and deadline for objection. Give affected people a route to an independent clerk or reviewer before the classification determines a vote. Record the reason for changing or retaining it. If the office lacks authority, refer the decision to the body that has it. Never settle a disputed power merely by relabelling the task.
 
-## How the catalogue relates to other pages
+A bus award could involve a spending priority, a service standard, a contract and an audit. An entitlement to choose a project need confer no right to choose the contractor. If several subjects appear on one ballot, check the [scope of each delegation](../voting-and-participation/flexible-delegation.md).
 
-The catalogue is the lookup table and nothing more. [Sharing a decision between levels](../local-regional-and-national-decisions/sharing-a-decision-between-levels.md), [combining systems at each level](../governance-systems/combining-systems-at-each-level.md) and [matching the voting method to the decision and its scale](../voting-and-participation/matching-the-voting-method-to-the-decision-and-its-scale.md) explain how to choose a level, an institution and a method. [Five decisions put to the test](../worked-examples/five-decisions-put-to-the-test.md) shows what happens when those choices are combined, including when they are made badly.
+* A band 5 entry assumes a precise rule and accepted facts. A dispute about either reopens the relevant part. The [five bands](../understanding-public-decisions/from-value-choice-to-calculation.md) do not measure the stakes.
+* A report such as PA7 informs the next action. LE9 and SE8 involve agreements whose parties must decide on terms. See [what a decision does](../understanding-public-decisions/what-a-decision-does.md).
+* The [level of responsibility](../local-regional-and-national-decisions/how-to-choose-the-right-level.md), [protection against serious harm](../understanding-public-decisions/stakes-reversibility-and-urgency.md) and [route to a remedy](../delivery-accountability-and-review/challenging-a-decision-or-changing-a-rule.md) each need their own case. A lawful choice can also be [reconsidered](../delivery-accountability-and-review/what-if-the-rule-worked-exactly-as-written.md).

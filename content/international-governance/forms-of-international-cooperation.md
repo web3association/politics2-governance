@@ -7,38 +7,40 @@ description: >-
 
 # Forms of international cooperation
 
-Nations cooperate in forms that range from loose to binding. Comparing them by four questions shows which suits which problem: what members commit to, who enforces the commitment, how it can be amended and how a member leaves.
+A treaty is one way to record a commitment. Mutual recognition, common standards and a joint authority describe what the parties do. A single treaty can establish all three.
 
 ## The main forms
 
-| Form               | What members commit to                                                     | Who enforces it                                           | How it is amended                                          | How a member leaves                                                            | Example                                                                                     |
-| ------------------ | -------------------------------------------------------------------------- | --------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- |
-| Treaty             | Specific terms, written down                                               | Each party, sometimes with arbitration                    | Usually by agreement of all parties                        | By the notice the treaty sets, or as international law allows                  | The Indus Waters Treaty                                                                     |
-| Mutual recognition | To accept each other's rules, certificates or qualifications as equivalent | Each party's own regulators and courts                    | By renegotiation                                           | By notice                                                                      | Recognition of professional qualifications within the European Union                        |
-| Common standards   | To apply the same technical rules                                          | National regulators, with audits by the standards body    | By the standards body, often by consensus                  | By leaving the body, though staying outside the standard is costly in practice | Aviation standards set by the International Civil Aviation Organization                     |
-| Shared agency      | To fund and follow a joint body for a defined task                         | The agency within its mandate, and ultimately its members | By the members, often by qualified majority                | By notice                                                                      | The World Health Organization; the International Commission for the Protection of the Rhine |
-| Supranational body | To accept laws made by majority and interpreted by a common court          | A common court whose rulings bind members                 | Laws by qualified majority, founding treaties by unanimity | By a negotiated exit                                                           | The European Union                                                                          |
+| Arrangement | What the parties share | What can go wrong? |
+| --- | --- | --- |
+| Voluntary coordination | Information and plans for compatible action | A party can stop reporting when it matters most |
+| Mutual recognition | Acceptance of a certificate or judgement issued elsewhere | Weak oversight in one country imposes a cost on others |
+| Common standards | A rule applied by separate national bodies | A common text can mask differences in enforcement |
+| Shared agency | Staff, monitoring or a defined decision | The parties can blame the agency while denying it powers or funds |
+| Supranational authority | Power to make binding decisions across members within agreed limits | A government can be bound by a majority its residents cannot readily replace |
 
 ## Choosing a form
 
 The general rule is to use the lightest form that solves the problem.
 
-* **Coordination problems**, where everyone gains from a common answer, need only common standards or mutual recognition.
-* **Collective action problems**, where each nation gains by breaking the agreement, need binding treaties with monitoring and enforcement.
+* **Coordination problems** may need only a common standard. Make it cheap to check compliance and agree who pays for changing equipment.
+* **Collective action problems** need a reason to comply even when others cannot immediately see a breach. Continuing access to a shared benefit may suffice. Otherwise consider a binding commitment and enforcement.
 * **Continuing technical tasks**, such as monitoring a shared river, suit a shared agency.
-* **Deep integration**, where members want common laws across a wide field, needs a supranational body, at the cost of much national control.
+* **Deep integration** can justify a common legislature and court where repeated negotiations leave people without predictable rights. Test whether narrower recognition would achieve the same protection.
 
 See [what needs deciding between nations](what-needs-deciding-between-nations.md) for how to tell the kinds of problem apart.
 
 ## Enforcement
 
-Enforcement ranges from weak to strong:
+After [the Sandoz warehouse fire in 1986](https://www.iksr.org/en/icpr/about-us/history/the-turning-point-the-sandoz-accident/), contaminated firefighting water entered the Rhine. A local event affected people and wildlife far downstream. The [1999 Convention on the Protection of the Rhine](https://www.iksr.org/fileadmin/user_upload/DKDM/Dokumente/Rechtliche_Basis/EN/legal_En_1999.pdf) illustrates a division of powers. Articles 10 and 11 provide for unanimity under specified conditions and recommendations to the parties. Joint assessment leaves important work to national authorities.
 
-* **Reporting and review.** Under the Paris Agreement of 2015, each country sets its own climate targets and reports its progress, with no penalties for missing them.
-* **Permitted retaliation.** Under the World Trade Organization's dispute system, a member that wins a case may impose trade measures on one that ignores the ruling. Its appeals body has been unable to hear cases since 2019, because members could not agree on appointing its judges.
-* **Binding courts.** The Court of Justice of the European Union can rule against member states and fine them for not complying.
+Consider three designs for a new river agreement.
 
-Stronger enforcement makes commitments more credible but asks members to give up more control.
+* **National enforcement.** Both states accept the same pollution limit, publish readings and enforce it against their own factories. This preserves local discretion. A ministry protecting a major employer could frustrate both sides.
+* **Joint monitoring with a dispute panel.** Independent samples can settle where pollution entered. Give residents a route to submit evidence, require a public answer and specify which court or office can secure an order and compensation. A panel that can only report may leave the factory operating.
+* **A joint regulator.** Give it a limited power to restrict a discharge and require a rapid hearing. Fund it independently of the largest plant. The power is worth more where delay means lasting harm and less where national enforcement already works.
+
+If an upstream government refuses inspection, use independent downstream measurements, publish the breach and invoke agreed consequences, such as withholding a shared subsidy. Retaliation against unrelated trade can impose most of its costs on people unable to change the offending policy. If no institution can compel compliance, plan alternative drinking water and identify who pays. A signed promise alone cannot protect the town.
 
 ## Amendment
 
@@ -46,10 +48,6 @@ Requiring every member to agree to each change protects members but can leave an
 
 ## Withdrawal and the obligations that survive it
 
-Under the Vienna Convention on the Law of Treaties of 1969, leaving a treaty ends future obligations but does not undo rights and obligations created while it applied. Some agreements go further:
+Read the agreement's exit terms first. [Articles 54, 56 and 70 of the Vienna Convention on the Law of Treaties](https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf#page=19) distinguish agreed withdrawal, the limited circumstances for leaving a silent treaty and the effect on legal positions already created. The precise terms and applicable law matter. The [Rhine Convention, Article 18](https://www.iksr.org/fileadmin/user_upload/DKDM/Dokumente/Rechtliche_Basis/EN/legal_En_1999.pdf), for example, provides for written notice and delayed effect.
 
-* **Investment protections.** The Energy Charter Treaty protects investments made before a country leaves for 20 years afterwards.
-* **Financial commitments.** When the United Kingdom left the European Union in 2020, it agreed to pay its share of commitments made while it was a member.
-* **Notice periods.** The United States gave notice in January 2025 of its withdrawal from the World Health Organization, which required a year's notice.
-
-A well-designed agreement says in advance which obligations survive withdrawal and for how long, without making leaving so costly that membership stops being a real choice.
+Specify who retains monitoring records, pays debts and investigates damage that predates departure but appears later. Arrange continuity for warnings and essential supplies. If one party can cancel every obligation at the onset of a drought, reassess the value of membership. If leaving is practically impossible, strengthen the rights of people bound by [joint decisions](decision-rules-and-voting-weight-between-nations.md).

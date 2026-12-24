@@ -1,43 +1,37 @@
 ---
-description: >-
-  From Athenian assemblies and selection by lot to representative government,
-  Condorcet and Borda, Arrow's theorem and digital participation.
+description: "Why communities have combined drawing lots, elections, direct votes and delegation, and whose interests each arrangement could miss."
 ---
 
 # A short history of governance and voting
 
-People have argued about who should decide, and how, for as long as communities have existed. Many ideas that seem new, such as choosing decision-makers by lot or ranking candidates, have long histories. Knowing where they came from helps explain why they were adopted, abandoned or revived.
+A modern council can elect a chair, draw a residents' panel by lot and refer a constitutional question to voters. The history of these devices helps explain the different problems they address.
 
 ## Assemblies and selection by lot
 
-In Athens in the fifth and fourth centuries BC, citizens could attend the assembly and vote on laws, war and public spending. Most officials, and the council that prepared the assembly's business, were chosen by lot, because many Athenians saw elections as favouring the wealthy and well known. Women, slaves and foreign residents were excluded, so only a minority of the population took part.
+In classical Athens the [Council of Five Hundred](https://www.agathe.gr/file?field=PDF&id=Agora%3APublication%3AAgora+Picture+Book+16&path=%2FAgora%2FPDFs%2FPicture+Books%2FAgora+Picture+Book+16.pdf#page=15) was chosen by lot and prepared business for the assembly. Drawing lots gave eligible people a route to office without winning a campaign. The boundary of citizenship still mattered. A selection rule can treat everyone on a list equally while excluding people outside it.
 
-Later republics also used lot. From 1268 Venice chose its head of state, the doge, through rounds that alternated between lot and election, making it hard for any one faction to control the outcome.
+[Venetian procedures for choosing public officers](https://www.unive.it/web/fileadmin/user_upload/dipartimenti/DEC/doc/Pubblicazioni_scientifiche/working_papers/2018/WP_DSE_molinari_02_18.pdf#page=4) used combinations of random selection and election within a governing council. An unpredictable choice of electors can make organising a faction harder. It can also preserve power inside a small group. A [citizens' assembly](../governance-systems/citizens-assemblies-and-sortition.md) today raises the same two questions about who enters the draw and what the chosen people may decide.
 
 ## Representative government
 
-* **Assemblies of estates.** Medieval assemblies, such as the English Parliament, began as gatherings summoned by monarchs, mainly to approve taxes.
-* **Consent of the governed.** The American and French revolutions in the late 18th century made the consent of the people the basis of authority, but still limited the vote to men, and usually to property owners.
-* **Extending the vote.** Over the 19th and 20th centuries the vote was gradually widened. New Zealand gave women the vote in national elections in 1893, and the United Kingdom gave women the vote on the same terms as men in 1928 and abolished its last extra votes in 1948.
+[John Stuart Mill's 1861 case for representative government](https://www.gutenberg.org/ebooks/5669) considered how a majority could leave minorities without representation. Giving someone a vote and giving their preferred candidate a chance of winning a seat remain separate choices.
+
+Britain's [1832 Reform Act](https://www.parliament.uk/about/living-heritage/evolutionofparliament/houseofcommons/reformacts/overview/reformact1832/) changed constituencies and voting rights while expressly excluding women from the parliamentary franchise. [Reforms in 1918 and 1928](https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/womenvote/overview/thevote/index/) extended the vote first to some women, then on the same terms as men. When current voters control the franchise, people excluded from it must find another route to political influence. Compare [who has a claim to decide](../voting-and-participation/who-votes-and-with-what-weight.md).
 
 ## The mathematics of voting
 
-* **Borda and Condorcet.** In the 1780s two French thinkers, Jean-Charles de Borda and the Marquis de Condorcet, argued over how to count ranked ballots. Borda proposed giving points by rank. Condorcet proposed choosing the option that beats every other head to head, and showed that such an option may not exist.
-* **Proportional methods.** In the 1850s Carl Andrae in Denmark and Thomas Hare in Britain developed the single transferable vote, and in the 1890s Thorvald Thiele and Lars Edvard Phragmén devised proportional methods for approval ballots.
-* **Arrow's theorem.** In 1951 Kenneth Arrow proved that no method based on rankings can meet a short list of fairness conditions at once. In the 1970s Allan Gibbard and Mark Satterthwaite showed that every method with three or more options can sometimes reward tactical voting.
-* **Approval voting** was named and analysed in the 1970s by Robert Weber, Steven Brams, Peter Fishburn and others.
-* **Proportional budgeting rules**, including the method of equal shares, were developed around 2020.
+In the eighteenth century [Borda and Condorcet](https://plato.stanford.edu/entries/social-choice/index.html) offered different ways of understanding a ranked choice. Awarding points by position values support throughout a ranking. Comparing candidates in pairs asks who would beat each rival. A cycle of pairwise majorities can leave no such winner.
 
-## Direct democracy and its revival
+Choosing a group raises a further question. Should someone who already has a representative exert as much influence over the next seat? [Thiele and Phragmén's methods from the 1890s](https://link.springer.com/article/10.1007/s10107-023-01926-8) address representation using approval ballots. [Proportional approval voting](../voting-and-participation/electing-representatives.md) and [equal shares for projects](../voting-and-participation/voting-on-budgets-and-project-lists.md) let us examine different answers.
 
-* **Referendums and initiatives.** Switzerland introduced the optional referendum in 1874 and the popular initiative for constitutional amendments in 1891, and Oregon and other US states adopted initiatives in the early 20th century.
-* **Participatory budgeting.** Porto Alegre began participatory budgeting in 1989, and the idea spread to thousands of cities around the world.
-* **Selection by lot.** Planning cells in Germany and citizens' juries in the United States brought back selection by lot in the 1970s, and citizens' assemblies applied it to constitutional questions, notably in British Columbia in 2004 and Ireland from 2012.
+Arrow's 1951 result concerns constructing a collective ranking. In the 1970s Gibbard and Satterthwaite studied incentives to misstate preferences in a single-winner choice. [The assumptions matter](../voting-and-participation/voting-methods-compared.md). The results explain why a community must choose among properties it values. They leave room for choices such as which trade-offs matter in a particular election.
+
+## Initiatives and referendums
+
+The [Swiss Federal Archives](https://www.bar.admin.ch/en/the-swiss-state-and-its-citizens-after-1848) trace the federal referendum to the 1874 constitutional revision and the right of initiative to 1891. The first let voters challenge measures already proposed. The second widened the ability to put forward a change. Both operate alongside representative institutions. [The Swiss example](../governance-in-practice/direct-democracy-in-switzerland.md) shows how the distribution of authority depends on who can use each route.
 
 ## Digital participation
 
-* **Internet voting.** Estonia introduced internet voting in 2005, and it is now used by a large share of its voters.
-* **Online platforms** for proposals, deliberation and delegation, such as LiquidFeedback and Pol.is, spread in the 2010s.
-* **AI** can now summarise proposals, model their effects and help voters, raising the questions covered in [which public decisions superintelligence could take on](../superintelligence-and-public-decisions/which-public-decisions-superintelligence-could-take-on.md).
+A [delegation platform](../governance-systems/delegative-democracy.md) can let someone transfer a vote repeatedly. A [consultation](../superintelligence-and-public-decisions/large-scale-consultation.md) can group large numbers of comments. A service using [superintelligence](../superintelligence-and-public-decisions/ai-assistance-for-voters-and-representatives.md) can compare alternatives for a voter. These involve different powers. A person who agrees to have a view summarised has yet to authorise anyone to cast a ballot.
 
-Each era changed who could take part and how votes were counted, usually in response to a particular problem. How well the newer ideas work is assessed in [what the evidence establishes and what remains uncertain](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md), and the methods themselves are compared in [voting methods compared](../voting-and-participation/voting-methods-compared.md).
+The recurring question is how a person outside the room can discover what was decided, contest an omission and replace someone exercising power on their behalf.

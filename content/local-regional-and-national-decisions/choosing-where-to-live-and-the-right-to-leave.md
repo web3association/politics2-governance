@@ -6,29 +6,21 @@ description: >-
 
 # Choosing where to live and the right to leave
 
-When communities make different choices, people can choose among them. The freedom to leave protects people from communities that treat them badly and puts pressure on every community to govern well. But not everyone can move, and the cost of leaving should shape how a community decides.
+The ability to move can help someone find a community that suits them and give officials a reason to respond to complaints. Its value depends on what a person leaves behind and which alternatives they can actually afford.
 
 ## Leaving and speaking up
 
-In 1970 the economist Albert Hirschman described two responses open to anyone unhappy with an organisation: leaving it or speaking up within it. Both apply to communities. Leaving sends a signal a community cannot ignore. Speaking up improves a community from inside and is the only option for those who stay.
+[Albert Hirschman](https://www.harvard.com/book/9780674276604) distinguishes leaving a deteriorating organisation from trying to change it. Loyalty can keep people working for reform or leave an organisation confident that nobody will go.
 
-The economist Charles Tiebout argued in 1956 that when towns offer different mixes of services and charges, people reveal their preferences by choosing where to live. This is often called voting with your feet.
+[Charles Tiebout's model](https://courses.cit.cornell.edu/econ4260/out%20combined/Tiebout-PureTheoryLocal-1956.pdf#page=1) explores how mobile households choosing between communities could reveal preferences for different combinations of services and taxes. The conclusion depends on real alternatives, information and freedom to move. A family staying near a carer tells us little about its preferred tax rate.
 
 ## What moving can and cannot do
 
-Moving can:
+Moving can give a person access to a school, language community or way of life they prefer. The prospect of losing residents may give their council a reason to listen. A council that benefits from displacing its critics may instead welcome their departure.
 
-* Let people find services and rules that suit them.
-* Show communities what people value.
-* Protect people from a local majority that treats them badly.
+Ask whether a move would still be attractive without the disputed policy. An affordable home or a job may dominate the choice. Treating the decision to stay as consent ignores people without a practical alternative.
 
-Moving cannot:
-
-* Help people who are unable to move.
-* Replace speaking up, since a community that loses its critics may get worse rather than better.
-* Work across national borders without permission from the country people move to.
-
-Within a nation, the freedom to move between regions is usually a universal protection.
+Distinguish permission to leave, permission to settle elsewhere, recognition of claims already earned and political rights after arrival. A person may have one without the others.
 
 ## Who cannot easily move
 
@@ -45,20 +37,20 @@ Because of these limits, the freedom to leave cannot be the only protection peop
 
 | Level                      | Cost of leaving                                                                | What follows                                                         |
 | -------------------------- | ------------------------------------------------------------------------------ | -------------------------------------------------------------------- |
-| Neighbourhood or town      | Low to moderate: people can often move nearby and keep their job               | More room for majority choice and for variation between communities  |
+| Neighbourhood or town | Sometimes a short move, sometimes loss of the only accessible home | Test realistic alternatives for the people most affected |
 | Region                     | Higher: moving may mean changing job, school or language                       | Stronger protections for people who stay and cannot move             |
-| Nation                     | Very high: leaving needs another country's permission and often a new language | Universal protections, wide consent and caution with lasting changes |
+| Nation | May require admission elsewhere, new credentials and language skills | Preserve ways to object and to claim accrued benefits |
 | Rules that apply worldwide | No exit at all                                                                 | The greatest caution and the widest agreement                        |
 
-The principle is simple: the harder it is to leave, the stronger the protections, the wider the consent and the greater the caution a decision needs. Rules about the most capable AI systems, which may affect everyone with no possibility of exit, therefore need the most care of all.
+The harder it is to leave, the stronger the case for effective influence, protection and review. A person who changes towns may still encounter the same national register or the same supplier of superintelligence. Test whether the problem follows them.
 
 ## Moving and land values
 
-When a community governs well, more people want to live there and land values rise. Owners of land gain from good government without paying for it, and newcomers pay for it through higher prices and rents. A charge on land values returns part of that gain to the community that created it. How such a charge works is covered by [Land](https://land.economy2.org).
+Suppose a new school makes ten homes especially desirable. If no more can be built, higher rents may displace some families the school was meant to serve. Count former residents when assessing the improvement. A community can change planning rules, subsidise access or [share some of the gain](../governing-public-revenue-and-spending/which-revenue-decisions-remain-open.md). Each has costs. None restores a lost support network automatically.
 
 ## Keeping leaving possible
 
-* **Portable entitlements.** Pensions, qualifications and health records should move with people between regions.
-* **Recognised qualifications.** A nurse or an electrician qualified in one region should be able to work in any of them.
+* **Portable entitlements.** Agree how accrued rights and essential care continue when a resident moves. Transfer records with appropriate consent and safeguards.
+* **Recognised qualifications.** Accept equivalent qualifications across regions and identify genuine gaps that require further training.
 * **No penalties for leaving**, such as losing pension rights already earned.
 * **Fair procedures for whole communities.** When a group wants to take its territory with it, see [ways of dividing power within a nation](ways-of-dividing-power-within-a-nation.md).

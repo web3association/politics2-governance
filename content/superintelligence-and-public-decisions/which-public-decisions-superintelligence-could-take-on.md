@@ -1,14 +1,16 @@
 ---
 description: >-
-  Using the five bands, the stakes and reversibility to decide where AI should
+  Using the five bands, the stakes and reversibility to decide where a system can
   advise, forecast or act, and which value choices stay with people.
 ---
 
 # Which public decisions superintelligence could take on
 
-AI systems can already carry out analysis that once needed large teams of experts, and may soon exceed human ability in many areas. That raises a practical question for every public decision: should AI explain, advise, forecast, act or stay out? The answer depends on what kind of decision it is, how much is at stake and whether it can be undone.
+A public office can already use superintelligence to prepare an explanation or suggest alternatives. Allowing a system to change a payment, commit public money or close a road is a separate proposal. Start with the [problem and the strongest alternatives](challenging-a-forecast.md), including staff with ordinary software.
 
-## Roles AI can play
+In [Noy and Zhang's 2023 experiment](https://pubmed.ncbi.nlm.nih.gov/37440646/), 453 professionals undertook writing tasks. Access to a writing assistant cut average time by 40% and increased assessed quality by 18%. The experiment gives a reason to test drafting time. It cannot tell a council whether an omitted objection would have changed a vote, or whether a reduction in housing support is justified.
+
+## Roles for superintelligence
 
 | Role                 | What it means                                                 | Example                                              |
 | -------------------- | ------------------------------------------------------------- | ---------------------------------------------------- |
@@ -16,38 +18,38 @@ AI systems can already carry out analysis that once needed large teams of expert
 | Advise               | Set out options, evidence and trade-offs for people to decide | Comparing ways to reduce traffic in a town centre    |
 | Forecast             | Predict the effects of each option                            | Modelling how a new tax rate would change revenue    |
 | Act within a mandate | Make and carry out decisions within limits set by people      | Adjusting traffic signal timings to shorten journeys |
-| Apply rules          | Calculate entitlements or liabilities under published rules   | Working out a tax bill from declared income          |
+| Apply rules | Assist with evidence or exceptions, leaving settled arithmetic to ordinary software | Flagging missing income records before a bill is calculated |
 
 ## Matching the role to the band
 
 The five bands are explained in [from value choice to calculation](../understanding-public-decisions/from-value-choice-to-calculation.md).
 
-* **Value choices (band 1)** stay with people. AI can explain and advise, but which values matter most is for those affected to decide.
-* **Preferences informed by evidence (band 2)** stay with people, with AI providing the evidence.
-* **Mixed judgements (band 3)** are split. People make the value choice, and AI can forecast and advise on the rest.
-* **Evidence-led decisions under agreed goals (band 4)** can be handed to AI within a mandate, once it has shown that it performs well.
-* **Rule application and calculation (band 5)** suit AI best, with a route to a person for appeals.
+* **Values (band 1)** stay with people. An explanation can expose whose interests a proposal omits.
+* **Informed preferences (band 2)** stay with people. Give all sides the cost estimates and a way to dispute them.
+* **Mixed judgements (band 3)** require someone answerable for the trade-off. Forecast alternatives and return any unresolved conflict to that person or body.
+* **Evidence under agreed goals (band 4)** may justify delegated action where the mandate covers the task, the system improves on simpler options and people can intervene in time.
+* **Rule application and calculation (band 5)** can usually follow ordinary software where all the inputs and rules are clear. Keep a route to a person for appeals.
 
 ## Adjusting for stakes and reversibility
 
-Even within a band, the role AI plays should shrink as the stakes rise and as a decision becomes harder to undo.
+Take account of the stakes, how quickly harm occurs and how long recovery takes. The following starting points assume a valid mandate, independent evidence of performance and a service that can continue if authority is withdrawn.
 
 | Stakes | Easy to reverse                        | Hard to reverse                   |
 | ------ | -------------------------------------- | --------------------------------- |
-| Low    | AI can act and report                  | AI can act once a person confirms |
-| High   | AI can recommend and a person confirms | AI advises only and people decide |
+| Low | Allow action within tested limits and report exceptions | Check unusual commitments before acting |
+| High | Require an effective check before harm, with a person able to intervene | Keep the final judgement with people and restrict the system to advice |
 
 See [stakes, reversibility and urgency](../understanding-public-decisions/stakes-reversibility-and-urgency.md).
 
 ## What stays with people
 
-* **Setting goals and limits**, because every goal involves value choices. See [mandates: objectives, limits and when to return to people](mandates-objectives-limits-and-when-to-return-to-people.md).
+* **Setting goals and limits**, because every goal involves value choices. See [mandates, objectives and limits](mandates-objectives-limits-and-when-to-return-to-people.md).
 * **Deciding who belongs** and how power is divided.
 * **Decisions that seriously affect one person**, who should be able to reach a person with authority to change the outcome.
-* **Changing or ending an AI system's authority**, which must always remain possible.
+* **Changing or ending a system's authority.** [Test the withdrawal](can-people-take-back-control-in-time.md) before depending on it.
 
-## Why the line matters more as AI improves
+## Why the boundary matters as superintelligence improves
 
-As AI becomes more capable, its advice will become more persuasive, and the temptation to hand over value choices will grow. Drawing a clear line in advance between value choices and the rest makes it easier to use AI's strengths without giving up the choices that should stay with people.
+Even without formal authority, an adviser that determines every option on the shortlist has practical influence over the result. Have a rival team ask the question differently and give residents a route to introduce a missing option. If advice consistently changes decisions, examine those effects even while people still sign every order.
 
-How AI moves from advice to action is covered in [from advice to authorised action](from-advice-to-authorised-action.md), and how to keep human confirmation real in [keeping human confirmation meaningful](keeping-human-confirmation-meaningful.md).
+Compare [the evidence for extending authority](from-advice-to-authorised-action.md) and [the conditions for a real human check](keeping-human-confirmation-meaningful.md).

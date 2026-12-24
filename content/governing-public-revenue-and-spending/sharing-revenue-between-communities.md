@@ -17,27 +17,31 @@ Revenue bases are spread unevenly. Land in a capital city can be worth many time
 
 ## Ways of sharing
 
-| Method            | How it works                                                                                               | Example                                                                                                                       |
-| ----------------- | ---------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Grants by formula | The national level distributes funds to regions by a published formula                                     | The Barnett formula, used since the late 1970s to adjust funding for Scotland, Wales and Northern Ireland                     |
-| Equalisation      | Regions with high revenue capacity support those with low capacity, directly or through the national level | Canada's equalisation payments, protected by its constitution since 1982; Switzerland's equalisation system, reformed in 2008 |
-| Tax sharing       | A set share of a national tax goes to regions                                                              | Germany shares its VAT revenue between the federation and its states                                                          |
-| A fund for shocks | Members pay into a fund and draw on it after disasters                                                     | The European Union Solidarity Fund, set up in 2002                                                                            |
+| Method | How it works |
+| ----------------- | ---------------------------------------------------------------------------------------------------------- |
+| Grants by formula | The national level distributes funds to regions by a published formula |
+| Equalisation | Pool funds to narrow differences in what places can raise at comparable rates |
+| Tax sharing | A set share of a national tax goes to regions |
+| A fund for shocks | Members pay into a fund and draw on it after disasters |
 
 ## Designing a formula
 
-* **Equalise capacity, not results.** Measure what each region could raise at a standard rate, not what it actually raises. Otherwise a region that keeps its rates low is rewarded for doing so. Canada and Switzerland both measure capacity in this way.
-* **Keep an incentive to grow.** A region should keep most of any increase in its own revenue.
+* **Compare capacity at common rates.** Otherwise a town could qualify for extra assistance simply by choosing a lower rate.
+* **Check the incentive to increase revenue.** Every additional pound withdrawn from a grant reduces what the community retains. Full equalisation may still be justified for an essential minimum.
 * **Separate need from capacity.** A region with many older residents may need more even if its capacity is average.
 * **Publish the formula and its data**, and update them on a set schedule.
 
-A charge on land values makes capacity unusually easy to measure, because assessed land values are published. The value choice that remains is how far to equalise: fully, partly or only up to a national minimum.
+Suppose North can raise £900 per person at the agreed rate and South £600. Providing the same minimum costs £850 in North and £950 in South because of longer journeys. A common fund topping both up to £900 gives South £300 and leaves it £50 short. Meeting the minimum instead costs the fund £350 per person in South, with no grant to North. Ask who contributes to the fund before judging either distribution.
+
+If South's capacity rises by £100 and the grant falls by £100, its public budget gains nothing immediately. Withdrawing only £50 leaves £50 locally but requires extra funding from elsewhere. Consider a gradual adjustment and periodic reassessment. Check who can influence measures of distance, population, costs and taxable value.
+
+[Canada's equalisation programme](https://www.canada.ca/en/department-finance/programs/federal-transfers/equalization.html) illustrates capacity-based transfers financed from federal revenues. A grant from common revenue differs from one region sending a cheque directly to another. Neither arrangement by itself ensures that the receiving government provides the service.
 
 ## Making, renewing and leaving agreements
 
 * **Make them together.** Each region should have a say, for example through a second chamber that represents the regions.
-* **Set a term.** Agreements work best with a fixed review date. Switzerland's government reports on its equalisation system every four years.
-* **Use an independent body for the numbers.** Australia's Commonwealth Grants Commission has advised on how revenue should be shared between its states since 1933.
-* **Agree in advance what happens when a region leaves**, including its share of debts and of commitments already made.
+* **Set a review date.** Long notice allows schools and hospitals to plan. A shock clause can release money earlier if the agreed test is met.
+* **Separate estimation from entitlement.** Let an independent office reproduce the figures and hear a challenge to the data. Leave the choice of guarantee to those answerable for it.
+* **Specify who can leave.** A constitutional duty may survive a region's objection. For a voluntary agreement, settle debts, notice, continuing care and outstanding appeals before withdrawal. If the riskier regions alone remain, the fund may need a compulsory contribution or a narrower guarantee. Compare [exit and continued obligations](../local-regional-and-national-decisions/choosing-where-to-live-and-the-right-to-leave.md).
 
 How revenue bases are assigned to levels is covered by [Tax](https://tax.economy2.org), and how land is valued by [Land](https://land.economy2.org).

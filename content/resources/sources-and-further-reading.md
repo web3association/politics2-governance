@@ -1,6 +1,6 @@
 # Sources and further reading
 
-The works below cover the main ideas behind these pages, from the theory of voting to recent experience with participatory budgeting, citizens' assemblies and automated decisions. Each entry has a short summary of what it offers and the pages that draw on it.
+Start with a question you want to check. The pages that make a factual claim link to the relevant law, report, study or count. The works below explain the main disagreements and how to investigate them. A model, a local experience and a controlled comparison answer different questions.
 
 ## Core reading
 
@@ -18,27 +18,31 @@ Traces how election replaced selection by lot and argues that elections were des
 
 [**Patterns of Democracy**](https://yalebooks.yale.edu/book/9780300172027/patterns-of-democracy/) **(1999), Arend Lijphart**
 
-Compares majoritarian and consensus democracies across dozens of countries and finds that consensus systems perform at least as well on most measures. Background to [governance systems compared](../governance-systems/governance-systems-compared.md). The link is to the second edition.
+Compares majoritarian and consensus arrangements. Ask which institutions occur together before attributing performance to any one feature. The link is to the second edition. See [how communities reach agreement](../governance-systems/how-communities-reach-agreement.md).
 
 ## Voting methods
 
 [**Social Choice and Individual Values**](https://yalebooks.yale.edu/book/9780300179316/social-choice-and-individual-values/) **(1951), Kenneth Arrow**
 
-Proves that no method of combining rankings can meet a short list of reasonable fairness conditions at once, founding modern social choice theory. Used in [voting methods compared](../voting-and-participation/voting-methods-compared.md). The link is to the third edition.
+Examines the conditions for combining individual rankings into a social ordering. The link is to the third edition. Compare the distinct single-winner result in [Social Choice Theory](https://plato.stanford.edu/entries/social-choice/) and [the worked count](../voting-and-participation/voting-methods-compared.md).
 
 [**Approval Voting**](https://link.springer.com/book/10.1007/978-0-387-49896-6) **(1983), Steven Brams and Peter Fishburn**
 
-The first book-length analysis of approval voting, setting out its properties and comparing it with other methods for electing a single winner. Background to [voting methods compared](../voting-and-participation/voting-methods-compared.md) and [expressive voting for public decisions](../voting-and-participation/expressive-voting-for-public-decisions.md). The link is to the second edition.
+Analyses the choice of acceptable options and incentives facing voters. The link is to the second edition. Compare [approval and ranking](../voting-and-participation/voting-methods-compared.md) with the additional [information provided by feedback](../voting-and-participation/expressive-voting-for-public-decisions.md).
 
-[**Gaming the Vote**](https://search.worldcat.org/oclc/156818830) **(2008), William Poundstone**
+[**Gaming the Vote**](https://us.macmillan.com/books/9780809048922/gamingthevote/) **(2008), William Poundstone**
 
-An accessible history of voting paradoxes and of the people who tried to design better methods. Background to [voting methods compared](../voting-and-participation/voting-methods-compared.md). The link is to its library catalogue record.
+An accessible introduction to voting paradoxes and the people who tried to design better methods. Try the [three-way comparison](../voting-and-participation/voting-methods-compared.md) before reading the proposed remedies.
 
 ## Budgets and participatory budgeting
 
-[**Proportional Participatory Budgeting with Additive Utilities**](https://arxiv.org/abs/2008.13276) **(2021), Dominik Peters, Grzegorz Pierczyński and Piotr Skowron**
+[**Proportional Participatory Budgeting with Additive Utilities**](https://proceedings.neurips.cc/paper/2021/hash/69f8ea31de0c00502b2ae571fbab1f95-Abstract.html) **(2021), Dominik Peters, Grzegorz Pierczyński and Piotr Skowron**
 
-Applies the method of equal shares to participatory budgets and shows that it gives groups of voters a share of the budget in proportion to their size. Read with the [method of equal shares website](https://equalshares.net), which explains the method and the places that have used it. Both are used in [voting on budgets and project lists](../voting-and-participation/voting-on-budgets-and-project-lists.md).
+Sets out the [formal rule and representation conditions](https://arxiv.org/pdf/2008.13276). Check what participants approve, what value each approval carries and how the remaining budget is treated. Compare the [different implementations](https://equalshares.net) with [the town's count](../voting-and-participation/voting-on-budgets-and-project-lists.md).
+
+[**Abschlussbericht zur Stadtidee 2023–2024**](https://www.stadtidee.aarau.ch/public/upload/assets/31299/Abschlussbericht%20zur%20Stadtidee%202023-2024_final_neu.pdf?fp=2) **(2025), City of Aarau**
+
+The [city's evaluation](https://www.stadtidee.aarau.ch/services/news-details.html/1948/news/10649) records submissions, voters, costs and completion at a stated date. Compare the [ballot instructions](https://www.stadtidee.aarau.ch/abstimmungsphase.html/1937), [alternative count](https://www.research-collection.ethz.ch/server/api/core/bitstreams/407fb66c-d822-427c-acf8-15ef60213d77/content#page=22) and [later register](https://www.stadtidee.aarau.ch/umsetzungsphase.html/2103) when checking [the Aarau case](../governance-in-practice/what-happened-to-the-proposals-in-aarau.md).
 
 [**Militants and Citizens**](https://www.sup.org/books/sociology/militants-and-citizens) **(2005), Gianpaolo Baiocchi**
 
@@ -46,7 +50,11 @@ A study of participatory budgeting in Porto Alegre, showing how residents of poo
 
 [**Participatory Budgeting in Brazil**](https://www.psupress.org/books/titles/978-0-271-03252-8.html) **(2007), Brian Wampler**
 
-Compares participatory budgeting in several Brazilian cities and explains why it worked well in some and not in others. Used in [participatory budgeting, citizens' assemblies and voting reforms](../governance-in-practice/participatory-budgeting-citizens-assemblies-and-voting-reforms.md) and [what the evidence establishes and what remains uncertain](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md).
+Compares participatory budgeting in several Brazilian cities. Read alongside [evidence across Brazilian municipalities](https://www.sciencedirect.com/science/article/abs/pii/S0305750X13000156) and [Porto Alegre's experience over time](https://www.wri.org/research/porto-alegre-participatory-budgeting-and-challenge-sustaining-transformative-change?page=1) to separate a change of procedure from the capacity to deliver.
+
+[**Direct Democracy and Local Public Goods**](https://www.cambridge.org/core/journals/american-political-science-review/article/abs/direct-democracy-and-local-public-goods-evidence-from-a-field-experiment-in-indonesia/FFEB414874CFF6CFEECCD9944E449B97) **(2010), Benjamin A. Olken**
+
+Compares voting and representative meetings in a field experiment. Read it with [the separate Indonesian roads study](https://www.povertyactionlab.org/evaluation/combating-corruption-community-development-indonesia) to distinguish the benefits of choosing a project from the benefits of [checking the expenditure](../delivery-accountability-and-review/following-public-money-from-approval-to-results.md).
 
 ## Deliberation and selection by lot
 
@@ -62,39 +70,43 @@ Argues that elections alone no longer give democracies enough legitimacy and mak
 
 Proposes forms of representation that are open to all citizens, including bodies chosen by lot, as an alternative to rule by elected elites. Background to [citizens' assemblies and sortition](../governance-systems/citizens-assemblies-and-sortition.md).
 
-[**Innovative Citizen Participation and New Democratic Institutions**](https://doi.org/10.1787/339306da-en) **(2020), OECD**
+[**Innovative Citizen Participation and New Democratic Institutions**](https://www.oecd.org/en/publications/innovative-citizen-participation-and-new-democratic-institutions_339306da-en.html) **(2020), OECD**
 
-Reviews nearly 300 deliberative processes with randomly selected citizens and sets out good practice for running them. Background to [citizens' assemblies and sortition](../governance-systems/citizens-assemblies-and-sortition.md) and [participatory budgeting, citizens' assemblies and voting reforms](../governance-in-practice/participatory-budgeting-citizens-assemblies-and-voting-reforms.md).
+Collects examples of deliberative bodies. The [evaluation guidance](https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/11/evaluation-guidelines-for-representative-deliberative-processes_10b0cea1/10ccbfcb-en.pdf#page=33) helps ask who took part, how discussions were run and what happened afterwards. Compare [a standing dialogue](https://www.buergerdialog.be/haeufige-fragen/) with [a parliamentary petition](https://petition.parliament.uk/help).
 
 ## Direct democracy
 
-[**Swiss Democracy**](https://link.springer.com/book/10.1007/978-3-030-63266-3) **(1994), Wolf Linder**
+[**Swiss Democracy**](https://link.springer.com/book/10.1007/978-3-030-63266-3) **(2021, fourth edition), Wolf Linder and Sean Mueller**
 
-Explains how Swiss direct democracy, federalism and power-sharing work together, and what they have meant for a diverse country. Background to [direct democracy in Switzerland](../governance-in-practice/direct-democracy-in-switzerland.md). The link is to the fourth edition, written with Sean Mueller, which is free to read.
+Explains how federalism, power-sharing and direct democracy interact. Use the [Federal Constitution](https://www.parlament.ch/centers/documents/en/20220228_BV-en.pdf) to check the particular votes described in [the Swiss example](../governance-in-practice/direct-democracy-in-switzerland.md).
 
 [**Does Direct Democracy Reduce Public Debt?**](https://ideas.repec.org/a/kap/pubcho/v109y2001i3-4p347-70.html) **(2001), Lars Feld and Gebhard Kirchgässner**
 
-Finds that Swiss municipalities where voters must approve budgets or borrowing tend to have lower public debt. Used in [direct democracy in Switzerland](../governance-in-practice/direct-democracy-in-switzerland.md) and [what the evidence establishes and what remains uncertain](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md). Published in Public Choice.
+Examines debt in 134 Swiss municipalities in 1990. Compare [a study of spending and voter preferences](https://www.sciencedirect.com/science/article/pii/S0176268013000712) before drawing a conclusion about the effect of fiscal referendums.
 
 ## Delegation
 
 [**Voting Behaviour and Power in Online Democracy**](https://arxiv.org/abs/1503.07723) **(2015), Christoph Kling and others**
 
-Studies delegated voting in Germany's Pirate Party and finds that a small number of members gathered large numbers of delegated votes. Used in [delegative democracy](../governance-systems/delegative-democracy.md), [flexible delegation](../voting-and-participation/flexible-delegation.md) and [participatory budgeting, citizens' assemblies and voting reforms](../governance-in-practice/participatory-budgeting-citizens-assemblies-and-voting-reforms.md).
+Examines delegated voting in Germany's Pirate Party. Compare the [recorded outcomes with delegated votes removed](https://arxiv.org/pdf/1503.07723#page=7) and the limitations of that exercise in [delegative democracy](../governance-systems/delegative-democracy.md).
 
-## Automated decisions and AI
+[**Liquid Democracy. Two Experiments on Delegation in Voting**](https://arxiv.org/abs/2212.09715) **(2022 preprint), Victoria Mooers and colleagues**
 
-[**Humans and Automation: Use, Misuse, Disuse, Abuse**](https://doi.org/10.1518/001872097778543886) **(1997), Raja Parasuraman and Victor Riley**
+The [experiments](https://arxiv.org/html/2212.09715v3) test the use of delegation when some participants have better information. Ask how the test would change for a disagreement over values. See [flexible delegation](../voting-and-participation/flexible-delegation.md).
+
+## Automated decisions and superintelligence
+
+[**Humans and Automation: Use, Misuse, Disuse, Abuse**](https://journals.sagepub.com/doi/10.1518/001872097778543886) **(1997), Raja Parasuraman and Victor Riley**
 
 A foundational study of how people come to rely too much, or too little, on automated systems. Used in [keeping human confirmation meaningful](../superintelligence-and-public-decisions/keeping-human-confirmation-meaningful.md). Published in Human Factors.
 
-[**Automating Inequality**](https://academic.macmillan.com/academictrade/9781250215789/automatinginequality) **(2018), Virginia Eubanks**
+[**Automating Inequality**](https://us.macmillan.com/books/9781250215789/automatinginequality/) **(2018), Virginia Eubanks**
 
 Examines automated systems used to manage welfare and child protection in the United States, and the harm they caused to poor families. Background to [automated decisions in government](../governance-in-practice/automated-decisions-in-government.md).
 
-[**Unprecedented Injustice**](https://www.tweedekamer.nl/kamerleden_en_commissies/commissies/pok) **(2020), Parliamentary Committee of Inquiry into Childcare Benefits**
+[**Ongekend onrecht**](https://www.tweedekamer.nl/kamerleden_en_commissies/commissies/pok) **(2020), Dutch parliamentary inquiry into childcare benefits**
 
-The Dutch parliamentary inquiry into the childcare benefits scandal, describing how parents were wrongly treated as fraudsters and why warnings went unheeded. Used in [automated decisions in government](../governance-in-practice/automated-decisions-in-government.md). The report is in Dutch, under the title Ongekend onrecht.
+Read the [parliamentary findings](https://www.tweedekamer.nl/nieuws/persberichten/grondbeginselen-rechtstaat-geschonden) alongside the [data protection authority's findings on nationality](https://autoriteitpersoonsgegevens.nl/en/current/methods-used-by-dutch-tax-administration-unlawful-and-discriminatory). Each addresses a distinct part of [the failure](../governance-in-practice/automated-decisions-in-government.md).
 
 [**Report of the Royal Commission into the Robodebt Scheme**](https://robodebt.royalcommission.gov.au/publications/report) **(2023), Royal Commission into the Robodebt Scheme**
 
@@ -102,10 +114,28 @@ The Australian inquiry into the automated debt recovery scheme, setting out how 
 
 [**Artificial Intelligence Act**](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) **(2024), European Union**
 
-The EU regulation on artificial intelligence, which sets requirements for high-risk systems, including human oversight, transparency and record-keeping. Used in [keeping human confirmation meaningful](../superintelligence-and-public-decisions/keeping-human-confirmation-meaningful.md).
+[Article 14](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14) addresses oversight of high-risk systems. Compare [Article 22 of the General Data Protection Regulation](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679) and the practical [test for confirmation](../superintelligence-and-public-decisions/keeping-human-confirmation-meaningful.md).
+
+[**Experimental evidence on the productivity effects of generative artificial intelligence**](https://pubmed.ncbi.nlm.nih.gov/37440646/) **(2023), Shakked Noy and Whitney Zhang**
+
+Tests writing tasks, one starting point for [comparing help with preparation](../superintelligence-and-public-decisions/which-public-decisions-superintelligence-could-take-on.md). The paper leaves open whether an office should delegate any public power.
 
 ## Capture and accountability
 
-[**The Theory of Economic Regulation**](https://doi.org/10.2307/3003160) **(1971), George Stigler**
+[**The Theory of Economic Regulation**](https://ideas.repec.org/a/rje/bellje/v2y1971ispringp3-21.html) **(1971), George Stigler**
 
-Argues that industries often shape the regulation meant to control them, and explains why this happens. Used in [capture and concentrated influence](../delivery-accountability-and-review/capture-and-concentrated-influence.md). Published in the Bell Journal of Economics and Management Science.
+Offers an explanation for the influence of interested industries. Compare the [OECD's treatment of integrity rules and their enforcement](https://www.oecd.org/en/publications/anti-corruption-and-integrity-outlook-2024_968587cd-en/full-report/component-7.html) and [how to distinguish influence from a justified decision](../delivery-accountability-and-review/capture-and-concentrated-influence.md).
+
+[**Mexico Declaration on SAI Independence**](https://www.issai.org/pronouncements/intosai-p-10-mexico-declaration-on-sai-independence/) **(2007), INTOSAI**
+
+Sets out safeguards for public auditors. Test what each allows a reviewer to do in [a dispute just before contract renewal](../delivery-accountability-and-review/who-checks-the-watchdogs.md).
+
+## Local power and collective action
+
+[**Beyond Markets and States**](https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf) **(2009), Elinor Ostrom**
+
+Examines how people organise collective action across multiple centres of authority. Compare [the case for local decisions](../local-regional-and-national-decisions/the-case-for-local-and-regional-decisions.md) with [shared delivery](../local-regional-and-national-decisions/sharing-a-decision-between-levels.md) and a common standard.
+
+[**Federalism of scale**](https://www.oecd.org/en/publications/federalism-of-scale_dfbf2d06-en.html) **(2026), A. Montes Nebreda and N. Urrutia**
+
+Compares ways of providing services at an appropriate scale. Use it to examine the difference between merging authorities and sharing [a particular service](../local-regional-and-national-decisions/how-to-choose-the-right-level.md).

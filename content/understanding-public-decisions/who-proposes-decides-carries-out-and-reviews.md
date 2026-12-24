@@ -13,7 +13,7 @@ A single public decision involves several distinct roles. Keeping them apart whe
 | Role         | What it involves                                 | Typical holders                                                | Risk when combined with deciding                    |
 | ------------ | ------------------------------------------------ | -------------------------------------------------------------- | --------------------------------------------------- |
 | Proposing    | Putting a question and its options on the agenda | Representatives, residents through initiatives, agencies       | The decider frames the choice to suit itself        |
-| Advising     | Supplying evidence and analysis                  | Experts, agencies, AI systems                                  | Advice bends towards what the decider wants to hear |
+| Advising | Supplying evidence and analysis | Specialists, users, agencies and superintelligence | Advice reflects only the preferred option |
 | Deciding     | Authorising the choice                           | Voters, representatives, assemblies, agencies within a mandate | —                                                   |
 | Carrying out | Delivering what was decided                      | Public bodies and contractors                                  | Failures go unreported                              |
 | Monitoring   | Watching results against the aim                 | Auditors, statisticians, the public                            | Poor results are explained away                     |
@@ -25,12 +25,7 @@ For small, low-stakes and easily reversed decisions, combining roles is efficien
 
 ## When review must be independent
 
-Review should be independent of the decision-maker when:
-
-* the decision-maker has a financial or political interest in the result
-* individual rights or livelihoods are at stake
-* an error would be serious or hard to reverse
-* the same body designed the rule and is now applying it to a case.
+Arrange review outside the original office when its members have an interest in the result, individual rights or livelihoods are at stake, or an error would be serious or hard to reverse. If one office both designed and applied the rule, give the reviewer access to the reasoning behind both steps. A small community can [share a reviewer](../delivery-accountability-and-review/who-checks-the-watchdogs.md) with others.
 
 ## Separating proposal from decision
 
@@ -38,12 +33,12 @@ Whoever sets the agenda can shape the outcome, even under a fair vote. Initiativ
 
 ## Separating advice from decision
 
-Advice is most useful when it is published, even when the decider does not follow it. Expert agencies with their own mandate, and AI analysis whose inputs and assumptions are public, keep advice from being quietly shaped to the decision already preferred. See [expert agencies and independent bodies](../governance-systems/expert-agencies-and-independent-bodies.md).
+Publish the advice, assumptions, disagreements and reasons for acting differently where privacy permits. If the sponsor chooses every question, a second analysis may simply repeat the first omission. Let an independent [expert body](../governance-systems/expert-agencies-and-independent-bodies.md) or affected group propose a different test.
 
-## Roles for AI systems
+## Roles for superintelligence
 
-AI systems can advise, carry out and monitor. They can decide only within a mandate that people have set. Reviewing mistakes, and above all reviewing the AI system's own mistakes, should stay with people who are independent of whoever runs it. See [mandates: objectives, limits and when to return to people](../superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md).
+A public body could use superintelligence to compare timetables, issue authorised instructions or look for missed journeys. Name the official responsible for each use. If the same system prepares and reviews a proposal using the same incomplete shift list, both may miss the same workers. Obtain independent evidence and [test the ability to withdraw authority](../superintelligence-and-public-decisions/can-people-take-back-control-in-time.md).
 
 ## The roles in the evening-bus example
 
-In [a simple worked example](../introduction/a-simple-worked-example.md), a resident and the town council propose; the region's planners and an AI system advise; residents decide the budget and regional representatives decide the standard; the regional transport authority and its operator carry the decision out; the public record lets anyone monitor it; and contract enforcement and representatives handle review.
+In [the evening bus case](../introduction/a-simple-worked-example.md), a worker proposes a change and planners compare routes. Residents decide the project budget within the council's authority. The council commissions the service, the operator runs it and users help check actual journeys. An independent reviewer can require a fresh assessment. The body that set the minimum must answer a request to change it.

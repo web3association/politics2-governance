@@ -17,10 +17,10 @@ Some decisions are best taken by specialists working at arm's length from electe
 | A valuation office      | The valuation method and the purpose of each valuation | The value of each property                                                                                          |
 | An electoral commission | The election law                                       | How elections are run, and enforcement of funding rules                                                             |
 | A boundary commission   | The criteria for constituencies                        | Where the boundaries go                                                                                             |
-| A fiscal council        | Its remit to forecast and report                       | Independent forecasts of the public finances, as the UK's Office for Budget Responsibility has published since 2010 |
+| A fiscal council | A duty to forecast and report | The assessment to publish, without authority to adopt a budget |
 | A competition authority | Competition law                                        | Whether a merger may proceed                                                                                        |
 
-The Bank of England has set interest rates since 1997 to meet an inflation target chosen by the government, a model that many countries have copied.
+The [Bank of England's discussion of the 2025 remit](https://www.bankofengland.co.uk/bank-insights/2026/the-mpcs-remit-and-trade-off-management) explains the 2% inflation target and the short-term trade-offs after a shock. The target alone cannot determine the speed of adjustment. Ask who is entitled to decide how much disruption to accept in the meantime.
 
 ## When delegation to experts makes sense
 
@@ -29,17 +29,17 @@ The Bank of England has set interest rates since 1997 to meet an inflation targe
 * **Specialist knowledge** is needed and is hard for a general assembly to hold.
 * **Fairness demands distance.** Representatives should not draw their own constituency boundaries or run their own elections.
 
-Delegation does not suit value choices. When an agency's decisions start to settle who wins and who loses in ways its mandate did not foresee, the question should return to elected bodies.
+Delegation does not suit value choices. Extending it to them would move towards technocracy, in which specialists choose the goals as well as the means. When an agency's decisions start to settle who wins and who loses in ways its mandate did not foresee, the question should return to elected bodies.
 
 ## Keeping experts accountable
 
-In his 2018 book Unelected Power, Paul Tucker, a former deputy governor of the Bank of England, set out principles for delegating to independent agencies. Most can be reduced to six practices:
+Separate the case for specialist advice from the case for independent power. A ministry could employ the same experts and publish their recommendation. Independence has a stronger claim if ministers could suppress unwelcome findings or change a promised rule for immediate gain. Where the agency can compel people, add the following protections.
 
 1. **A clear, narrow mandate** set by elected representatives, with measurable goals.
 2. **Published reasons** for each significant decision.
 3. **Regular reporting** to, and questioning by, representatives.
 4. **Open appointments** to fixed terms, with removal only on stated grounds.
-5. **An override procedure.** Elected representatives can direct the body in exceptional circumstances, openly and with reasons. The UK Treasury holds such a power over the Bank of England's interest-rate decisions.
+5. **A lawful way to intervene.** Specify who can suspend the mandate and what must be published. Keep ministers out of individual cases when insulation from political pressure is the purpose of the office.
 6. **Review of the mandate** at set intervals.
 
 ## Risks
@@ -48,4 +48,4 @@ In his 2018 book Unelected Power, Paul Tucker, a former deputy governor of the B
 * **Drift.** An agency can gradually take on choices its mandate never gave it.
 * **Weak legitimacy.** When an agency's decisions hurt people, its distance from voters can make them harder to accept.
 
-The same questions arise when AI systems take on public decisions. [Mandates: objectives, limits and when to return to people](../superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md) applies these lessons to them.
+Follow a disputed appointment through [who checks the watchdogs](../delivery-accountability-and-review/who-checks-the-watchdogs.md). Compare an agency's discretion with [the limits on superintelligence](../superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md). In both cases give a named body authority to stop an action before it causes irreversible harm.

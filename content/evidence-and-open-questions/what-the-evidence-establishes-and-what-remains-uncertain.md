@@ -1,45 +1,68 @@
 ---
-description: >-
-  Which claims about local experimentation, standard revenue rules, voting
-  methods, delegation and AI-assisted government are well established, contested
-  or untested, and what would count against each.
+description: "How to distinguish a proof, an observed failure, a likely effect and a reason to adopt a reform."
 ---
 
 # What the evidence establishes and what remains uncertain
 
-Proposals for how public decisions are made rest on claims of very different strength. Some are well established, some are contested and some have not been tested at all. Setting out which is which, and what would count against each claim, helps readers judge the proposals and shows where more evidence is needed.
+A majority can act fairly under one voting rule and lose under another. A worked count can prove that possibility. Finding out which rule usually serves a community better requires evidence about what people propose, how they vote and what happens afterwards.
 
-## Well established
+## What follows from the rules?
 
-| Claim                                                                       | Evidence                                                                                | What would count against it                                                                        |
-| --------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| No voting method is perfect, and the choice of method can change the result | Mathematical results by Arrow and by Gibbard and Satterthwaite, and many real elections | Nothing, as a matter of mathematics; the open question is which weaknesses matter most in practice |
-| Turnout quorums encourage opponents to abstain                              | Repeated failures of Italian referendums on low turnout                                 | Quorums that do not lower turnout among opponents                                                  |
-| Proportional rules give smaller groups a fair share of a budget             | Aarau, Wieliczka and simulations                                                        | Proportional rules producing less fair results in real use                                         |
-| Randomly selected citizens can deliberate well on complex questions         | Deliberative polls and citizens' assemblies in many countries                           | Assemblies routinely steered by their organisers or by experts                                     |
-| People over-rely on automated recommendations                               | Studies of automation bias in aviation, medicine and administration                     | Reviewers catching errors at the same rate with or without a recommendation                        |
-| Automated decisions at scale can cause mass harm when appeals are weak      | The Dutch childcare benefits scandal and Robodebt                                       | Large automated systems running for years with errors caught and corrected quickly                 |
+| Claim | What establishes it? | Where does the argument stop? |
+| --- | --- | --- |
+| The same rankings can produce three different winners | [Count the 100 ballots](../voting-and-participation/voting-methods-compared.md) | The example cannot tell us how often this matters or which winner people ought to prefer |
+| An opponent can help a referendum pass by turning up | [The turnout quorum calculation](../voting-and-participation/referendums-thresholds-and-quorums.md) | A reason to abstain does not establish how many people will act on it |
+| Equal shares can protect a cohesive minority's affordable project | [The rule, ballots and spending balances](../voting-and-participation/voting-on-budgets-and-project-lists.md) | The particular argument needs shared approvals, sufficient funds and a specified rule. It establishes no right to an unaffordable project |
+| A proposal backed by 39 out of 100 residents can bind all 100 | [Count the votes in three states](../international-governance/decision-rules-and-voting-weight-between-nations.md) and then count each state's whole population on its winning side | Formal voting weight cannot measure effective bargaining power |
 
-## Contested
+A proof can fail through a mistake or because an assumption is absent. A popular outcome under different assumptions cannot overturn the proof. Check [what the voting theorems actually require](../voting-and-participation/voting-methods-compared.md) before drawing a general conclusion.
 
-| Claim                                            | Evidence                                                                             | Why it is contested                                                                                                                                            |
-| ------------------------------------------------ | ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Direct democracy restrains spending and debt     | Swiss cantons where voters must approve large spending tend to spend and borrow less | Places that choose direct democracy may differ in other ways                                                                                                   |
-| Participatory budgeting improves services        | Studies of Brazilian cities have linked it to lower infant mortality                 | Effects vary widely, and cities that adopt it may differ from those that do not                                                                                |
-| Local and regional decisions improve services    | Many successful local experiments that others later adopted                          | Other studies find wider inequality between areas and duplicated costs                                                                                         |
-| Standard revenue rules reduce political conflict | Formula-based systems in several countries                                           | Disputes may move into valuations and formulas. See [does standardisation reduce discretion or move it?](does-standardisation-reduce-discretion-or-move-it.md) |
+## What has happened at least once?
 
-## Untested
+[Aarau](../governance-in-practice/what-happened-to-the-proposals-in-aarau.md) demonstrates that a town can run a points ballot with equal shares and publish implementation costs. An alternative count on the same ballots demonstrates sensitivity to the rule. Neither establishes that every group benefited.
 
-| Claim                                                              | Closest evidence                                                                                                   | What would test it                                                                                                                                                                |
-| ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Flexible delegation works for a town or nation                     | Small trials, such as the German Pirate Party's, where a few delegates gathered large weight                       | A binding trial at town scale, with caps, expiry and published results                                                                                                            |
-| Optional expressive feedback improves public decisions             | Consultations and surveys collect reasons, but standard feedback labels alongside public votes have not been tried | Temperature checks and advisory votes that measure whether proposals improve between stages and whether feedback stays private                                                    |
-| AI can safely act within mandates on evidence-led public decisions | Narrow automated systems, with mixed records                                                                       | Staged trials with measures published in advance, as set out in [from advice to authorised action](../superintelligence-and-public-decisions/from-advice-to-authorised-action.md) |
-| AI assistants help voters make better-informed choices             | Tools that map opinion, such as Pol.is in Taiwan, and small studies of AI summaries                                | Trials comparing voters with and without assistants on knowledge and satisfaction                                                                                                 |
+[Robodebt and the Dutch childcare benefits case](../governance-in-practice/automated-decisions-in-government.md) demonstrate ways whole groups can be harmed. A successful automated service elsewhere cannot undo those findings. To ask whether automation usually reduces severe error, define the services, severity and time period. Compare the number harmed per eligible person with the best feasible manual or rules-based service, including missed applicants and how long a remedy took.
 
-## Keeping the evidence up to date
+The [OECD survey on trust](https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2024-results_9a20554b-en/full-report/executive-summary_7c5c9309.html) reports how much influence people feel they have. Follow actual proposals to see whether officials answered, whether a missing alternative was considered and whether a decision changed. A rise in complaints could indicate more mistakes or easier access to help.
 
-Claims should be revised as evidence arrives. Places that try these ideas should publish their results, including failures, and set out in advance what would count as success. Independent researchers should be able to use the data, with personal information protected.
+## Which effects might travel?
 
-The background to these debates is covered in [a short history of governance and voting](../background/a-short-history-of-governance-and-voting.md), and the studies behind them in [sources and further reading](../resources/sources-and-further-reading.md).
+* **Direct participation.** In [Indonesia](https://www.cambridge.org/core/journals/american-political-science-review/article/abs/direct-democracy-and-local-public-goods-evidence-from-a-field-experiment-in-indonesia/FFEB414874CFF6CFEECCD9944E449B97), random assignment helps separate the effect of voting from the characteristics of villages that would normally choose it. Stronger knowledge and satisfaction need not mean better services. Test the same outcomes where participation costs or choices differ.
+* **Scrutiny.** [More intensive audits of roads](https://www.povertyactionlab.org/evaluation/combating-corruption-community-development-indonesia) reduced estimated missing expenditure. Compare the cost of inspection with the loss prevented. Investigate whether spending moves to activities outside the audit.
+* **Public budgets.** [Brazilian municipal data](https://www.sciencedirect.com/science/article/abs/pii/S0305750X13000156) link participatory budgeting with changes in services and infant mortality. [Porto Alegre's later difficulties](https://www.wri.org/research/porto-alegre-participatory-budgeting-and-challenge-sustaining-transformative-change?page=1) make implementation and political support important conditions to test. Both differ from a one-off project ballot.
+* **Referendums.** [Swiss evidence](../governance-in-practice/direct-democracy-in-switzerland.md) raises a selection problem. Places that choose spending referendums may already prefer restraint. A short-run scheduling effect and long-term changes in [turnout](../voting-and-participation/how-much-attention-can-people-give.md) answer different questions.
+* **Assemblies.** [Deliberative polls](https://deliberation.stanford.edu/publications/when-people-speak) and [completed assemblies](../governance-in-practice/participatory-budgeting-citizens-assemblies-and-voting-reforms.md) show that randomly selected people can examine a complex question together and revise their views. They leave open how much depends on who chose the question and the briefing. Compare an assembly with a committee given the same time and staff.
+* **Checking a machine's work.** [Research on automation](https://journals.sagepub.com/doi/10.1518/001872097778543886) describes people accepting recommendations they should have questioned, and ignoring some they should have used. Whether a public office shares the problem depends on workload, training and the consequences of disagreeing. [Known mistakes in a rehearsal](../superintelligence-and-public-decisions/keeping-human-confirmation-meaningful.md) can measure it.
+* **Delegation.** [Voting records and experiments](../governance-systems/delegative-democracy.md) reveal concentration and the risk of too few independent judgements. They leave the effect on expression of personal values open. Compare busy participants with people who never appoint anyone.
+
+## What remains untested
+
+These proposals rest on reasoning and partial evidence. None of the sources cited here tests one of them in full.
+
+| Proposal | Closest evidence | What would test it |
+| --- | --- | --- |
+| Binding delegation by subject across a town or nation | [Party records and laboratory experiments](../governance-systems/delegative-democracy.md) | A binding trial on separable questions, with limits on concentration, expiry dates and published results |
+| Standard feedback labels alongside a public vote | Consultations and surveys that collect reasons | [Temperature checks](../voting-and-participation/expressive-voting-for-public-decisions.md) that measure whether proposals improve between stages and whether feedback stays private |
+| Confidence levels and a way to reject every option | [The logic of the count](../voting-and-participation/expressive-voting-for-public-decisions.md#expressive-approval-voting) | Advisory votes counted with and without each addition, including how voters say they used it |
+| Superintelligence acting within a public mandate | [Automated services](../governance-in-practice/automated-decisions-in-government.md) following narrower rules, some of which caused serious harm | [Staged trials](../superintelligence-and-public-decisions/from-advice-to-authorised-action.md) judged by measures published in advance |
+| Assistants that help voters express their own preferences | [Mapping opinion in Taiwan](../superintelligence-and-public-decisions/ai-assistance-for-voters-and-representatives.md#mapping-views-across-a-community) | Voters assigned with and without an assistant, compared on knowledge, privacy and whether the ballot matched their stated preference |
+| Withdrawing a system's authority during a real dispute | Rehearsals and [recovery plans](../superintelligence-and-public-decisions/monitoring-fail-safes-and-recovery.md) | [A timed exercise](../superintelligence-and-public-decisions/can-people-take-back-control-in-time.md) in which the operator contests the withdrawal |
+
+An untested proposal can still have the strongest case. It calls for a smaller first step, an easy way back and a result that could change the advice.
+
+## What would change the recommendations?
+
+| Starting judgement | Evidence that would favour a different choice |
+| --- | --- |
+| Keep the decision close to those affected | A shared provider preserves local choice and improves access or reduces costs enough to justify pooling the work |
+| Require reasons and a route past refusal | If viable alternatives still disappear after independent review, try a stronger trigger for a hearing, a costed place or a vote |
+| Trial extra feedback separately | Drop labels that add no useful alternatives beyond interviews or expose private choices. Keep them where repeated revisions improve at low cost |
+| Keep binding delegation conditional | Extend it only where more intended preferences count with less effort, concentration remains acceptable and private withdrawal works in time |
+| Use a published formula for similar recurring cases | Prefer a reasoned hearing where the [formula moves discretion](does-standardisation-reduce-discretion-or-move-it.md) to less visible decisions and worsens outcomes for exceptional cases |
+| Prefer advice where mistakes cannot be reversed | Consider bounded action when independent checks establish a worthwhile gain and [withdrawal under pressure](../superintelligence-and-public-decisions/can-people-take-back-control-in-time.md) protects people |
+
+## Keep the original population in view
+
+Decide which result would reverse the recommendation before seeing it. Record the time, funds, comparison service, starting population and who leaves. Ask who benefits when an average improves and who loses at the same time. Publish failures, costs and dissent as well as the preferred conclusion.
+
+A hearing, a ballot and a new review office may each work well in isolation. [Test the combination](../worked-examples/moving-to-new-arrangements-in-stages.md) with one staffing budget, one electoral deadline and one serious dispute. If an extra institution adds no benefit once the simpler repair works, leave it out.

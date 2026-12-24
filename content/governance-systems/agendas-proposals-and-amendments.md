@@ -1,47 +1,37 @@
 ---
-description: >-
-  Who can put a question on the agenda, offer alternatives, amend a proposal or
-  send it back, and why this can matter as much as the counting rule.
+description: "How the shortlist, the order of decisions and the default can determine what wins."
 ---
 
 # Agendas, proposals and amendments
 
-Before anyone votes, someone decides what the question is and which options appear. That power over the agenda can shape the result as much as the counting rule does. A fair system spreads it, so that no single person or body controls which choices people are allowed to make.
+Suppose 35 people prefer a new bus route to longer library hours and library hours to a park. Another 33 prefer the library, then the park, then the bus. The remaining 32 prefer the park, then the bus, then the library. All three cost the same. Only one can be funded.
 
-## Why the agenda matters
+## A majority for every option
 
-* **Which options appear.** A choice between two options can hide a third that most people would prefer.
-* **The order of votes.** When options are voted on in pairs, the order can change the winner. The political scientist Richard McKelvey showed in 1976 that when a choice has several dimensions, whoever controls the order of votes can, in principle, lead a majority to almost any outcome.
-* **The default.** If no proposal passes, the status quo usually wins, which gives an advantage to whoever benefits from it.
-* **Gatekeeping.** A committee that never schedules a proposal can kill it without a vote.
+| Pair put to a vote | Who prefers the winner? | Result |
+| --- | --- | --- |
+| Bus against library | The 35 who put the bus first and the 32 who put the park first | Bus wins 67–33 |
+| Library against park | The 33 who put the library first and the 35 who put the bus first | Library wins 68–32 |
+| Park against bus | The 32 who put the park first and the 33 who put the library first | Park wins 65–35 |
 
-## Who can put a question on the agenda
+If the first contest is between bus and library, the park beats the surviving bus. Start with library against park and the bus wins. Start with park against bus and the library wins. Nobody has changed their ranking. This is a majority cycle, often called [Condorcet's paradox](https://plato.stanford.edu/entries/social-choice/). It is possible even when voters know exactly what each option costs.
 
-| Route                | How it works                                                | Example                                                                                                                       |
-| -------------------- | ----------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Representatives      | Members propose laws and motions                            | Bills introduced in a legislature                                                                                             |
-| Citizens' initiative | Residents gather signatures to force a vote                 | Swiss initiatives                                                                                                             |
-| Petition             | Residents gather signatures to force a response or a debate | UK parliamentary petitions, which receive a government response at 10,000 signatures and are considered for debate at 100,000 |
-| Citizens' assembly   | A random sample chooses or frames questions                 | The permanent citizens' council of the German-speaking Community of Belgium                                                   |
-| Automatic trigger    | A rule reopens a question when a condition is met           | A review when revenue falls well short of its target                                                                          |
+An organiser expecting sincere votes can steer this sequence. Voters anticipating the last contest may vote strategically in the first, so the organiser cannot rely on getting that result. Publish the procedure before knowing which proposal benefits. A ranked ballot with a specified rule for cycles removes the chair's discretion over the sequence. It still requires a choice about how to resolve a cycle.
 
-## Offering alternatives and amending
+## Who can get an alternative considered?
 
-* **Counter-proposals.** Representatives can put their own alternative on the ballot beside a citizens' initiative, as in Switzerland, so voters can choose a middle way.
-* **Amendments** let a proposal be improved before the final vote, but can also be used to wreck it. Rules on which amendments are allowed, and in what order, should be published in advance.
-* **The single-subject rule.** Many US states require each ballot measure to deal with one subject, so that an unpopular change cannot be hidden inside a popular one.
-* **Sending a decision back.** Voters should be able to reject all the options and ask for better ones. See [expressive voting for public decisions](../voting-and-participation/expressive-voting-for-public-decisions.md).
+Representatives can bargain over a package. Residents can petition for a hearing, start an initiative where local rules allow it or ask a citizens' panel to examine an omission. A missed service standard can automatically reopen a question. Give people a [route around a blocked agenda](../participation/what-if-nobody-will-consider-my-proposal.md) before asking them to vote.
 
-## When proposals become abundant
+Retain the current arrangement as an option and state its cost. If doing nothing means a contract lapses in June, show the service people would actually have in July. A vote to reject a proposal may simply let that service end.
 
-AI tools make drafting proposals cheap. A town could soon face hundreds of well-written proposals instead of a handful. The bottleneck then shifts from producing options to shortlisting them fairly. This needs clear rules for which proposals advance, voting methods that can handle many options and safeguards against flooding the agenda. See [matching the voting method to the decision and its scale](../voting-and-participation/matching-the-voting-method-to-the-decision-and-its-scale.md).
+## When should questions be separated?
 
-## Principles for a fair agenda
+A popular playground bundled with an unrelated parking restriction can force parents to accept a rule they oppose. Split the votes. Conversely, separating a new route from the money to run it can produce two incompatible instructions. Offer complete, costed alternatives or make the second decision conditional on the first.
 
-1. Publish the agenda and the rules for amendments in advance.
-2. Give more than one body the power to propose.
-3. Let voters see and choose among real alternatives, including rejecting all of them.
-4. Stop any single gatekeeper from blocking a proposal indefinitely.
-5. Record who proposed each option and who changed it.
+Permit amendments on published terms. A clerk should identify which parts change, obtain a fresh costing and allow time for objections. Give a reviewer power to restore an unfairly excluded amendment. When an amendment changes which delegation applies, [notify the people who delegated](../voting-and-participation/flexible-delegation.md) before the deadline.
 
-Who may propose each kind of decision is listed in [representation and participation](../the-decision-catalogue/representation-and-participation.md).
+## Who gets to frame the problem?
+
+A question about which software to buy can exclude the cheaper option of evening classes. If superintelligence makes drafting cheap, the scarce work becomes checking feasibility and hearing challenges. Compare a sample of original submissions with the [public summary](../superintelligence-and-public-decisions/large-scale-consultation.md). Distinguish a thousand copies of one proposal from a thousand independent estimates of its effects.
+
+Let participants reject an inadequate set of choices. Say in advance whether that triggers a new shortlist, a return to representatives or the existing policy. A right to reject becomes a delaying tactic if it can be used repeatedly without a deadline or an interim decision.

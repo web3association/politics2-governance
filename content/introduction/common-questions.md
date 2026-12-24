@@ -1,47 +1,69 @@
 ---
-description: >-
-  Short answers to the questions most often raised, with links to the pages that
-  explain each point in full.
+description: "Short answers about public influence, local choice, voting, delegation and how decisions can be put right."
 ---
 
 # Common questions
 
-## Now that voting is cheap, why not vote on everything?
+## What can I do if the council ignores a problem?
 
-Cheap voting removes one cost but not the others. Most people lack the time to study every question, turnout falls when votes are frequent, and many decisions turn on evidence or on applying a rule rather than on preference. Votes are most valuable for value choices and for authorising the rules that settle everything else. See [when should a decision go to a vote?](../voting-and-participation/when-should-a-decision-go-to-a-vote.md)
+Describe what happened, even if you have no solution. A workable arrangement gives you [a contact, an answer date and a way past a refusal](../participation/what-if-nobody-will-consider-my-proposal.md). Ask for the omitted option or estimate to be checked before the decision closes. A complaint about a service already owed should never depend on collecting signatures.
 
-## Isn't calling something a calculation just hiding a value choice?
+## What if I work here but live elsewhere?
 
-It can be. That is why every decision is placed by what would settle it, with a stated reason and the assumption that would change its place. A rate set by formula is a calculation only once people have chosen the formula, and that choice stays open to challenge. See [from value choice to calculation](../understanding-public-decisions/from-value-choice-to-calculation.md) and [does standardisation reduce discretion or move it?](../evidence-and-open-questions/does-standardisation-reduce-discretion-or-move-it.md)
+Ask which part of the decision affects you. Anyone relying on the service needs a way to raise a problem and challenge a mistake. Sharing a cost, losing a connection or being subject to a lasting rule can strengthen the case for [a formal share in the decision](../voting-and-participation/who-votes-and-with-what-weight.md).
+
+## If I live here, can I vote?
+
+A town may include habitual residents in a budget vote even if national elections are reserved for citizens. Where a [work invitation keeps being renewed](../voting-and-participation/who-votes-and-with-what-weight.md#what-changes-when-a-worker-stays), ask who can be held to account for the terms of residence. A council vote gives no control over a national minister. An independent appeal can protect a worker today while the case for changing the electorate is heard.
+
+## Can a people govern itself if its members are outnumbered?
+
+It can elect its own assembly with the power and funding to run its schools. A district majority might otherwise take that authority away, even with every vote counted equally. [Northvale's school vote](../participation/self-government-within-a-wider-majority.md#who-can-transfer-control-of-the-schools) shows how separate consent can protect that power while all citizens keep equal rights in ordinary elections. Control of [future settlement](../participation/self-government-within-a-wider-majority.md#who-controls-settlement) needs its own agreement.
 
 ## Why should every vote count equally when some people pay more tax?
 
-Membership of a political community is rarely chosen and is costly to leave, and public decisions bind everyone in it. Weighting votes by tax paid would weight them by land and money holdings, letting wealth buy influence over the rules that govern everyone. See [who votes and with what weight](../voting-and-participation/who-votes-and-with-what-weight.md).
-
-## Doesn't local choice create a postcode lottery?
-
-Only where a difference should not exist. Universal protections and national floors apply everywhere. Above them, differences between towns and regions are the point: communities can choose what suits them, and others can learn from the results. See [the case for local and regional decisions](../local-regional-and-national-decisions/the-case-for-local-and-regional-decisions.md) and [sharing a decision between levels](../local-regional-and-national-decisions/sharing-a-decision-between-levels.md).
-
-## Which voting method is best?
-
-None is best for every job. A yes-or-no question, a shortlist of proposals, an assembly election and a costed project list each need a different method, and the number of voters matters too. See [matching the voting method to the decision and its scale](../voting-and-participation/matching-the-voting-method-to-the-decision-and-its-scale.md).
-
-## Won't delegation create new power brokers?
-
-It can, which is why delegation should expire, stay visible in aggregate and be limited when too many votes collect in one place. Any voter can override a delegate by voting directly. See [flexible delegation](../voting-and-participation/flexible-delegation.md) and [capture and concentrated influence](../delivery-accountability-and-review/capture-and-concentrated-influence.md).
-
-## Would superintelligence take decisions away from people?
-
-Not under the arrangements proposed here. AI systems would act only under mandates that people set, publish and can withdraw. Value choices stay with people, and every automated decision has a route to a human review. See [which public decisions superintelligence could take on](../superintelligence-and-public-decisions/which-public-decisions-superintelligence-could-take-on.md) and [mandates: objectives, limits and when to return to people](../superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md).
-
-## What happens when an automated public service goes wrong?
-
-Someone must be watching outcomes, a clear trigger must pause the system, affected people must reach a human review, and the previous process must still be workable. See [monitoring, fail-safes and recovery](../superintelligence-and-public-decisions/monitoring-fail-safes-and-recovery.md).
-
-## Does any of this depend on charges on land, money and network coins?
-
-No. The framework for placing, allocating and reviewing decisions applies to any revenue system. The narrowing of revenue decisions is strongest under those charges, because their bases and rates can be set by published rules. See [which revenue decisions remain open](../governing-public-revenue-and-spending/which-revenue-decisions-remain-open.md).
+Those subject to the same political power need a way to protect their interests even when their incomes differ. Weighting votes by tax gives the people who can contribute most a larger say over everyone else's obligations. Compare [membership and exposure to the decision](../voting-and-participation/who-votes-and-with-what-weight.md) and [specific protection against serious harm](../participation/when-should-a-minority-have-a-separate-say.md).
 
 ## Who decides which level a decision belongs to?
 
-A constitution should set the default allocation of powers and a fair procedure for changing it, with disputes going to an independent body. The tests for placing a decision are set out in [how to choose the right level](../local-regional-and-national-decisions/how-to-choose-the-right-level.md), and the institutional options in [ways of dividing power within a nation](../local-regional-and-national-decisions/ways-of-dividing-power-within-a-nation.md).
+A community needs [rules for allocating power](../local-regional-and-national-decisions/ways-of-dividing-power-within-a-nation.md) and a way to challenge a transfer. Apply [five tests](../local-regional-and-national-decisions/how-to-choose-the-right-level.md) separately to the standard, funding, delivery and appeal. Sharing an office need not entail sharing every choice.
+
+## Doesn't local choice create a postcode lottery?
+
+It can. Agree which protections everybody should enjoy, [fund the minimum](../governing-public-revenue-and-spending/sharing-revenue-between-communities.md) and give people a way to enforce it. Let places differ above it where they bear the consequences. Check that people who cannot move have a voice.
+
+## Now that voting is cheap, why not vote on everything?
+
+Preparing, reading and challenging proposals still take time. Closely spaced elections can depress participation in a later contest. Longer histories give a more complicated picture. Compare [time and participation](../voting-and-participation/how-much-attention-can-people-give.md) with letting representatives negotiate a package people can challenge.
+
+## Which voting method is best?
+
+[The same voters can produce three different winners](../voting-and-participation/voting-methods-compared.md). Decide whether first choices, acceptability or a majority against each rival matters most. For a budget, check the [whole package](../voting-and-participation/voting-on-budgets-and-project-lists.md) and who can afford a project together. Feedback can suggest another option without establishing [why people voted as they did](../voting-and-participation/expressive-voting-for-public-decisions.md).
+
+## Won't delegation create new power brokers?
+
+It can. A cap per delegate may leave several allies in control. Compare [a trial](../voting-and-participation/flexible-delegation.md) with advice and a direct vote. Look for more intended preferences expressed with less effort, a reasonable spread of influence and a private way to withdraw in time. If these fail, keep delegation advisory.
+
+## Isn't calling something a calculation just hiding a value choice?
+
+Ask who chose the target and who verified each input. A rate can follow arithmetically from an agreed target and base. Disagreement about the target, the valuation method or a shortfall needs [a separate decision](../governing-public-revenue-and-spending/which-revenue-decisions-remain-open.md).
+
+## Does any of this depend on charges on land, money or network coins?
+
+A council can give reasons, publish a contract, use a school formula and hear appeals under existing taxes. Compare [the same schools with the same funding](../evidence-and-open-questions/does-standardisation-reduce-discretion-or-move-it.md). The case for a particular charge needs its own evidence.
+
+## Would superintelligence take decisions away from people?
+
+It can shape the shortlist even when a person signs every instruction. Let people [challenge the forecast](../superintelligence-and-public-decisions/challenging-a-forecast.md), choose goals, set limits and withdraw authority. Compare staff using ordinary software before [allowing a system to act](../superintelligence-and-public-decisions/from-advice-to-authorised-action.md).
+
+## What if finding a good plan becomes very cheap?
+
+Give residents access to the same planning capability as the sponsor. Ask whose needs the plan omits and what would change if the conditions changed. The [conditional planning example](../superintelligence-and-public-decisions/p-versus-np-and-public-decisions.md) separates the ability to find a workable timetable from the authority to spend money on it.
+
+## What happens when an automated public service goes wrong?
+
+Keep an independent way to reach a person with power to stop harm. [Test the queue before the deadline](../superintelligence-and-public-decisions/can-people-take-back-control-in-time.md), protect urgent claims and find every case affected by the same defect. If the rule worked exactly as designed, someone still needs to [reconsider the rule](../delivery-accountability-and-review/what-if-the-rule-worked-exactly-as-written.md).
+
+## Can a new government undo a decision?
+
+It can use the powers of the office and seek authority for a different policy. Valid obligations, outstanding appeals and earlier mistakes still need an answer. A [handover](../governance-systems/how-can-a-government-be-replaced.md) should let the successor inspect records, pay for tomorrow's service and change future instructions without depending on the outgoing leader.

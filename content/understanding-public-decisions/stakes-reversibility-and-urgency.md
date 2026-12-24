@@ -7,7 +7,7 @@ description: >-
 
 # Stakes, reversibility and urgency
 
-The band of a decision says what would settle it. Four further features decide who must authorise the answer, how carefully it must be checked and how it can be challenged.
+The band says what would settle a question. Four further features bear on authority and protection.
 
 ## Four questions
 
@@ -27,7 +27,7 @@ The band of a decision says what would settle it. Four further features decide w
 
 ## Concentrated harm
 
-Some decisions benefit many people a little while harming a few people a lot, such as a new road through a village or a waste site next to one neighbourhood. A simple majority will usually approve them. These decisions need extra protection: compensation agreed in advance, a say for the community that bears the cost and an independent review of whether the burden is fair. See [checks, balances and minority protection](../governance-systems/checks-balances-and-minority-protection.md).
+A road can save many drivers a few minutes while leaving a village with years of noise. A vote can reveal the number who prefer the scheme without measuring that loss. Compare a different route, mitigation and compensation. Ask when [separate consent](../participation/when-should-a-minority-have-a-separate-say.md) or an enforceable right is warranted and who would bear the cost of a refusal.
 
 ## Combining stakes with the band
 
@@ -35,10 +35,10 @@ Some decisions benefit many people a little while harming a few people a lot, su
 | ----------------------- | ----------------------------------------- | ------------------------------------------------------------------------ |
 | 1–2: value choices      | A local vote or representatives           | A supermajority, a double majority or a waiting period                   |
 | 3: mixed judgement      | Representatives with published evidence   | A citizens' assembly or a trial, then a decision by representatives      |
-| 4–5: evidence and rules | An agency or an AI system with monitoring | Expert analysis, authorisation by representatives and independent review |
+| 4–5, evidence and rules | Staff or a tested system operating within limits | An authorised specialist, a way to stop harm and independent review |
 
-The lowest-risk cell, evidence-led and rule-based decisions that are low in stakes and easily reversed, is where automation should start. See [which public decisions superintelligence could take on](../superintelligence-and-public-decisions/which-public-decisions-superintelligence-could-take-on.md).
+Take two calculations. An incorrect departure display can be corrected in a minute, though the last bus may already have gone. Withholding a housing payment can take seconds and cost someone their home. Compare the last point at which intervention still helps, the number exposed to the same mistake and [whether there is time to review them all](../superintelligence-and-public-decisions/can-people-take-back-control-in-time.md).
 
 ## Urgency done well
 
-Urgent decisions are dangerous because they bypass the usual checks. The answer is to agree the emergency process in advance: who may act, within what limits, for how long and with what review afterwards. Emergency powers that lapse automatically unless renewed are far safer than powers that last until someone repeals them. See [emergency powers and the return to ordinary authority](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md).
+Waiting has consequences too. If a bridge could fail today, let the engineer use existing safety powers to restrict traffic while arranging inspection and emergency access. A permanent closure raises a different question. Give extra powers only for the gap ordinary powers cannot cover. Specify who can end them, when they expire and [how ordinary authority returns](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md).

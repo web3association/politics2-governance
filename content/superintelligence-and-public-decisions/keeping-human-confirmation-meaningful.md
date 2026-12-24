@@ -7,7 +7,7 @@ description: >-
 
 # Keeping human confirmation meaningful
 
-Many proposals for AI in government keep a person in the loop to confirm each decision. That protection only works if the person can and does disagree. When recommendations are complex, persuasive and usually right, confirmation can become a formality. Researchers call this automation bias: the tendency to accept a machine's output without enough scrutiny, especially under time pressure.
+An officer has 45 seconds to accept a recommendation assembled from six records. Signing it makes the officer identifiable. Can they actually spot an error, reach a different judgement and stop the payment file? [Parasuraman and Riley](https://journals.sagepub.com/doi/10.1518/001872097778543886) examine both over-reliance on automation, often called automation bias, and the cost of failing to use it where it helps.
 
 ## Why confirmation becomes rubber-stamping
 
@@ -26,19 +26,25 @@ Many proposals for AI in government keep a person in the loop to confirm each de
 * **Independent review.** Have a sample of confirmed decisions checked by someone else, and publish how often they would have decided differently.
 * **Manageable workloads.** Limit the number of decisions each person confirms, based on the time a proper review takes.
 * **Recorded reasons.** Require the person to record, in their own words, why they confirmed or rejected each recommendation.
-* **Test cases.** Occasionally include cases where the recommendation is known to be wrong, to check that reviewers catch them.
-* **No penalty for reasonable disagreement.** Judge reviewers on the quality of their reasoning, not on how often they agree with the system.
+* **Test cases.** In a rehearsal, include recommendations known to be wrong. Keep test cases away from live decisions.
+* **No penalty for reasonable disagreement.** Judge reviewers on the quality of their reasoning. A target for agreement creates pressure to defer.
 
 ## When confirmation is not enough
 
-If a decision is too complex for a person to check, confirmation offers little protection. Better options include:
+Where people cannot check a decision in the time available, consider other protections before allowing action.
 
 * **Narrowing the mandate**, so that the system only makes decisions people can check.
-* **Checking outcomes rather than each decision**, with clear triggers to pause the system. See [monitoring, fail-safes and recovery](monitoring-fail-safes-and-recovery.md).
+* **Monitoring outcomes** where harm can be detected and corrected before it becomes serious. A later sample gives little protection to someone about to lose their home. See [monitoring and recovery](monitoring-fail-safes-and-recovery.md).
 * **A route to a person** with authority to change the outcome, for anyone affected.
 
 ## The law on human oversight
 
-Some laws already require meaningful human involvement. The EU's General Data Protection Regulation gives people a right, with some exceptions, not to be subject to decisions based solely on automated processing that significantly affect them. The EU's AI Act, in force since 2024, requires high-risk AI systems to be designed so that people can oversee them effectively, including by overriding or stopping them.
+Two European provisions illustrate different questions. [Article 22 of the General Data Protection Regulation](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679) concerns decisions based solely on automated processing that have legal or similarly significant effects on a person. It sets exceptions for contractual necessity, legal authorisation with safeguards and explicit consent. For the contractual and consent exceptions, the safeguards expressly include obtaining human intervention, expressing a view and contesting the decision.
+
+[Article 14 of Regulation (EU) 2024/1689](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14) addresses the design of high-risk systems within its scope, including enabling people to understand limitations, disregard or reverse outputs and intervene or stop operation. The [regulation](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) specifies scope and application dates. These provisions do not establish a universal requirement for an officer to approve every public decision. The practical test here is whether oversight can prevent or repair the harm in question.
+
+## Can reviewers catch an error in time?
+
+In a rehearsal, include known mistakes among ordinary cases under the usual workload. Give reviewers source evidence, [an alternative](challenging-a-forecast.md), time and authority to refuse. Record consequential mistakes they miss. If those mistakes would reach residents before correction, narrow the delegation or keep the service advisory. Repeat with [a whole queue of disputed cases](can-people-take-back-control-in-time.md). A high success rate on an isolated test can conceal a shortage of people able to act before the deadline.
 
 How confirmation fits into a system's growing authority is covered in [from advice to authorised action](from-advice-to-authorised-action.md).

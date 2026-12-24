@@ -1,47 +1,61 @@
 ---
-description: >-
-  How a large group can come to dominate a costed project list, and how simple
-  approval totals, the method of equal shares and other counting rules compare,
-  with the idea of fairness each serves.
+description: "Recounting the same ballots under two rules shows why a £1,000 change to a quote can decide which neighbourhood gets a service."
 ---
 
 # Voting on budgets and project lists
 
-Participatory budgets ask residents to choose several projects that together fit within a budget. The counting rule matters a great deal, because the most common rule lets a majority take everything.
+A town can spend £600,000 this year. After checking its existing obligations, it allows both a year of operating expenses and one-off works. Each project must be funded in full. Of 600 voters, 250 approve only the bus and 350 approve all three other projects. The figures are illustrative.
 
-## The problem with simple approval totals
+| Project | Price | Approvals | Price per supporter |
+| --- | --- | --- | --- |
+| Extra library hours | £150,000 | 350 | £428.57 |
+| Street lighting | £180,000 | 350 | £514.29 |
+| Park repairs | £200,000 | 350 | £571.43 |
+| Evening bus | £250,000 | 250 | £1,000 |
 
-The usual method asks residents to approve the projects they support, then funds projects in order of approvals until the money runs out.
+## Most approvals first
 
-Consider a town of 100 voters with a budget of 100,000. Sixty voters live in the north and approve only northern projects. Forty live in the south and approve only southern projects. There are ten northern and ten southern projects, each costing 10,000. Every northern project has 60 approvals and every southern project 40, so all ten northern projects are funded and the south, with 40% of the voters, gets nothing.
+Take projects in order of approvals, breaking ties by lower cost. Skip a project if it no longer fits. The library, lights and park cost £530,000 together, leaving £70,000. The same 350 people approve every project funded. The other 250 get none of their choices.
+
+This rule appeals if the town wants to give the most widely supported projects first claim. It can miss the package with the most approval marks. With £100, one £100 project with 60 approvals comes before two £50 projects with 55 each. The pair attracts 110 marks, possibly from just 55 people. Counting marks, reaching different people and meeting the most urgent needs are three different aims.
 
 ## The method of equal shares
 
-The method of equal shares, developed by computer scientists including Dominik Peters and Piotr Skowron around 2020, gives each voter an equal share of the budget, here 1,000 each. A project is funded if the voters who approved it can cover its cost from their shares, and projects that cost their supporters least are chosen first. In the example, the north's 60 voters hold 60,000 and fund six projects, and the south's 40 voters hold 40,000 and fund four.
+Give each ballot £600,000 ÷ 600 = £1,000 of spending power. This is a way of counting. Nobody takes money home. Use the [approval rule with one unit of value per approved project](https://arxiv.org/pdf/2008.13276#page=7).
 
-The method has been used in practice:
+For each project find the lowest common charge that would cover it if each supporter paid that charge or their whole remaining balance, whichever is smaller. Skip projects whose supporters cannot cover the price together. Fund the project with the lowest such charge, deduct each payment and repeat. Settle exact ties by lower price, then a public draw. Use exact balances throughout.
 
-* **Wieliczka, Poland,** used it in 2023 to share out a green budget of 1 million złoty.
-* **Aarau, Switzerland,** used it in 2023 for a budget of CHF 50,000. About 1,800 residents voted, and 17 of 35 projects were funded, where the usual method would have funded 7.
+1. The library has the lowest charge. Its supporters together have £350,000 and spend £150,000. They have £200,000 left.
+2. Lighting costs less per supporter than the park or bus. The same group spends £180,000. Each now has £20,000 ÷ 350, about £57.14.
+3. That group cannot pay for the park. The 250 remaining voters can pay exactly £250,000 for the bus. Fund it. The town has £20,000 left.
 
-The method can leave some money unspent, so it is usually paired with a rule for completing the budget.
+Dividing by the number of supporters works here because each project's supporters have identical balances at each step. If three supporters have £10, £60 and £60 left, a £100 project needs payments of £10, £45 and £45. Asking each for a third would fall short.
 
-## Other counting rules
+## What if the quote rises by £1,000?
 
-| Rule                   | How it works                                                                                                  | Idea of fairness                                       |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
-| Approval totals        | Fund the most-approved projects first                                                                         | The greatest total support, so the majority decides    |
-| Method of equal shares | Each voter controls an equal slice of the budget                                                              | Each group gets a share that matches its size          |
-| Phragmén's method      | Share the cost of each project as evenly as possible among its supporters                                     | Proportionality, with the load balanced between voters |
-| Knapsack voting        | Each voter builds their own budget within the limit, and projects are ranked by how many budgets include them | Voters face the same trade-offs as the budget-setter   |
-| Points                 | Each voter spreads a set number of points across projects                                                     | Strength of preference counts                          |
+Now the bus costs £251,000, or £1,004 per supporter. After the first two purchases neither group can afford its remaining project. The town still has £270,000. **The rule for finishing the count, known as the completion rule, can now decide the result.**
 
-## Choosing a rule
+| Rule agreed before the vote | Final selection | Money left |
+| --- | --- | --- |
+| Stop when supporters cannot cover another project | Library and lighting | £270,000 |
+| Use the public balance for remaining projects in approval order, cheaper first on a tie | Library, lighting and park | £70,000 |
+| Fund the affordable project with the smallest gap between price and supporters' remaining balances first | Library, lighting and bus | £19,000 |
 
-* **A community divided by area or interest** is best served by the method of equal shares or another proportional rule.
-* **A close-knit community** that mainly wants the most popular projects can use approval totals.
-* **A community that wants voters to weigh costs** can use knapsack voting.
+The second rule pools the balances. Buying the park uses the library group's last £20,000 and £180,000 of the bus group's £250,000. The third rule buys the bus using that group's £250,000 and just £1,000 from the library group. If more projects could still fit, specify whose balances pay each shortfall before calculating the next one. One possibility is to charge all remaining non-supporters in proportion to their balances.
 
-Whatever the rule, publish it in advance, publish the anonymised ballot totals and let anyone repeat the count.
+These are choices for the town. [Other versions of equal shares](https://equalshares.net) use different measures of value and ways to spend the balance. A guarantee proved for one rule and ballot has to be checked again when either changes.
 
-How these votes fit within wider spending decisions is covered in [how communities allocate public funds](../governing-public-revenue-and-spending/how-communities-allocate-public-funds.md), and the experience of cities that use them in [participatory budgeting, citizens' assemblies and voting reforms](../governance-in-practice/participatory-budgeting-citizens-assemblies-and-voting-reforms.md).
+## Which claim deserves priority?
+
+Equal shares gives a cohesive group a claim on part of the budget. In the simple case of a group supporting only one project, the project remains affordable until selected if its price fits their combined starting shares. None of that group's money can be spent on another project in the first stage. The guarantee no longer follows from this argument if members also approve other projects. A small group can also be too small to fund even one option.
+
+* Use approval order when priority for individually popular projects matters most. If the aim is the greatest total of approval marks, compare all feasible packages or use an optimisation method that finds the best total.
+* Use equal shares when a cohesive group should have a chance to buy a priority within its share. Compare it with a guaranteed allocation for a neglected district. The latter protects a place even when few residents vote.
+* A points ballot lets voters spread a fixed allowance. A ballot asking each voter to build a package within the budget makes the cost of their own choices visible. Both still need a rule to combine ballots. [Aarau used points](../governance-in-practice/what-happened-to-the-proposals-in-aarau.md) with a form of equal shares.
+* Where the town owes a minimum journey, fund it before the discretionary vote. The ballot says little about the hardship of missing the last bus.
+
+## Who can change the price?
+
+A bidder who knows the likely number of supporters could quote just below their combined share and seek an increase later. Publish comparable specifications, independent estimates and a [challenge period](../participation/what-if-nobody-will-consider-my-proposal.md). Agree how to handle overruns, disputed [delegations](flexible-delegation.md), incompatible projects, ties and underspending before voting. Let observers reproduce the calculation with protected access to the necessary records. Publish a worked count without revealing individual ballots.
+
+An attractive first-year quote can leave residents paying for years. Follow the result through [next year's budget](../governing-public-revenue-and-spending/one-year-in-the-town-budget.md) before treating selection as a commitment to keep the service.

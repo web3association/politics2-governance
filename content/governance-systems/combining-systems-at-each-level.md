@@ -6,44 +6,38 @@ description: >-
 
 # Combining systems at each level
 
-No single system suits every decision, and the right mix changes with the size of the community. A town can hold meetings that a nation cannot. A nation needs specialist agencies that a town can share. This page suggests a starting mix for each level and a way to choose.
+Choose a way to govern each task, then check whether the institutions can do all their jobs at once. The table sets out possibilities to compare with the present arrangement.
 
 ## A starting mix
 
 | System                  | Town                                                     | Region                                                        | Nation                                                                                       |
 | ----------------------- | -------------------------------------------------------- | ------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| Direct votes            | Major local value choices, by referendum or town meeting | Initiatives and referendums, with higher signature thresholds | Constitutional change by mandatory referendum; optional referendums on major laws            |
+| Direct votes | A costed choice about a street | A change to regional powers | A constitutional proposal with time to reconsider |
 | Representatives         | An elected council for ongoing decisions                 | An elected assembly                                           | An elected parliament, with a second chamber representing the regions                        |
-| Delegation              | Possible on chosen subjects once tested                  | Trials on a few subjects                                      | Only after successful trials at lower levels                                                 |
+| Delegation | Advisory trials with private withdrawal | Compare with representation on one subject | Recheck concentration, access and withdrawal at national scale |
 | Citizens' assemblies    | Occasional, for divisive local questions                 | For contested questions such as land-use plans                | For constitutional and electoral reform and long-term questions                              |
-| Expert agencies         | Shared with the region                                   | A valuation office and a planning appeals body                | A central bank, an electoral commission, a fiscal council and oversight of public AI systems |
-| Participatory budgeting | A meaningful share of capital spending                   | Regional projects                                             | Rarely suitable                                                                              |
+| Expert agencies | Shared technical staff | A valuation or appeals office | A central bank or an election authority |
+| Participatory budgeting | Discretionary local projects | Shared investments | Consider only where people can compare national projects and the costs across regions |
 
 ## Why the mix changes with scale
 
-* **Cost of taking part.** In a small town people know the issues and each other, and meeting in person is possible. In a nation, direct participation must be limited to fewer, clearer questions.
-* **Weight of each vote.** In a small electorate each vote matters more, which encourages people to take part.
-* **Need for specialists.** Larger levels handle more technical decisions, which need expert bodies.
+* **Cost of taking part.** A small public meeting can exclude everyone working that evening. A national ballot can reach more people but give them less chance to change an option.
+* **Influence.** Small groups can negotiate directly. In a close-knit community it can be harder to disagree privately.
+* **Specialist capacity.** A town may need shared expertise without giving up its power to decide.
 * **Risk of capture.** Small bodies can be dominated by a few local interests, while large bodies attract national lobbying. Different checks suit each.
 
 ## How to choose a mix
 
 1. **List the decisions** the level takes, using [the decision catalogue](../the-decision-catalogue/the-decision-catalogue-at-a-glance.md).
 2. **Find each decision's band**, from value choice to calculation.
-3. **Match the band to a system**, as set out in [governance systems compared](governance-systems-compared.md).
-4. **Check the size of the electorate** and the cost of taking part.
+3. **Take the usual starting point for that band** from [governance systems compared](governance-systems-compared.md#matching-systems-to-decisions).
+4. **Compare it with the alternatives** on [the same tests](governance-systems-compared.md#six-tests). Include public protection, reversibility, effects on neighbours and the costs of waiting.
 5. **Add the checks** each decision needs, as set out in [checks, balances and minority protection](checks-balances-and-minority-protection.md).
 6. **Start from what exists.** Change one part at a time, trying it first in a few places.
 7. **Review the mix** at set intervals.
 
 ## An example
 
-A town of 20,000 people might use:
+A town can retain an elected council, accept proposals outside meetings and share an appeals officer with its neighbours. If publication and independent review secure fair consideration, adding a panel may buy little. Where the same neglected district keeps losing access to the agenda, give a drawn panel power to refer a costed alternative. Test a binding vote only if accountability for the final choice remains inadequate.
 
-* an elected council that meets monthly and handles most decisions,
-* a binding referendum when 10% of voters ask for one,
-* a participatory budget covering a fifth of capital spending, decided by a method designed for project lists,
-* a citizens' assembly every few years on the hardest local question, and
-* the region's valuation office and planning appeals body, rather than its own.
-
-How such changes can be introduced gradually is covered in [moving to new arrangements in stages](../worked-examples/moving-to-new-arrangements-in-stages.md), and the voting methods for each level in [matching the voting method to the decision and its scale](../voting-and-participation/matching-the-voting-method-to-the-decision-and-its-scale.md).
+Now put the costings, panel hearings and a contested election in the same month. If one clerk must run all three, publish what will be delayed and who can provide cover. Compare [independent changes](../worked-examples/moving-to-new-arrangements-in-stages.md) before promising the full combination.

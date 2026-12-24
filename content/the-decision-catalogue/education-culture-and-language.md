@@ -6,7 +6,7 @@ description: >-
 
 # Education, culture and language
 
-No subject is more dominated by value choices than this one. Which language public life uses, what children are taught to value and which heritage is protected are questions that evidence can inform but not settle. They are also where communities most often want to differ, which makes the case for local and regional choice strongest here.
+Decisions about language, schooling and heritage give communities scope to preserve what they value. Families inside the same community may disagree, particularly when one choice determines which schools their children can use.
 
 ## Decisions
 
@@ -25,7 +25,7 @@ No subject is more dominated by value choices than this one. Which language publ
 
 * Core standards move towards band 4 when there is agreement on what children must be able to do and good evidence on how to measure it.
 * Admissions are band 5 only while the criteria are precise. Criteria such as "suitability" bring back judgement and need closer review.
-* Language and observance stay in band 1. Evidence about costs and effects should inform these choices but will not end the disagreement.
+* The preferred public language may be a value choice, while the need for interpretation in a hearing can follow from an existing right. Before a majority closes a language service, consider an enforceable guarantee or shared provision. If changing EC2 or cutting funds under EC4 would take away a people's authority over its own teaching, [check whose consent is needed](../participation/self-government-within-a-wider-majority.md#who-can-transfer-control-of-the-schools).
 
 ## Related pages
 

@@ -1,64 +1,63 @@
 ---
-description: >-
-  A local value choice, a costed budget, a cross-border agreement, an urgent but
-  reversible action and a rule that seriously affects one person, each with a
-  fitting and a wrong arrangement.
+description: "When a different process changes the result, when a smaller repair works and who bears the cost of waiting."
 ---
 
 # Five decisions put to the test
 
-Ideas about bands, shapes and levels are easiest to judge on real cases. The five decisions below differ in their band, their shape, their stakes and the level at which they arise. For each, a fitting arrangement is set out alongside a plausible wrong one, to show how much depends on who decides and how.
+A town can promise a public vote on every contested proposal. It can also require its council to hear alternatives, publish its reasons and accept independent review. Which gives residents more influence over what happens to them?
+
+Take the following hypothetical cases. Give each option the same starting information, deadline, money and basic protections. If one needs extra staff, count the work those staff would otherwise do. Follow the people facing the greatest loss as well as the average outcome.
 
 ## A local value choice
 
-A town is deciding whether to turn its main shopping street into a pedestrian zone.
+The town could leave its shopping street open, restrict cars at lunch or make the street pedestrian throughout the day. Residents have to weigh quieter streets against access and parking. That is an informed preference, in band 2. A traffic forecast can change the choice without settling it.
 
-* **Band and shape:** a preference informed by evidence (band 2), choosing one of a few designs, including leaving the street as it is.
-* **Fitting arrangement:** the council publishes forecasts of traffic, trade and air quality for each design, residents vote using approval voting, and the winning design is tried for a year before a confirming vote.
-* **Plausible wrong arrangement:** a transport agency decides on traffic models alone. The models answer the factual questions well but cannot say how much residents value a quieter street against easier parking.
-* **Why it matters:** the decision is mainly about what kind of place residents want, so residents should make it.
+* **Keep the street open.** This avoids diverting traffic and preserves access. Compare a safer crossing and an enforced speed limit with closing the street. Include the continuing harm from noise and unsafe crossings.
+* **A council trial.** Hear disabled users, traders and neighbouring streets. Try restricted hours with accessible drop-off points and deliveries outside those hours. Count displaced traffic, missed visits and trading losses as well as pedestrian use. Publish who can end the trial.
+* **A binding public choice.** Put the same costed designs and objections to residents. This is stronger where a narrow council majority has repeatedly ignored a viable alternative. People outside the boundary who use the street still need a hearing.
+
+Prefer the trial if access is protected and the town can learn enough before permanent works begin. If the change would cause a shop to close before the trial ends, try a shorter test or a different design. An order can be reversed more easily than the loss of a livelihood.
 
 ## A costed budget
 
-A city has €2 million for neighbourhood projects. Forty proposals cost between €20,000 and €800,000, and the largest neighbourhood has a third of the voters.
+A city has €2 million for 40 proposals costing €20,000 to €800,000 each. The largest neighbourhood supplies a third of the ballots. Give every process the same engineering checks, cost appeals and estimates of upkeep.
 
-* **Band and shape:** a preference informed by evidence (band 2), choosing a costed set of projects.
-* **Fitting arrangement:** residents approve the projects they support, and the method of equal shares chooses the set, with a rule for spending any money left over.
-* **Plausible wrong arrangement:** funding the most-approved projects first. Two expensive projects backed by the largest neighbourhood take most of the money, and smaller neighbourhoods get almost nothing.
-* **Why it matters:** with unequal costs and distinct groups, simple approval totals let the largest group take most of the budget. See [voting on budgets and project lists](../voting-and-participation/voting-on-budgets-and-project-lists.md).
+An **elected budget** can reserve funds for essential repairs and negotiate a package with neighbouring districts. A **published minimum per neighbourhood** protects a place even if turnout there is low. It can also force money away from an urgent project across the road. A **drawn panel** can hear a small group and amend proposals but leaves most people outside the final decision. A **participatory vote** lets residents choose directly, at the cost of asking them to compare many projects.
+
+If the largest neighbourhood's voters agree on one €800,000 project and nobody else supports it, their initial third under [equal shares](../voting-and-participation/voting-on-budgets-and-project-lists.md) is about €666,667. They cannot fund that project alone in the first stage. A common facility benefiting the whole city might fail for lack of visible local benefit. Compare explicit citywide provision before dividing the rest.
+
+Start with the elected budget and a public answer to excluded proposals. Try a neighbourhood minimum where residents lack basic provision. Try equal shares on discretionary work where organised groups repeatedly win every project and people can reach the ballot. Compare the services people actually receive and who benefits from them. [Aarau's experience](../governance-in-practice/what-happened-to-the-proposals-in-aarau.md) shows why the follow-up matters.
 
 ## A cross-border agreement
 
-Two regions in neighbouring countries share a river. Factories upstream pollute the water that a city downstream drinks.
+An upstream factory pollutes the river a neighbouring country drinks from. The acceptable risk and who pays for reducing it involve mixed judgement, in band 3. A verified reading against an agreed limit may settle a narrower question.
 
-* **Band and shape:** a mixed judgement (band 3). How clean the water must be is a value choice; whether a factory meets the limit is a matter of evidence.
-* **Fitting arrangement:** representatives on both sides agree limits by treaty, a joint agency monitors the river and enforces the limits, and disputes go to an agreed arbitration body. Either side can leave, with notice.
-* **Plausible wrong arrangement:** the upstream region sets the limits alone, or the downstream city holds a referendum that binds nobody upstream.
-* **Why it matters:** the decision falls on people in two jurisdictions, so neither can settle it alone. See [what needs deciding between nations](../international-governance/what-needs-deciding-between-nations.md).
+Keep national enforcement where both sides can inspect the evidence and obtain timely orders. Fund joint monitoring where they dispute the readings. Give a joint regulator limited emergency powers only if delay or refusal repeatedly leaves people exposed and both sides can challenge its orders.
+
+Test a drought. A fixed discharge can cause more harm at a lower flow. Who measures the flow and who pays the factory to reduce output, if anyone? If the upstream country can withdraw just before a costly clean-up, identify which obligations survive and who can obtain [a remedy](../international-governance/forms-of-international-cooperation.md). Where no reliable remedy exists, price replacement water into the comparison.
 
 ## An urgent but reversible action
 
-An inspection finds that a road bridge may be unsafe.
+A bridge inspection finds possible damage. Waiting for a vote could expose drivers to danger. The engineering assessment under an agreed safety standard is in band 4. The public decision about acceptable risk came earlier.
 
-* **Band and shape:** an evidence-led decision under the agreed goal of safety (band 4). It is urgent and easy to reverse, since a closed bridge can be reopened.
-* **Fitting arrangement:** the highways agency closes the bridge at once under emergency powers agreed in advance, publishes the inspection report and reports to representatives within days. Whether to repair or replace the bridge, which involves cost and value choices, then goes through the normal process.
-* **Plausible wrong arrangement:** waiting for the next council meeting before closing the bridge, or letting the emergency closure become permanent without review.
-* **Why it matters:** urgency justifies quick action, but only for the part of the decision that cannot wait. See [emergency powers and the return to ordinary authority](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md).
+Use ordinary delegated authority to close the bridge if the evidence requires it. Where a load restriction can protect users, compare that with closure, including how it would be enforced. A closed bridge can cut off ambulances. Arrange an alternative route and count the additional journey time before calling the closure reversible.
+
+Use an emergency order only for a missing power that cannot wait. Name the engineer who can certify safe use, the officer who must reopen the bridge and the time of the next inspection. If the deadline passes without evidence of safety, require an independent decision about continued restriction. [Expiry of emergency powers](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md) cannot make the bridge safe. Repair or replacement needs separate authority and funds.
 
 ## A rule that seriously affects one person
 
-An automated data match suggests that a resident receiving housing support has undeclared income.
+A record suggests a housing support recipient has undeclared earnings. Applying an agreed formula to verified income is in band 5. An unresolved dispute about when wages were received is a different task.
 
-* **Band and shape:** rule application (band 5), with high stakes for one person.
-* **Fitting arrangement:** the match flags the case, a person reviews it before any payment stops, the resident is told what was found and can correct it, and an independent appeal is available. Where stopping payment would cause hardship, it continues until the review ends.
-* **Plausible wrong arrangement:** stopping payment automatically and requiring the resident to prove the data wrong. Australia's Robodebt scheme worked in a similar way and was later found to be unlawful.
-* **Why it matters:** a rule may be fair while its application to one person is wrong. See [automated decisions in government](../governance-in-practice/automated-decisions-in-government.md).
+1. **Continue payment while an officer checks.** This can prevent eviction, though mistaken payments may be costly to recover. Say whether interim support can create a debt.
+2. **Apply an ordinary rule with targeted review.** Match the relevant pay periods, refer missing or conflicting records to staff and check a sample of apparent matches. A simple rule may catch most problems at lower cost.
+3. **Use superintelligence to flag conflicts.** Compare additional genuine errors found with false alarms and the review time lost to new referrals. A flag alone should never establish a debt.
+
+Check the authority to use each record. Give the resident the reason, the evidence and a person able to intervene before rent is due. If one source is defective, find everyone affected, including people who never complained. [Test the full queue](../superintelligence-and-public-decisions/can-people-take-back-control-in-time.md). Where ordinary checks perform equally well, keep them.
 
 ## What the five show
 
-* **The band settles who should decide.** Value choices go to residents or representatives; evidence-led decisions can go to agencies within a mandate.
-* **Stakes and reversibility set the safeguards.** The higher the stakes for any one person and the harder a decision is to undo, the more review it needs.
-* **The level follows who is affected.** A town street, a city budget and a shared river each need a different level of decision.
-* **The method follows the shape.** A choice between designs, a costed set of projects and a yes or no each need a different ballot.
+The band tells us what might settle a question. Authority depends on who is affected, what has already been authorised, how much can be lost and who can still intervene in time. A calculation can demand urgent protection. A contested preference can sometimes be resolved by an ordinary committee after a useful amendment.
 
-How methods are matched to decisions is set out in [matching the voting method to the decision and its scale](../voting-and-participation/matching-the-voting-method-to-the-decision-and-its-scale.md), and the decisions a community faces in [the decision catalogue at a glance](../the-decision-catalogue/the-decision-catalogue-at-a-glance.md).
+## Change the evidence and the priorities separately
+
+Keep predicted traffic fixed and vary the value residents place on parking. Then hold those preferences fixed and vary the estimate of displaced traffic. The first disagreement calls for a fair choice. The second gives a reason to gather better evidence. [Run the same comparison](../superintelligence-and-public-decisions/challenging-a-forecast.md) before adding an institution, and [remove each extra step in turn](moving-to-new-arrangements-in-stages.md) to see what it contributes.
